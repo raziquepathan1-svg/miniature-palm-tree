@@ -35,7 +35,7 @@ def main() -> None:
         if job.get("vertical") and job.get("image"):  # owner, Nov 10: Shorts get our own thumbnail too
             thumb = visuals.make_short_thumbnail(job["text"], OUT / f"{vid}.jpg", HERE.parent / job["image"],
                                                  highlight=job.get("highlight"),
-                                                 variant=int(job.get("variant", 0)))
+                                                 variant=int(job.get("variant", 0)), scene=bool(job.get("scene")))
             try:
                 youtube.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(thumb))).execute()
                 job["done"] = True

@@ -1198,7 +1198,29 @@ SHORT_LOOKS = [
 ]
 
 
-def make_short_thumbnail(text: str, out: Path, picture: Path, highlight: str | None = None, variant: int = 0) -> Path:
+def _scene_picture(src: "Image.Image", W: int, ph: int) -> "Image.Image":
+    """Owner, Nov 29: a Short's thumbnail made from its own scene (anatomy frame or drawing): the whole picture
+    fits the width, a blurred copy of it fills the rest."""
+    if src.height * W < src.width * ph * 0.75:  # a wide photo (anatomy frame): cover the area, centred
+        sc = ph / src.height
+        rs = src.resize((int(src.width * sc) + 1, ph), Image.LANCZOS)
+        x0 = (rs.width - W) // 2
+        return rs.crop((x0, 0, x0 + W, ph))
+    bg_scale = max(W / src.width, ph / src.height)
+    bg = src.resize((int(src.width * bg_scale) + 1, int(src.height * bg_scale) + 1), Image.LANCZOS)
+    bx, by = (bg.width - W) // 2, (bg.height - ph) // 2
+    bg = bg.crop((bx, by, bx + W, by + ph)).filter(ImageFilter.GaussianBlur(38))
+    fh = int(src.height * W / src.width)
+    fg = src.resize((W, fh), Image.LANCZOS)
+    if fh > ph:
+        fg = fg.crop((0, (fh - ph) // 2, W, (fh - ph) // 2 + ph))
+        fh = ph
+    bg.paste(fg, (0, (ph - fh) // 2))
+    return bg
+
+
+def make_short_thumbnail(text: str, out: Path, picture: Path, highlight: str | None = None, variant: int = 0,
+                         scene: bool = False) -> Path:
     """Owner, Nov 10 ("use thumbnail for shorts also"): a 1080x1920 Shorts thumbnail from the video's own picture -
     the host side of the picture filling the frame, and 2-3 big words at the top (one highlighted)."""
     W, H = 1080, 1920
@@ -1214,7 +1236,7 @@ def make_short_thumbnail(text: str, out: Path, picture: Path, highlight: str | N
     cy = int(src.height * look["cy"])
     x0 = max(0, min(src.width - cw, cx - cw // 2))
     y0 = max(0, min(src.height - ch, cy - ch // 2))
-    pic = src.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, ph), Image.LANCZOS)
+    pic = _scene_picture(src, W, ph) if scene else src.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, ph), Image.LANCZOS)
     img = Image.new("RGBA", (W, H), (*BAND, 255))
     img.paste(pic, (0, band))
     shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
