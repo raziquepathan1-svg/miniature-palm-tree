@@ -1189,23 +1189,38 @@ def _cover(img: Image.Image, W: int, H: int) -> Image.Image:
     return img.crop((left, top, left + W, top + H))
 
 
-def make_short_thumbnail(text: str, out: Path, picture: Path, highlight: str | None = None) -> Path:
+# Owner, Nov 29: the 3 Shorts of one video must not look the same. Variant 0 = navy band + face and object,
+# 1 = crimson band + close-up of the face, 2 = teal band + wider view (more of the glowing object).
+SHORT_LOOKS = [
+    {"band": (11, 37, 69), "zoom": 1.0, "cx": 0.72, "cy": 0.5},
+    {"band": (92, 16, 34), "zoom": 1.55, "cx": 0.74, "cy": 0.36},
+    {"band": (8, 74, 78), "zoom": 1.2, "cx": 0.665, "cy": 0.52},
+]
+
+
+def make_short_thumbnail(text: str, out: Path, picture: Path, highlight: str | None = None, variant: int = 0) -> Path:
     """Owner, Nov 10 ("use thumbnail for shorts also"): a 1080x1920 Shorts thumbnail from the video's own picture -
     the host side of the picture filling the frame, and 2-3 big words at the top (one highlighted)."""
     W, H = 1080, 1920
     band = 620  # the words sit in a navy band above the picture, so they never cover his face
+    look = SHORT_LOOKS[variant % len(SHORT_LOOKS)]
+    BAND = look["band"]
     src = Image.open(picture).convert("RGB")
     ph = H - band
     cw = min(src.width, int(src.height * W / ph))
-    cx = int(src.width * 0.72)  # our pictures put the host on the right half
+    ch = src.height
+    cw, ch = int(cw / look["zoom"]), int(ch / look["zoom"])
+    cx = int(src.width * look["cx"])  # our pictures put the host on the right half
+    cy = int(src.height * look["cy"])
     x0 = max(0, min(src.width - cw, cx - cw // 2))
-    pic = src.crop((x0, 0, x0 + cw, src.height)).resize((W, ph), Image.LANCZOS)
-    img = Image.new("RGBA", (W, H), (*DARK, 255))
+    y0 = max(0, min(src.height - ch, cy - ch // 2))
+    pic = src.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, ph), Image.LANCZOS)
+    img = Image.new("RGBA", (W, H), (*BAND, 255))
     img.paste(pic, (0, band))
     shade = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     sd = ImageDraw.Draw(shade)
     for y in range(160):  # soft edge between the band and the picture
-        sd.line([(0, band + y), (W, band + y)], fill=(*DARK, int(255 * (1 - y / 160) ** 1.5)))
+        sd.line([(0, band + y), (W, band + y)], fill=(*BAND, int(255 * (1 - y / 160) ** 1.5)))
     img = Image.alpha_composite(img, shade)
     d = ImageDraw.Draw(img)
     hl = (highlight or "").upper().strip(" ?!.,")

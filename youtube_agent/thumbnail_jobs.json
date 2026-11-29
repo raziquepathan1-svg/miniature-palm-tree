@@ -1,1019 +1,1022 @@
 [
-  {
-    "youtube_id": "eBLOQcBeKy8",
-    "text": "KNOW YOUR NUMBERS",
-    "highlight": "NUMBERS",
-    "style": "Explainer",
-    "photo_query": "blood pressure measurement",
-    "done": true
-  },
-  {
-    "youtube_id": "Jhis4mR0Rsg",
-    "text": "NOT JUST CHEST PAIN",
-    "highlight": "CHEST",
-    "style": "Myth vs Fact",
-    "photo_query": "woman chest pain",
-    "done": true
-  },
-  {
-    "youtube_id": "SY8X5CDRW_U",
-    "text": "IS YOUR A1C OKAY?",
-    "highlight": "A1C",
-    "style": "Warning Signs",
-    "photo_query": "blood sugar test finger",
-    "done": true
-  },
-  {
-    "youtube_id": "ty-M5_xQGVA",
-    "text": "UP AT NIGHT?",
-    "highlight": "NIGHT",
-    "style": "Top Questions",
-    "image": "branding/health-support-studio/thumbs/ty-M5_xQGVA.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "ynXYX0XwDlU",
-    "text": "HOME FROM HOSPITAL?",
-    "highlight": "HOSPITAL",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/ynXYX0XwDlU.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "lIE-FuDwYEY",
-    "text": "TRUTH REVEALED",
-    "highlight": "TRUTH",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/lIE-FuDwYEY.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "2WpLrMDRE4c",
-    "text": "HIDDEN CLUE",
-    "highlight": "HIDDEN",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/2WpLrMDRE4c.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "rmcgEZjyhQ8",
-    "text": "SILENT KILLER",
-    "highlight": "KILLER",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/rmcgEZjyhQ8.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "hHIxJVUTm1k",
-    "text": "WRONG PILL?",
-    "highlight": "PILL",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/hHIxJVUTm1k.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "Y6y9rJEg5AU",
-    "text": "GOOD vs BAD",
-    "highlight": "GOOD",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Y6y9rJEg5AU.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "B8kEqFsTjXQ",
-    "text": "EVERY SECOND COUNTS",
-    "highlight": "SECOND",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/B8kEqFsTjXQ.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "spq8oOrKcWs",
-    "text": "START AT 40",
-    "highlight": "40",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/spq8oOrKcWs.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "42CvOXqrJDw",
-    "text": "DON'T WAIT",
-    "highlight": "WAIT",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/42CvOXqrJDw.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "jNmAsvC6-1A",
-    "text": "BE READY",
-    "highlight": "READY",
-    "style": "Top Questions",
-    "image": "branding/health-support-studio/thumbs/jNmAsvC6-1A.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "qayGBD_Q5aI",
-    "text": "SAY WHAT?",
-    "highlight": "WHAT?",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/qayGBD_Q5aI.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "QxaO4KhkHII",
-    "text": "AFTER 6 MONTHS?",
-    "highlight": "MONTHS?",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/QxaO4KhkHII.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "O1dW60-m5a0",
-    "text": "KNOW THIS SIGN?",
-    "highlight": "SIGN?",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/O1dW60-m5a0.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "PcF6ztyMfjU",
-    "text": "NUMB FINGERS?",
-    "highlight": "NUMB",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/PcF6ztyMfjU.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "U0Hu-5sg2sg",
-    "text": "NO SMELL?",
-    "highlight": "SMELL?",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/U0Hu-5sg2sg.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "ty-M5_xQGVA",
-    "text": "IT'S TREATABLE",
-    "highlight": "TREATABLE",
-    "style": "Top Questions",
-    "photo_query": "tired man sitting on bed at night",
-    "done": true
-  },
-  {
-    "youtube_id": "spq8oOrKcWs",
-    "text": "AGE 40?",
-    "highlight": "40?",
-    "style": "Myth vs Fact",
-    "photo_query": "woman mammogram clinic",
-    "done": true
-  },
-  {
-    "youtube_id": "rotoo0t2KJU",
-    "text": "BLUE LIPS?",
-    "highlight": "LIPS?",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/rotoo0t2KJU.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "TeXomVM-8do",
-    "text": "JUST A CRAMP?",
-    "highlight": "CRAMP?",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/TeXomVM-8do.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "Ww74ahobgq8",
-    "text": "BURNING?",
-    "highlight": "BURNING?",
-    "style": "Top Questions",
-    "image": "branding/health-support-studio/thumbs/Ww74ahobgq8.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "8U3VR4SZVD0",
-    "text": "ONLY IF OLD?",
-    "highlight": "OLD?",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/8U3VR4SZVD0.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "hPkAOHsuMfA",
-    "text": "20 SECONDS?",
-    "highlight": "SECONDS?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/hPkAOHsuMfA.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "GbUiKFvmobc",
-    "text": "7 HOURS?",
-    "highlight": "HOURS?",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/GbUiKFvmobc.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "yeRj5dGymRU",
-    "text": "1 IN 4",
-    "highlight": "4",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/yeRj5dGymRU.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "spq8oOrKcWs",
-    "text": "AGE 40?",
-    "highlight": "40?",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/spq8oOrKcWs.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "ty-M5_xQGVA",
-    "text": "IT'S TREATABLE",
-    "highlight": "TREATABLE",
-    "style": "Top Questions",
-    "image": "branding/health-support-studio/thumbs/ty-M5_xQGVA.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "7zoyfg3xtkA",
-    "text": "PREVENTS CANCER?",
-    "highlight": "CANCER?",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/7zoyfg3xtkA.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "3d0eEWWITg4",
-    "text": "JUST A COUGH?",
-    "highlight": "COUGH?",
-    "style": "Top Questions",
-    "image": "branding/health-support-studio/thumbs/3d0eEWWITg4.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "I9ZAW7lmnXA",
-    "text": "JUST A COUGH?",
-    "highlight": "COUGH?",
-    "style": "Top Questions",
-    "image": "branding/health-support-studio/thumbs/I9ZAW7lmnXA.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "3y85NO90t2k",
-    "text": "IN THE AIR?",
-    "highlight": "AIR?",
-    "style": "Top Questions",
-    "image": "branding/health-support-studio/thumbs/3y85NO90t2k.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "i3Vnq2Ie-XE",
-    "text": "WHICH ONE?",
-    "highlight": "ONE?",
-    "style": "Top Questions",
-    "image": "branding/health-support-studio/thumbs/i3Vnq2Ie-XE.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "qEEprwCcx8M",
-    "text": "IT'S JUST GAS",
-    "highlight": "GAS",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/qEEprwCcx8M.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "Hm_iZPr6trE",
-    "text": "IT DEPENDS",
-    "highlight": "DEPENDS",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/Hm_iZPr6trE.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "41PSa3dadbw",
-    "text": "JUST STRAIN",
-    "highlight": "STRAIN",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/41PSa3dadbw.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "guJ9H1hBSJQ",
-    "text": "UV GETS THROUGH",
-    "highlight": "UV",
-    "style": "Myth vs Fact",
-    "photo_query": "sun behind clouds sky",
-    "done": true
-  },
-  {
-    "youtube_id": "szIou_GtYnc",
-    "text": "IT'S A VIRUS",
-    "highlight": "VIRUS",
-    "style": "Myth vs Fact",
-    "photo_query": "person sneezing winter",
-    "done": true
-  },
-  {
-    "youtube_id": "oCFMl4v8z8w",
-    "text": "UV GETS THROUGH",
-    "highlight": "UV",
-    "style": "Myth vs Fact",
-    "photo_query": "sun behind clouds sky",
-    "done": true
-  },
-  {
-    "youtube_id": "Y76Da40x2so",
-    "text": "CRAVING ICE?",
-    "highlight": "ICE?",
-    "style": "Explainer",
-    "photo_query": "tired woman desk exhausted",
-    "done": true
-  },
-  {
-    "youtube_id": "szIou_GtYnc",
-    "text": "IT'S A VIRUS",
-    "highlight": "VIRUS",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/szIou_GtYnc.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "oCFMl4v8z8w",
-    "text": "UV GETS THROUGH",
-    "highlight": "UV",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/oCFMl4v8z8w.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "QXcgG4JNqU0",
-    "text": "5,000+ CASES",
-    "highlight": "5,000+",
-    "style": "Myth vs Fact",
-    "photo_query": "child doctor checkup",
-    "done": true
-  },
-  {
-    "youtube_id": "Y76Da40x2so",
-    "text": "CRAVING ICE?",
-    "highlight": "ICE?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Y76Da40x2so.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "QXcgG4JNqU0",
-    "text": "5,000+ CASES",
-    "highlight": "5,000+",
-    "style": "Myth vs Fact",
-    "image": "branding/health-support-studio/thumbs/QXcgG4JNqU0.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "s6YbiShgJFY",
-    "text": "BLUE LIPS?",
-    "highlight": "BLUE",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/s6YbiShgJFY.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "OiHz9XnBawU",
-    "text": "WHEN TO CALL 911?",
-    "highlight": "911?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/s6YbiShgJFY.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "29-46pnLEH8",
-    "text": "HOW CONTAGIOUS?",
-    "highlight": "CONTAGIOUS?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/QXcgG4JNqU0.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "5tTOj1g2-No",
-    "text": "SAFER TO CATCH IT?",
-    "highlight": "SAFER",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/QXcgG4JNqU0.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "BvRV8dI9XR0",
-    "text": "ALWAYS CHEWING ICE?",
-    "highlight": "ICE?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Y76Da40x2so.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "7IuLzeEE1OQ",
-    "text": "TEST FIRST?",
-    "highlight": "TEST",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Y76Da40x2so.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "9smVdZiPNgw",
-    "text": "ALWAYS EXHAUSTED?",
-    "highlight": "EXHAUSTED?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Y76Da40x2so.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "iiWlBArTW3k",
-    "text": "NOT WEAKNESS",
-    "highlight": "WEAKNESS",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/iiWlBArTW3k.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "SzCTpGI0cYc",
-    "text": "FEAR GROWS",
-    "highlight": "GROWS",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/iiWlBArTW3k.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "NYqAqpKJylE",
-    "text": "JUST RELAX?",
-    "highlight": "RELAX?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/iiWlBArTW3k.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "PBewMujNZbo",
-    "text": "INSTANT PROTECTION",
-    "highlight": "INSTANT",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/s6YbiShgJFY.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "WcDj4m69ctI",
-    "text": "TWICE A WEEK?",
-    "highlight": "TWICE",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/WcDj4m69ctI.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "Kw89cuMK6nA",
-    "text": "NIGHTLY BURN?",
-    "highlight": "BURN?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/WcDj4m69ctI.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "s6NOjj8RoDA",
-    "text": "SAFE LONG-TERM?",
-    "highlight": "SAFE",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/WcDj4m69ctI.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "L0ezFB-4X_M",
-    "text": "BRIEF RELIEF",
-    "highlight": "BRIEF",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/WcDj4m69ctI.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "rmcgEZjyhQ8",
-    "text": "HOURS MATTER",
-    "highlight": "HOURS",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/rmcgEZjyhQ8.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "B8kEqFsTjXQ",
-    "text": "CALL 911 NOW",
-    "highlight": "911",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/B8kEqFsTjXQ.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "ty-M5_xQGVA",
-    "text": "WHEN TO WORRY",
-    "highlight": "WORRY",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/ty-M5_xQGVA.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "MSMDnPoLhsk",
-    "text": "WHAT'S HIGH?",
-    "highlight": "HIGH?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/MSMDnPoLhsk.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "Y6y9rJEg5AU",
-    "text": "SILENT BUILDUP",
-    "highlight": "SILENT",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Y6y9rJEg5AU.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "hHIxJVUTm1k",
-    "text": "LIVER VS STOMACH",
-    "highlight": "LIVER",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/hHIxJVUTm1k.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "selS9_QfgJE",
-    "text": "SPOT IT EARLY",
-    "highlight": "EARLY",
-    "style": "Warning Signs",
-    "image": "branding/health-support-studio/thumbs/selS9_QfgJE.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "eBLOQcBeKy8",
-    "text": "KNOW YOURS",
-    "highlight": "KNOW",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/eBLOQcBeKy8.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "4Qc93XJm50s",
-    "text": "SLOW YOUR HEART",
-    "highlight": "SLOW",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/iiWlBArTW3k.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "0QZTAly7ufU",
-    "text": "YEARLY SHOT?",
-    "highlight": "YEARLY",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/s6YbiShgJFY.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "kozoU8yA-M8",
-    "text": "MISSED SIGNS?",
-    "highlight": "MISSED",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/kozoU8yA-M8.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "lrtYLhglAC4",
-    "text": "BIOTIN WARNING",
-    "highlight": "BIOTIN",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/kozoU8yA-M8.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "0yLpsqNW0ms",
-    "text": "MORE ISN'T BETTER",
-    "highlight": "BETTER",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/kozoU8yA-M8.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "uMsAGx54hOs",
-    "text": "BREATHING STOPS?",
-    "highlight": "STOPS?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/uMsAGx54hOs.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "Vu2UABz5UiQ",
-    "text": "YOUR AIRWAY",
-    "highlight": "AIRWAY",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/uMsAGx54hOs.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "JKh2snHOwt0",
-    "text": "DAYTIME CLUES",
-    "highlight": "CLUES",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/uMsAGx54hOs.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "tFcfuXFqcxI",
-    "text": "PULL OVER",
-    "highlight": "OVER",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/uMsAGx54hOs.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "Mo9H_OF0pug",
-    "text": "NOT A COLD",
-    "highlight": "COLD",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Mo9H_OF0pug.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "si2Ryr0S2ac",
-    "text": "BREATHING FAST?",
-    "highlight": "FAST?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Mo9H_OF0pug.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "0-8QgqDjWcA",
-    "text": "THE TRUTH",
-    "highlight": "TRUTH",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Mo9H_OF0pug.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "f4phdkD8F6o",
-    "text": "TRUST INSTINCTS",
-    "highlight": "TRUST",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Mo9H_OF0pug.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "GS_0wLHBqjU",
-    "text": "MYTH CHECK",
-    "highlight": "MYTH",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/kozoU8yA-M8.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "avF8QGKJL1o",
-    "text": "SHAKY? SWEATY?",
-    "highlight": "SHAKY?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/avF8QGKJL1o.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "K31ccIULUKU",
-    "text": "GLUCOSE TABS",
-    "highlight": "GLUCOSE",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/avF8QGKJL1o.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "pn4GMQSBKac",
-    "text": "PILLS TOO?",
-    "highlight": "PILLS",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/avF8QGKJL1o.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "KOA8z9fM2Ks",
-    "text": "FAT SLOWS IT",
-    "highlight": "SLOWS",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/avF8QGKJL1o.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "n_s3uyypu2g",
-    "text": "1 IN 5",
-    "highlight": "5",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/n_s3uyypu2g.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "lYcQiAWimk0",
-    "text": "SILENT SIGNS",
-    "highlight": "SILENT",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/n_s3uyypu2g.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "h48AYF0_GFY",
-    "text": "TURN IT AROUND",
-    "highlight": "TURN",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/n_s3uyypu2g.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "1GwB-Chf5UU",
-    "text": "UP AT NIGHT?",
-    "highlight": "NIGHT?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/n_s3uyypu2g.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "Robmj0e-vjg",
-    "text": "RED FLAGS",
-    "highlight": "FLAGS",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Robmj0e-vjg.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "ujxj_eHWnvY",
-    "text": "SKIP THE SCAN?",
-    "highlight": "SCAN?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Robmj0e-vjg.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "FRXkiW0BGYI",
-    "text": "HURT OR HARM?",
-    "highlight": "HARM?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Robmj0e-vjg.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "6F_vs-w5vJk",
-    "text": "SEEING ZIGZAGS?",
-    "highlight": "ZIGZAGS?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/6F_vs-w5vJk.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "k6J9uFISmeo",
-    "text": "REAL DISEASE",
-    "highlight": "REAL",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/6F_vs-w5vJk.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "ryzO95V92rI",
-    "text": "TWO KIWIS?",
-    "highlight": "KIWIS?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/ryzO95V92rI.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "PEMSfgzab4A",
-    "text": "SAFE OR NOT?",
-    "highlight": "SAFE",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/ryzO95V92rI.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "EfeovUnX_7E",
-    "text": "CLEANSE MYTH",
-    "highlight": "CLEANSE",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/ryzO95V92rI.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "PLA05S0l8R0",
-    "text": "20 MINUTES",
-    "highlight": "20",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/PLA05S0l8R0.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "ko7NnOdFXlw",
-    "text": "SLEEP IN?",
-    "highlight": "SLEEP",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/PLA05S0l8R0.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "jIt8WjleHv4",
-    "text": "TIMING TRICK",
-    "highlight": "TIMING",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/PLA05S0l8R0.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "-Y7QV8hOaWo",
-    "text": "WATCH YOUR SCALE",
-    "highlight": "SCALE",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/-Y7QV8hOaWo.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "NhFdgl3sRro",
-    "text": "MORNING CHECK",
-    "highlight": "MORNING",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/-Y7QV8hOaWo.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "cDRoDt7ONO4",
-    "text": "STILL ACTIVE",
-    "highlight": "ACTIVE",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/-Y7QV8hOaWo.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "7E-aF2QzLN8",
-    "text": "COMES SLOWLY",
-    "highlight": "SLOWLY",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/-Y7QV8hOaWo.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "WfJCaMWMpMQ",
-    "text": "5X STROKE",
-    "highlight": "5X",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/WfJCaMWMpMQ.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "2Ly23cElwbQ",
-    "text": "SILENT RISK",
-    "highlight": "SILENT",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/WfJCaMWMpMQ.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "RB6DV_MII4k",
-    "text": "ASK FIRST",
-    "highlight": "ASK",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/WfJCaMWMpMQ.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "6HIp_C-EGsI",
-    "text": "STOP RINSING",
-    "highlight": "RINSING",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/6HIp_C-EGsI.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "GqZWTsnv_YQ",
-    "text": "GERMS SPLASH",
-    "highlight": "SPLASH",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/6HIp_C-EGsI.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "0bXYIiVvJuM",
-    "text": "2 HOURS",
-    "highlight": "2",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/6HIp_C-EGsI.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "nJmrtauHxiA",
-    "text": "TOO MUCH?",
-    "highlight": "TOO",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/nJmrtauHxiA.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "-KmZYkowLF4",
-    "text": "UVB RAYS",
-    "highlight": "UVB",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/nJmrtauHxiA.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "Yq5UvDcII1g",
-    "text": "TEST WHO?",
-    "highlight": "WHO?",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/nJmrtauHxiA.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "0txASoqsoNk",
-    "text": "TRY EXERCISE",
-    "highlight": "EXERCISE",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/nJmrtauHxiA.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "u0c8KnAQTcA",
-    "text": "ASK FOR BOTH",
-    "highlight": "BOTH",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/u0c8KnAQTcA.jpg",
-    "done": true
-  },
-  {
-    "youtube_id": "vSJx2JZ45NE",
-    "text": "FEEL FINE?",
-    "highlight": "FINE",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/u0c8KnAQTcA.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "HbaT76PXKso",
-    "text": "NOT ALWAYS",
-    "highlight": "ALWAYS",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/u0c8KnAQTcA.jpg",
-    "vertical": true,
-    "done": true
-  },
-  {
-    "youtube_id": "zy_xFjvaGWQ",
-    "text": "TOO MUCH?",
-    "highlight": "TOO",
-    "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/u0c8KnAQTcA.jpg",
-    "vertical": true,
-    "done": true
-  }
+ {
+  "youtube_id": "eBLOQcBeKy8",
+  "text": "KNOW YOUR NUMBERS",
+  "highlight": "NUMBERS",
+  "style": "Explainer",
+  "photo_query": "blood pressure measurement",
+  "done": true
+ },
+ {
+  "youtube_id": "Jhis4mR0Rsg",
+  "text": "NOT JUST CHEST PAIN",
+  "highlight": "CHEST",
+  "style": "Myth vs Fact",
+  "photo_query": "woman chest pain",
+  "done": true
+ },
+ {
+  "youtube_id": "SY8X5CDRW_U",
+  "text": "IS YOUR A1C OKAY?",
+  "highlight": "A1C",
+  "style": "Warning Signs",
+  "photo_query": "blood sugar test finger",
+  "done": true
+ },
+ {
+  "youtube_id": "ty-M5_xQGVA",
+  "text": "UP AT NIGHT?",
+  "highlight": "NIGHT",
+  "style": "Top Questions",
+  "image": "branding/health-support-studio/thumbs/ty-M5_xQGVA.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "ynXYX0XwDlU",
+  "text": "HOME FROM HOSPITAL?",
+  "highlight": "HOSPITAL",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/ynXYX0XwDlU.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "lIE-FuDwYEY",
+  "text": "TRUTH REVEALED",
+  "highlight": "TRUTH",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/lIE-FuDwYEY.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "2WpLrMDRE4c",
+  "text": "HIDDEN CLUE",
+  "highlight": "HIDDEN",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/2WpLrMDRE4c.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "rmcgEZjyhQ8",
+  "text": "SILENT KILLER",
+  "highlight": "KILLER",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/rmcgEZjyhQ8.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "hHIxJVUTm1k",
+  "text": "WRONG PILL?",
+  "highlight": "PILL",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/hHIxJVUTm1k.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "Y6y9rJEg5AU",
+  "text": "GOOD vs BAD",
+  "highlight": "GOOD",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Y6y9rJEg5AU.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "B8kEqFsTjXQ",
+  "text": "EVERY SECOND COUNTS",
+  "highlight": "SECOND",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/B8kEqFsTjXQ.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "spq8oOrKcWs",
+  "text": "START AT 40",
+  "highlight": "40",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/spq8oOrKcWs.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "42CvOXqrJDw",
+  "text": "DON'T WAIT",
+  "highlight": "WAIT",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/42CvOXqrJDw.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "jNmAsvC6-1A",
+  "text": "BE READY",
+  "highlight": "READY",
+  "style": "Top Questions",
+  "image": "branding/health-support-studio/thumbs/jNmAsvC6-1A.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "qayGBD_Q5aI",
+  "text": "SAY WHAT?",
+  "highlight": "WHAT?",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/qayGBD_Q5aI.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "QxaO4KhkHII",
+  "text": "AFTER 6 MONTHS?",
+  "highlight": "MONTHS?",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/QxaO4KhkHII.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "O1dW60-m5a0",
+  "text": "KNOW THIS SIGN?",
+  "highlight": "SIGN?",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/O1dW60-m5a0.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "PcF6ztyMfjU",
+  "text": "NUMB FINGERS?",
+  "highlight": "NUMB",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/PcF6ztyMfjU.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "U0Hu-5sg2sg",
+  "text": "NO SMELL?",
+  "highlight": "SMELL?",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/U0Hu-5sg2sg.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "ty-M5_xQGVA",
+  "text": "IT'S TREATABLE",
+  "highlight": "TREATABLE",
+  "style": "Top Questions",
+  "photo_query": "tired man sitting on bed at night",
+  "done": true
+ },
+ {
+  "youtube_id": "spq8oOrKcWs",
+  "text": "AGE 40?",
+  "highlight": "40?",
+  "style": "Myth vs Fact",
+  "photo_query": "woman mammogram clinic",
+  "done": true
+ },
+ {
+  "youtube_id": "rotoo0t2KJU",
+  "text": "BLUE LIPS?",
+  "highlight": "LIPS?",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/rotoo0t2KJU.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "TeXomVM-8do",
+  "text": "JUST A CRAMP?",
+  "highlight": "CRAMP?",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/TeXomVM-8do.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "Ww74ahobgq8",
+  "text": "BURNING?",
+  "highlight": "BURNING?",
+  "style": "Top Questions",
+  "image": "branding/health-support-studio/thumbs/Ww74ahobgq8.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "8U3VR4SZVD0",
+  "text": "ONLY IF OLD?",
+  "highlight": "OLD?",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/8U3VR4SZVD0.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "hPkAOHsuMfA",
+  "text": "20 SECONDS?",
+  "highlight": "SECONDS?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/hPkAOHsuMfA.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "GbUiKFvmobc",
+  "text": "7 HOURS?",
+  "highlight": "HOURS?",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/GbUiKFvmobc.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "yeRj5dGymRU",
+  "text": "1 IN 4",
+  "highlight": "4",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/yeRj5dGymRU.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "spq8oOrKcWs",
+  "text": "AGE 40?",
+  "highlight": "40?",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/spq8oOrKcWs.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "ty-M5_xQGVA",
+  "text": "IT'S TREATABLE",
+  "highlight": "TREATABLE",
+  "style": "Top Questions",
+  "image": "branding/health-support-studio/thumbs/ty-M5_xQGVA.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "7zoyfg3xtkA",
+  "text": "PREVENTS CANCER?",
+  "highlight": "CANCER?",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/7zoyfg3xtkA.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "3d0eEWWITg4",
+  "text": "JUST A COUGH?",
+  "highlight": "COUGH?",
+  "style": "Top Questions",
+  "image": "branding/health-support-studio/thumbs/3d0eEWWITg4.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "I9ZAW7lmnXA",
+  "text": "JUST A COUGH?",
+  "highlight": "COUGH?",
+  "style": "Top Questions",
+  "image": "branding/health-support-studio/thumbs/I9ZAW7lmnXA.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "3y85NO90t2k",
+  "text": "IN THE AIR?",
+  "highlight": "AIR?",
+  "style": "Top Questions",
+  "image": "branding/health-support-studio/thumbs/3y85NO90t2k.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "i3Vnq2Ie-XE",
+  "text": "WHICH ONE?",
+  "highlight": "ONE?",
+  "style": "Top Questions",
+  "image": "branding/health-support-studio/thumbs/i3Vnq2Ie-XE.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "qEEprwCcx8M",
+  "text": "IT'S JUST GAS",
+  "highlight": "GAS",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/qEEprwCcx8M.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "Hm_iZPr6trE",
+  "text": "IT DEPENDS",
+  "highlight": "DEPENDS",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/Hm_iZPr6trE.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "41PSa3dadbw",
+  "text": "JUST STRAIN",
+  "highlight": "STRAIN",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/41PSa3dadbw.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "guJ9H1hBSJQ",
+  "text": "UV GETS THROUGH",
+  "highlight": "UV",
+  "style": "Myth vs Fact",
+  "photo_query": "sun behind clouds sky",
+  "done": true
+ },
+ {
+  "youtube_id": "szIou_GtYnc",
+  "text": "IT'S A VIRUS",
+  "highlight": "VIRUS",
+  "style": "Myth vs Fact",
+  "photo_query": "person sneezing winter",
+  "done": true
+ },
+ {
+  "youtube_id": "oCFMl4v8z8w",
+  "text": "UV GETS THROUGH",
+  "highlight": "UV",
+  "style": "Myth vs Fact",
+  "photo_query": "sun behind clouds sky",
+  "done": true
+ },
+ {
+  "youtube_id": "Y76Da40x2so",
+  "text": "CRAVING ICE?",
+  "highlight": "ICE?",
+  "style": "Explainer",
+  "photo_query": "tired woman desk exhausted",
+  "done": true
+ },
+ {
+  "youtube_id": "szIou_GtYnc",
+  "text": "IT'S A VIRUS",
+  "highlight": "VIRUS",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/szIou_GtYnc.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "oCFMl4v8z8w",
+  "text": "UV GETS THROUGH",
+  "highlight": "UV",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/oCFMl4v8z8w.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "QXcgG4JNqU0",
+  "text": "5,000+ CASES",
+  "highlight": "5,000+",
+  "style": "Myth vs Fact",
+  "photo_query": "child doctor checkup",
+  "done": true
+ },
+ {
+  "youtube_id": "Y76Da40x2so",
+  "text": "CRAVING ICE?",
+  "highlight": "ICE?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Y76Da40x2so.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "QXcgG4JNqU0",
+  "text": "5,000+ CASES",
+  "highlight": "5,000+",
+  "style": "Myth vs Fact",
+  "image": "branding/health-support-studio/thumbs/QXcgG4JNqU0.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "s6YbiShgJFY",
+  "text": "BLUE LIPS?",
+  "highlight": "BLUE",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/s6YbiShgJFY.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "OiHz9XnBawU",
+  "text": "WHEN TO CALL 911?",
+  "highlight": "911?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/s6YbiShgJFY.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "29-46pnLEH8",
+  "text": "HOW CONTAGIOUS?",
+  "highlight": "CONTAGIOUS?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/QXcgG4JNqU0.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "5tTOj1g2-No",
+  "text": "SAFER TO CATCH IT?",
+  "highlight": "SAFER",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/QXcgG4JNqU0.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "BvRV8dI9XR0",
+  "text": "ALWAYS CHEWING ICE?",
+  "highlight": "ICE?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Y76Da40x2so.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "7IuLzeEE1OQ",
+  "text": "TEST FIRST?",
+  "highlight": "TEST",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Y76Da40x2so.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "9smVdZiPNgw",
+  "text": "ALWAYS EXHAUSTED?",
+  "highlight": "EXHAUSTED?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Y76Da40x2so.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "iiWlBArTW3k",
+  "text": "NOT WEAKNESS",
+  "highlight": "WEAKNESS",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/iiWlBArTW3k.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "SzCTpGI0cYc",
+  "text": "FEAR GROWS",
+  "highlight": "GROWS",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/iiWlBArTW3k.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "NYqAqpKJylE",
+  "text": "JUST RELAX?",
+  "highlight": "RELAX?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/iiWlBArTW3k.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "PBewMujNZbo",
+  "text": "INSTANT PROTECTION",
+  "highlight": "INSTANT",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/s6YbiShgJFY.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "WcDj4m69ctI",
+  "text": "TWICE A WEEK?",
+  "highlight": "TWICE",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/WcDj4m69ctI.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "Kw89cuMK6nA",
+  "text": "NIGHTLY BURN?",
+  "highlight": "BURN?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/WcDj4m69ctI.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "s6NOjj8RoDA",
+  "text": "SAFE LONG-TERM?",
+  "highlight": "SAFE",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/WcDj4m69ctI.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "L0ezFB-4X_M",
+  "text": "BRIEF RELIEF",
+  "highlight": "BRIEF",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/WcDj4m69ctI.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "rmcgEZjyhQ8",
+  "text": "HOURS MATTER",
+  "highlight": "HOURS",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/rmcgEZjyhQ8.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "B8kEqFsTjXQ",
+  "text": "CALL 911 NOW",
+  "highlight": "911",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/B8kEqFsTjXQ.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "ty-M5_xQGVA",
+  "text": "WHEN TO WORRY",
+  "highlight": "WORRY",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/ty-M5_xQGVA.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "MSMDnPoLhsk",
+  "text": "WHAT'S HIGH?",
+  "highlight": "HIGH?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/MSMDnPoLhsk.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "Y6y9rJEg5AU",
+  "text": "SILENT BUILDUP",
+  "highlight": "SILENT",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Y6y9rJEg5AU.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "hHIxJVUTm1k",
+  "text": "LIVER VS STOMACH",
+  "highlight": "LIVER",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/hHIxJVUTm1k.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "selS9_QfgJE",
+  "text": "SPOT IT EARLY",
+  "highlight": "EARLY",
+  "style": "Warning Signs",
+  "image": "branding/health-support-studio/thumbs/selS9_QfgJE.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "eBLOQcBeKy8",
+  "text": "KNOW YOURS",
+  "highlight": "KNOW",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/eBLOQcBeKy8.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "4Qc93XJm50s",
+  "text": "SLOW YOUR HEART",
+  "highlight": "SLOW",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/iiWlBArTW3k.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "0QZTAly7ufU",
+  "text": "YEARLY SHOT?",
+  "highlight": "YEARLY",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/s6YbiShgJFY.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "kozoU8yA-M8",
+  "text": "MISSED SIGNS?",
+  "highlight": "MISSED",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/kozoU8yA-M8.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "lrtYLhglAC4",
+  "text": "BIOTIN WARNING",
+  "highlight": "BIOTIN",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/kozoU8yA-M8.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "0yLpsqNW0ms",
+  "text": "MORE ISN'T BETTER",
+  "highlight": "BETTER",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/kozoU8yA-M8.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "uMsAGx54hOs",
+  "text": "BREATHING STOPS?",
+  "highlight": "STOPS?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/uMsAGx54hOs.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "Vu2UABz5UiQ",
+  "text": "YOUR AIRWAY",
+  "highlight": "AIRWAY",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/uMsAGx54hOs.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "JKh2snHOwt0",
+  "text": "DAYTIME CLUES",
+  "highlight": "CLUES",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/uMsAGx54hOs.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "tFcfuXFqcxI",
+  "text": "PULL OVER",
+  "highlight": "OVER",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/uMsAGx54hOs.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "Mo9H_OF0pug",
+  "text": "NOT A COLD",
+  "highlight": "COLD",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Mo9H_OF0pug.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "si2Ryr0S2ac",
+  "text": "BREATHING FAST?",
+  "highlight": "FAST?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Mo9H_OF0pug.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "0-8QgqDjWcA",
+  "text": "THE TRUTH",
+  "highlight": "TRUTH",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Mo9H_OF0pug.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "f4phdkD8F6o",
+  "text": "TRUST INSTINCTS",
+  "highlight": "TRUST",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Mo9H_OF0pug.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "GS_0wLHBqjU",
+  "text": "MYTH CHECK",
+  "highlight": "MYTH",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/kozoU8yA-M8.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "avF8QGKJL1o",
+  "text": "SHAKY? SWEATY?",
+  "highlight": "SHAKY?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/avF8QGKJL1o.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "K31ccIULUKU",
+  "text": "GLUCOSE TABS",
+  "highlight": "GLUCOSE",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/avF8QGKJL1o.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "pn4GMQSBKac",
+  "text": "PILLS TOO?",
+  "highlight": "PILLS",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/avF8QGKJL1o.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "KOA8z9fM2Ks",
+  "text": "FAT SLOWS IT",
+  "highlight": "SLOWS",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/avF8QGKJL1o.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "n_s3uyypu2g",
+  "text": "1 IN 5",
+  "highlight": "5",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/n_s3uyypu2g.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "lYcQiAWimk0",
+  "text": "SILENT SIGNS",
+  "highlight": "SILENT",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/n_s3uyypu2g.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "h48AYF0_GFY",
+  "text": "TURN IT AROUND",
+  "highlight": "TURN",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/n_s3uyypu2g.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "1GwB-Chf5UU",
+  "text": "UP AT NIGHT?",
+  "highlight": "NIGHT?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/n_s3uyypu2g.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "Robmj0e-vjg",
+  "text": "RED FLAGS",
+  "highlight": "FLAGS",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Robmj0e-vjg.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "ujxj_eHWnvY",
+  "text": "SKIP THE SCAN?",
+  "highlight": "SCAN?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Robmj0e-vjg.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "FRXkiW0BGYI",
+  "text": "HURT OR HARM?",
+  "highlight": "HARM?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/Robmj0e-vjg.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "6F_vs-w5vJk",
+  "text": "SEEING ZIGZAGS?",
+  "highlight": "ZIGZAGS?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/6F_vs-w5vJk.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "k6J9uFISmeo",
+  "text": "REAL DISEASE",
+  "highlight": "REAL",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/6F_vs-w5vJk.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "ryzO95V92rI",
+  "text": "TWO KIWIS?",
+  "highlight": "KIWIS?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/ryzO95V92rI.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "PEMSfgzab4A",
+  "text": "SAFE OR NOT?",
+  "highlight": "SAFE",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/ryzO95V92rI.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "EfeovUnX_7E",
+  "text": "CLEANSE MYTH",
+  "highlight": "CLEANSE",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/ryzO95V92rI.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "PLA05S0l8R0",
+  "text": "20 MINUTES",
+  "highlight": "20",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/PLA05S0l8R0.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "ko7NnOdFXlw",
+  "text": "SLEEP IN?",
+  "highlight": "SLEEP",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/PLA05S0l8R0.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "jIt8WjleHv4",
+  "text": "TIMING TRICK",
+  "highlight": "TIMING",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/PLA05S0l8R0.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "-Y7QV8hOaWo",
+  "text": "WATCH YOUR SCALE",
+  "highlight": "SCALE",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/-Y7QV8hOaWo.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "NhFdgl3sRro",
+  "text": "MORNING CHECK",
+  "highlight": "MORNING",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/-Y7QV8hOaWo.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "cDRoDt7ONO4",
+  "text": "STILL ACTIVE",
+  "highlight": "ACTIVE",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/-Y7QV8hOaWo.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "7E-aF2QzLN8",
+  "text": "COMES SLOWLY",
+  "highlight": "SLOWLY",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/-Y7QV8hOaWo.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "WfJCaMWMpMQ",
+  "text": "5X STROKE",
+  "highlight": "5X",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/WfJCaMWMpMQ.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "2Ly23cElwbQ",
+  "text": "SILENT RISK",
+  "highlight": "SILENT",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/WfJCaMWMpMQ.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "RB6DV_MII4k",
+  "text": "ASK FIRST",
+  "highlight": "ASK",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/WfJCaMWMpMQ.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "6HIp_C-EGsI",
+  "text": "STOP RINSING",
+  "highlight": "RINSING",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/6HIp_C-EGsI.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "GqZWTsnv_YQ",
+  "text": "GERMS SPLASH",
+  "highlight": "SPLASH",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/6HIp_C-EGsI.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "0bXYIiVvJuM",
+  "text": "2 HOURS",
+  "highlight": "2",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/6HIp_C-EGsI.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "nJmrtauHxiA",
+  "text": "TOO MUCH?",
+  "highlight": "TOO",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/nJmrtauHxiA.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "-KmZYkowLF4",
+  "text": "UVB RAYS",
+  "highlight": "UVB",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/nJmrtauHxiA.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "Yq5UvDcII1g",
+  "text": "TEST WHO?",
+  "highlight": "WHO?",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/nJmrtauHxiA.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "0txASoqsoNk",
+  "text": "TRY EXERCISE",
+  "highlight": "EXERCISE",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/nJmrtauHxiA.jpg",
+  "vertical": true,
+  "done": true
+ },
+ {
+  "youtube_id": "u0c8KnAQTcA",
+  "text": "ASK FOR BOTH",
+  "highlight": "BOTH",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/u0c8KnAQTcA.jpg",
+  "done": true
+ },
+ {
+  "youtube_id": "vSJx2JZ45NE",
+  "text": "FEEL FINE?",
+  "highlight": "FINE",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/u0c8KnAQTcA.jpg",
+  "vertical": true,
+  "done": false,
+  "variant": 0
+ },
+ {
+  "youtube_id": "HbaT76PXKso",
+  "text": "NOT ALWAYS",
+  "highlight": "ALWAYS",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/u0c8KnAQTcA.jpg",
+  "vertical": true,
+  "done": false,
+  "variant": 1
+ },
+ {
+  "youtube_id": "zy_xFjvaGWQ",
+  "text": "TOO MUCH?",
+  "highlight": "TOO",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/u0c8KnAQTcA.jpg",
+  "vertical": true,
+  "done": false,
+  "variant": 2
+ }
 ]
