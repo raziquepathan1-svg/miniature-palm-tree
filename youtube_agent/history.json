@@ -2369,8 +2369,7 @@
     "title": "9 in 10 Don't Know They Have Kidney Disease",
     "style": "Explainer",
     "script_file": "022-kidney-health.yaml",
-    "planned_publish_at": "2026-11-29T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "u0c8KnAQTcA",
     "short_youtube_id": "vSJx2JZ45NE",
     "short2_youtube_id": "HbaT76PXKso",
@@ -2420,6 +2419,7 @@
       "NmW6xPcSNH8",
       "vpykmOp2q2Q",
       "YEePPC_0H5w"
-    ]
+    ],
+    "publish_at": "2026-11-29T16:00:00Z"
   }
 ]
