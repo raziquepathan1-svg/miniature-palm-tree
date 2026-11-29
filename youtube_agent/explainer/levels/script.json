@@ -1,0 +1,11 @@
+[
+ {"id":"story","text":"From a single atom to a whole living person, your body is built in levels, like building blocks. Let's dive from the whole body all the way down to atoms, then build it back up."},
+ {"id":"organism","text":"The top level is you, the organism. You run on eleven organ systems that all work together. The skeleton holds you up, the muscles move you, and the nervous system controls it all."},
+ {"id":"system","text":"Let's follow one of them, the cardiovascular system. An organ system is a group of organs working together for one big job. Here, the heart and the blood vessels move blood around your whole body. Arteries carry blood away from the heart, and veins bring it back."},
+ {"id":"organ","text":"Zoom in on the heart. An organ is a structure made of two or more kinds of tissue working together. Blood leaves through the aorta and the pulmonary artery, and returns through large veins like the vena cava. Cut into its wall, and you find thick muscle."},
+ {"id":"tissue","text":"That muscle is the tissue level. A tissue is a group of similar cells doing one job. This is cardiac muscle tissue. Its cells branch and are joined by intercalated discs, so they beat together."},
+ {"id":"cell","text":"Each tissue is made of cells, the smallest living units of your body. Every cell has a membrane around it, a nucleus that holds its DNA, and tiny organelles like mitochondria that keep it alive."},
+ {"id":"chemical","text":"Go deeper still, and you reach the chemical level. Atoms join together to form molecules, like water, proteins and DNA. Everything in your body is built from them."},
+ {"id":"recap","text":"Now build it back up. Atoms and molecules make cells. Cells make tissues. Tissues make organs. Organs make organ systems. And systems make you. Each level is built from the one below it, so a problem in a single kind of cell can affect a whole system."},
+ {"id":"next","text":"That completes our foundation course. Next, we start the cardiovascular system, organ by organ, beginning with the heart: where it sits, what it is made of, and how it works."}
+]
