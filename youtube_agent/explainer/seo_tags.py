@@ -100,6 +100,9 @@ EP = {
  "eye": (["How the eye works", "Retina, rods and cones", "The blind spot"],
     ["how does the eye see", "eye anatomy", "how the eye works", "retina rods and cones", "why image is upside down on the retina", "blind spot", "optic nerve", "cornea pupil iris lens", "fovea", "color vision cones", "vision explained", "senses", "anatomy and physiology"],
     ["#eyeanatomy", "#vision", "#retina"]),
+ "mitosis": (["How do cells divide", "Mitosis phases explained", "Cell cycle and cell division"],
+    ["how do cells divide", "mitosis", "phases of mitosis", "prophase metaphase anaphase telophase", "cell division", "cell cycle", "interphase", "cytokinesis", "sister chromatids", "spindle fibers", "mitosis vs meiosis", "how many chromosomes do humans have", "cell biology"],
+    ["#mitosis", "#celldivision", "#cellbiology"]),
  "energy": (["How cells make energy", "Cellular respiration and ATP", "Mitochondria explained"],
     ["how do cells make energy", "cellular respiration", "atp", "mitochondria", "glycolysis", "krebs cycle", "citric acid cycle", "electron transport chain", "atp synthase", "why do we need oxygen", "oxidative phosphorylation", "cell biology"],
     ["#cellularrespiration", "#mitochondria", "#atp"]),
@@ -124,7 +127,7 @@ EP = {
 def tags_for(eid, short=False):
     kw, tags, _ = EP[eid]
     out, seen = [], set()
-    base = [b for b in BASE if not (eid in ("brain", "neuron", "spine", "autonomic", "endocrine", "digestive", "kidney", "immune", "skin", "musc", "lymph", "eye", "ear", "smelltaste", "repro", "cell", "dna", "energy") and b == "cardiovascular system")]
+    base = [b for b in BASE if not (eid in ("brain", "neuron", "spine", "autonomic", "endocrine", "digestive", "kidney", "immune", "skin", "musc", "lymph", "eye", "ear", "smelltaste", "repro", "cell", "dna", "energy", "mitosis") and b == "cardiovascular system")]
     for t in tags + (["shorts", "anatomy shorts"] if short else []) + base:
         if t.lower() not in seen and sum(len(x) + 3 for x in out) + len(t) + 3 <= 480:
             out.append(t); seen.add(t.lower())

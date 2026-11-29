@@ -1,0 +1,5 @@
+[
+ {"id":"case","text":"Before a cell splits, it lines up all of its chromosomes in one perfect row."},
+ {"id":"twist","text":"If even one is not attached, the cell stops and waits."},
+ {"id":"clue","text":"So what happens the moment they are all attached?"}
+]
