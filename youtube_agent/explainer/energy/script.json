@@ -1,0 +1,10 @@
+[
+ {"id":"story","text":"Every day, your body makes and recycles roughly its own weight in a tiny energy molecule called ATP. Where does all that energy come from? Inside your cells, it starts with the food you eat. Let's follow one sugar."},
+ {"id":"glucose","text":"Food is broken down into glucose, a sugar carried in your blood. Glucose enters a cell through special protein transporters in the cell membrane."},
+ {"id":"glycolysis","text":"Step one is glycolysis, in the cytoplasm. The cell spends two ATP to start, then splits glucose into two smaller pieces called pyruvate. It gains a little energy, a net of two ATP, and this step does not need oxygen."},
+ {"id":"krebs","text":"Step two happens inside the mitochondria. The pyruvate enters the inner space, called the matrix, and is fed into a loop of reactions called the Krebs cycle. Each turn strips off energy-rich electrons and releases carbon dioxide, the same carbon dioxide you breathe out."},
+ {"id":"etc","text":"Step three is on the folded inner membrane. The electrons are passed along a chain of protein complexes, like a relay. Their energy is used to pump hydrogen ions across the membrane. At the end, oxygen catches the electrons and forms water. That is why you need to breathe oxygen."},
+ {"id":"synthase","text":"Now the hydrogen ions flow back through a protein called ATP synthase. It spins like a tiny turbine, and each turn builds new ATP. This is where most of your energy is made, about thirty ATP from one glucose."},
+ {"id":"atp","text":"ATP is the cell's energy coin. When its last phosphate breaks off, energy is released, and that energy powers your muscles, your nerve signals and almost every job in the cell."},
+ {"id":"recap","text":"Remember the three steps. Glycolysis in the cytoplasm. The Krebs cycle in the matrix. And the electron transport chain with ATP synthase on the inner membrane. Next time, how one cell divides into two."}
+]
