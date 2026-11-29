@@ -40,6 +40,19 @@ def main() -> None:
         for v in youtube.videos().list(part="snippet,status", id=",".join(ids[k:k + 50])).execute()["items"]:
             if v["status"]["privacyStatus"] != "public":
                 private[v["id"]] = v
+    if "--delete" in sys.argv and sys.argv[sys.argv.index("--delete") + 1].startswith("status:"):
+        # read-only: "delete" input = "status:ID1 ID2 ..." prints each video's state (privacy, upload, rejection)
+        ids2 = [x.replace("status:", "") for x in sys.argv[sys.argv.index("--delete") + 1:]]
+        got = {v["id"]: v for v in youtube.videos().list(part="snippet,status", id=",".join(ids2)).execute()["items"]}
+        for i in ids2:
+            v = got.get(i)
+            if not v:
+                print(f"STATUS {i} | NOT RETURNED BY THE API (deleted or not visible)")
+                continue
+            s2 = v["status"]
+            print(f"STATUS {i} | {s2.get('privacyStatus')} | upload={s2.get('uploadStatus')} | "
+                  f"rejection={s2.get('rejectionReason', '-')} | failure={s2.get('failureReason', '-')} | {v['snippet']['title']}")
+        return
     if "--delete" in sys.argv:
         for vid in sys.argv[sys.argv.index("--delete") + 1:]:
             if vid not in private or vid in known:
