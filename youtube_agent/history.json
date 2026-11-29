@@ -2426,7 +2426,7 @@
     "date": "2026-11-29T11:42:12",
     "topic": "Why you should keep an up-to-date medication list",
     "requested_topic": "Why you should keep an up-to-date medication list",
-    "title": "The 1 List That Could Save Your Life in an Emergency",
+    "title": "Can You Name Every Medicine You Take?",
     "style": "Explainer",
     "script_file": "031-medication-list-long.yaml",
     "planned_publish_at": "2026-11-30T16:00:00Z",
@@ -2435,6 +2435,47 @@
     "short_youtube_id": "ARDRL7zRIco",
     "short2_youtube_id": "6Jl1q7VdpLE",
     "short3_youtube_id": "J2dqHbmVRJc",
-    "preview": "previews/mCs-ogZEI88.mp4"
+    "preview": "previews/mCs-ogZEI88.mp4",
+    "pin_question": "Do you keep a list of your medicines, or does someone in your family? Where do you keep it? Share below.",
+    "packages": [
+      {
+        "title": "Medication List: What to Write and Why It Saves Lives",
+        "thumbnail_text": "WRITE IT NOW",
+        "thumbnail_highlight": "NOW"
+      },
+      {
+        "title": "Can You Name Every Medicine You Take?",
+        "thumbnail_text": "ER TEST",
+        "thumbnail_highlight": "ER"
+      },
+      {
+        "title": "The One List to Keep in Your Wallet",
+        "thumbnail_text": "NEED THIS?",
+        "thumbnail_highlight": "NEED"
+      },
+      {
+        "title": "Why Every Adult Needs a Medicine List",
+        "thumbnail_text": "ER ASKS FIRST",
+        "thumbnail_highlight": "FIRST"
+      },
+      {
+        "title": "Acetaminophen Twice? The Mix-Up in Cold Medicines",
+        "thumbnail_text": "LIVER RISK",
+        "thumbnail_highlight": "LIVER"
+      }
+    ],
+    "chosen": {
+      "title": "Can You Name Every Medicine You Take?",
+      "thumbnail_text": "ER TEST",
+      "thumbnail_highlight": "ER"
+    },
+    "social_keywords": "medication list · medicine safety · acetaminophen · prescription safety · emergency room",
+    "social_hashtags": [
+      "MedicationSafety",
+      "MedicineList",
+      "HealthTips",
+      "PatientSafety",
+      "HealthEducation"
+    ]
   }
 ]
