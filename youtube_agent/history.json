@@ -2429,8 +2429,7 @@
     "title": "Can You Name Every Medicine You Take?",
     "style": "Explainer",
     "script_file": "031-medication-list-long.yaml",
-    "planned_publish_at": "2026-11-30T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "VhcbgmCIRXE",
     "short_youtube_id": "uOHBI08qmyo",
     "short2_youtube_id": "CVn1DU_2sx4",
@@ -2483,6 +2482,7 @@
       "Doctors Already Know",
       "Supplements Are Not Medicine"
     ],
-    "shorts_remade": "2026-11-29T13:29:00Z"
+    "shorts_remade": "2026-11-29T13:29:00Z",
+    "publish_at": "2026-11-30T16:00:00Z"
   }
 ]
