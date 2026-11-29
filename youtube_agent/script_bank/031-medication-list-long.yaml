@@ -288,3 +288,17 @@ plan:
       footage_query: "family kitchen table smiling"
       narration: >-
         Learn exactly what to put on it in our full video, on the Health Support Studio YouTube channel.
+story:
+  open: >-
+    Imagine Joan. She takes several medicines, and last night she ended up in the emergency room, but she could not name
+    them all. By the end of this video, you will know the one list that could have helped, and one common mix up to avoid.
+  twist: >-
+    Remember Joan? Here is the twist. She was taking acetaminophen, and also a cold and flu product that contains it too,
+    and taking both can lead to an overdose that damages the liver. A list makes overlaps easier to spot.
+  end: >-
+    So what should Joan do? Write a list of every medicine, vitamin, and supplement, keep it current, and bring it to every
+    health visit, including the emergency room.
+  short_cliff: >-
+    Joan takes acetaminophen for pain, and a cold and flu pill for her cough. Is that safe?
+  reel_answer: >-
+    The answer: not necessarily. Many cold and flu products contain acetaminophen, and taking both can damage the liver. Keep a medicine list and show it to your pharmacist.
