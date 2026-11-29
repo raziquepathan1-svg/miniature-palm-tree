@@ -100,6 +100,9 @@ EP = {
  "eye": (["How the eye works", "Retina, rods and cones", "The blind spot"],
     ["how does the eye see", "eye anatomy", "how the eye works", "retina rods and cones", "why image is upside down on the retina", "blind spot", "optic nerve", "cornea pupil iris lens", "fovea", "color vision cones", "vision explained", "senses", "anatomy and physiology"],
     ["#eyeanatomy", "#vision", "#retina"]),
+ "tissue": (["4 types of tissue", "Epithelial connective muscle nervous tissue", "Histology basics"],
+    ["types of tissue", "4 types of tissue", "what is a tissue", "epithelial tissue", "connective tissue", "muscle tissue", "nervous tissue", "skeletal cardiac smooth muscle", "intercalated discs", "histology", "how do wounds heal", "levels of organization", "anatomy and physiology"],
+    ["#histology", "#tissues", "#anatomy"]),
  "mitosis": (["How do cells divide", "Mitosis phases explained", "Cell cycle and cell division"],
     ["how do cells divide", "mitosis", "phases of mitosis", "prophase metaphase anaphase telophase", "cell division", "cell cycle", "interphase", "cytokinesis", "sister chromatids", "spindle fibers", "mitosis vs meiosis", "how many chromosomes do humans have", "cell biology"],
     ["#mitosis", "#celldivision", "#cellbiology"]),
@@ -127,7 +130,7 @@ EP = {
 def tags_for(eid, short=False):
     kw, tags, _ = EP[eid]
     out, seen = [], set()
-    base = [b for b in BASE if not (eid in ("brain", "neuron", "spine", "autonomic", "endocrine", "digestive", "kidney", "immune", "skin", "musc", "lymph", "eye", "ear", "smelltaste", "repro", "cell", "dna", "energy", "mitosis") and b == "cardiovascular system")]
+    base = [b for b in BASE if not (eid in ("brain", "neuron", "spine", "autonomic", "endocrine", "digestive", "kidney", "immune", "skin", "musc", "lymph", "eye", "ear", "smelltaste", "repro", "cell", "dna", "energy", "mitosis", "tissue") and b == "cardiovascular system")]
     for t in tags + (["shorts", "anatomy shorts"] if short else []) + base:
         if t.lower() not in seen and sum(len(x) + 3 for x in out) + len(t) + 3 <= 480:
             out.append(t); seen.add(t.lower())
