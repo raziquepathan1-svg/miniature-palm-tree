@@ -2371,11 +2371,10 @@
     "script_file": "022-kidney-health.yaml",
     "planned_publish_at": "2026-11-29T16:00:00Z",
     "awaiting_approval": true,
-    "youtube_id": "NmW6xPcSNH8",
+    "youtube_id": "vpykmOp2q2Q",
     "short_youtube_id": "vSJx2JZ45NE",
     "short2_youtube_id": "HbaT76PXKso",
     "short3_youtube_id": "zy_xFjvaGWQ",
-    "preview": "previews/NmW6xPcSNH8.mp4",
     "pin_question": "Has anyone in your family ever been told to get their kidneys checked? What made them go? Share below.",
     "packages": [
       {
@@ -2416,6 +2415,9 @@
       "HealthTips",
       "DiabetesAwareness",
       "HealthEducation"
+    ],
+    "replaced_ids": [
+      "NmW6xPcSNH8"
     ]
   }
 ]
