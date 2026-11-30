@@ -362,3 +362,17 @@ plan:
     - On YouTube
     footage_query: pharmacy counter
     narration: Learn how to read every part of the label in our full video, on the Health Support Studio YouTube channel.
+story:
+  open: >-
+    Imagine Marcus. He is sixty one, he takes a blood thinner, and his knee hurts, so he grabs a pain reliever from the
+    shelf and swallows it without reading the label. By the end of this video, you will know the warning he missed.
+  twist: >-
+    Remember Marcus? Here is the twist. Pain relievers like ibuprofen carry a stomach bleeding warning, and the risk is
+    higher if you are sixty or older or take a blood thinner, so he should have asked a doctor first.
+  end: >-
+    So what should Marcus do? Read the active ingredient and the warnings first, ask a pharmacist when in doubt, never
+    double up on the same medicine, and call Poison Control or nine one one if someone takes too much.
+  short_cliff: >-
+    Marcus is sixty one, he takes a blood thinner, and he grabs a pain reliever for his knee. Should he just take it?
+  reel_answer: >-
+    The answer: no. Many pain relievers carry a stomach bleeding warning, and the risk is higher at sixty or older, or with a blood thinner. Read the label and ask a pharmacist first.
