@@ -2484,5 +2484,20 @@
     ],
     "shorts_remade": "2026-11-29T13:29:00Z",
     "publish_at": "2026-11-30T16:00:00Z"
+  },
+  {
+    "date": "2026-11-30T08:11:40",
+    "topic": "How to read an over-the-counter medicine label",
+    "requested_topic": "How to read an over-the-counter medicine label",
+    "title": "How to Read a Medicine Label (Most People Skip This)",
+    "style": "Explainer",
+    "script_file": "072-medicine-label-reading.yaml",
+    "planned_publish_at": "2026-12-01T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "GLZb1jevUvY",
+    "short_youtube_id": "QXm-ynj7VJE",
+    "short2_youtube_id": "oh4-BgBmSZI",
+    "short3_youtube_id": "wI7Ijt9louU",
+    "preview": "previews/GLZb1jevUvY.mp4"
   }
 ]
