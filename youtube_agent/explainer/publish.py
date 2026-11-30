@@ -66,12 +66,29 @@ def main() -> None:
                 q.pop("update_status", None)
                 QUEUE.write_text(json.dumps(queue, indent=1, ensure_ascii=False))
                 print(f"New publish time: {q['id']} -> {q['publish_at']}")
+            if q.get("youtube_id") and q.get("move_playlist"):   # owner (Nov 2026): fix videos filed in the wrong playlist
+                old_title = q["move_playlist"].strip().lower()
+                pls, req = {}, api.playlists().list(part="snippet", mine=True, maxResults=50)
+                while req is not None:
+                    resp = req.execute()
+                    pls.update({it["snippet"]["title"].strip().lower(): it["id"] for it in resp.get("items", [])})
+                    req = api.playlists().list_next(req, resp)
+                if old_title in pls:
+                    items = api.playlistItems().list(part="id", playlistId=pls[old_title], videoId=q["youtube_id"], maxResults=50).execute()
+                    for it in items.get("items", []):
+                        api.playlistItems().delete(id=it["id"]).execute()
+                        print(f"  Removed {q['id']} from playlist: {q['move_playlist']}")
+                if q.get("playlist"):
+                    add_to_playlists(q["youtube_id"], [q["playlist"]], about=ABOUT)
+                q.pop("move_playlist", None)
+                QUEUE.write_text(json.dumps(queue, indent=1, ensure_ascii=False))
+                print(f"Moved playlist: {q['id']} -> {q.get('playlist')}")
             if q.get("youtube_id") and q.get("update"):
                 body = {"id": q["youtube_id"], "snippet": {"title": q["title"][:100], "description": q["description"][:5000],
                                                          "tags": q["tags"], "categoryId": "27", "defaultLanguage": "en-US",
                                                          "defaultAudioLanguage": "en-US"}}
                 api.videos().update(part="snippet", body=body).execute()
-                if q.get("thumbnail"):
+                if q.get("thumbnail") and (QDIR / q["thumbnail"]).exists():
                     try:
                         api.thumbnails().set(videoId=q["youtube_id"], media_body=MediaFileUpload(str(QDIR / q["thumbnail"]))).execute()
                     except HttpError as e:
