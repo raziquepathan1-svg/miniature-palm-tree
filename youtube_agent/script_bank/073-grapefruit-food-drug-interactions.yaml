@@ -246,7 +246,7 @@ plan:
     - Many medicines interact
     - Drowsiness and falls
     - More in our next video
-    footage_query: glass of wine table
+    footage_query: pharmacist talking to customer
     narration: Alcohol interacts with many medicines, including pain relievers, sleep aids, allergy medicines and some diabetes
       medicines. It can increase drowsiness, cause falls, or harm the liver and stomach. It is such a common problem that
       we cover it in its own video in this series.
@@ -376,3 +376,17 @@ plan:
     footage_query: pharmacy counter
     narration: Learn the other foods that clash with common medicines in our full video, on the Health Support Studio YouTube
       channel.
+story:
+  open: >-
+    Imagine Ruth. She takes a cholesterol pill every night, and every morning she has a glass of grapefruit juice, because
+    the pill is hours away. By the end of this video, you will know whether that is safe.
+  twist: >-
+    Remember Ruth? Here is the twist. The effect of grapefruit on the body can last a day or more, so spacing the juice and
+    the pill hours apart may not be enough.
+  end: >-
+    So what should Ruth do? Ask her doctor or pharmacist whether her specific medicine clashes with grapefruit, read the
+    label, and call her doctor for new dizziness, muscle pain, or unusual bleeding.
+  short_cliff: >-
+    Ruth takes her cholesterol pill at night and drinks grapefruit juice in the morning. Is spacing them hours apart enough?
+  reel_answer: >-
+    The answer: not always. The effect of grapefruit can last a day or more, so ask your doctor or pharmacist about your specific medicine.
