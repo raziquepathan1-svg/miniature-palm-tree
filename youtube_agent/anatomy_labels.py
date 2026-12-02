@@ -56,9 +56,56 @@ def _text(d: ImageDraw.ImageDraw, xy, text: str, size: int, color, alpha: float,
     return d.textbbox(xy, text, font=f, anchor=anchor)
 
 
+def _flow_layer(spec: dict, w: int, h: int, t: float) -> Image.Image | None:
+    """Owner, Dec 2 ("make it like my reference video"): glowing particles that travel along a path inside the
+    picture (air down the windpipe, a medicine along the gut...). spec["flows"] = [{path: [[x, y], ...] (fractions of
+    the frame at the start of the clip), color: [r, g, b], n: 10, speed: 0.12 (path per second), start: 0.5,
+    end: 6, size: 9}]. The picture zooms slowly about its centre (zoom = 1 + 0.02 t), so the path follows it."""
+    flows = spec.get("flows")
+    if not flows:
+        return None
+    from PIL import ImageFilter
+
+    z = min(1.0 + 0.02 * t, 1.16)
+    glow = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    core = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    gd, cd = ImageDraw.Draw(glow), ImageDraw.Draw(core)
+    s = h / 720
+    for fl in flows:
+        t0, t1 = float(fl.get("start", 0)), float(fl.get("end", 99))
+        if t < t0 or t > t1:
+            continue
+        fade = min(_ease((t - t0) / 0.6), 1 - _ease((t - t1) / 0.6)) if t1 < 90 else _ease((t - t0) / 0.6)
+        pts = [(0.5 + (px - 0.5) * z, 0.5 + (py - 0.5) * z) for px, py in fl["path"]]
+        seg = [((pts[i + 1][0] - pts[i][0]), (pts[i + 1][1] - pts[i][1])) for i in range(len(pts) - 1)]
+        lens = [(dx * dx + dy * dy) ** 0.5 for dx, dy in seg]
+        total = sum(lens) or 1.0
+        n, col = int(fl.get("n", 10)), tuple(fl.get("color", [255, 190, 80]))
+        r = float(fl.get("size", 9)) * s
+        for k in range(n):
+            u = (((t - t0) * float(fl.get("speed", 0.12))) + k / n) % 1.0
+            dist, i = u * total, 0
+            while i < len(lens) - 1 and dist > lens[i]:
+                dist -= lens[i]
+                i += 1
+            f = min(1.0, dist / lens[i]) if lens[i] else 0.0
+            x = (pts[i][0] + seg[i][0] * f) * w
+            y = (pts[i][1] + seg[i][1] * f) * h
+            edge = min(1.0, u / 0.08, (1 - u) / 0.08)  # particles fade in and out at the ends of the path
+            a = int(255 * fade * max(edge, 0))
+            gd.ellipse([x - r * 2.2, y - r * 2.2, x + r * 2.2, y + r * 2.2], fill=col + (int(110 * a / 255),))
+            cd.ellipse([x - r * 0.7, y - r * 0.7, x + r * 0.7, y + r * 0.7], fill=(255, 255, 255, a))
+            cd.ellipse([x - r, y - r, x + r, y + r], outline=col + (a,), width=max(2, int(2 * s)))
+    glow = glow.filter(ImageFilter.GaussianBlur(7 * s))
+    return Image.alpha_composite(glow, core)
+
+
 def frame(spec: dict, w: int, h: int, t: float) -> Image.Image:
     """The label layer (transparent) at time t."""
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    fl_layer = _flow_layer(spec, w, h, t)
+    if fl_layer is not None:
+        img = Image.alpha_composite(img, fl_layer)
     d = ImageDraw.Draw(img)
     s = h / 720
     until = float(spec.get("until", 99))
