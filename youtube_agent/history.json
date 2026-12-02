@@ -2562,7 +2562,7 @@
     "date": "2026-12-02T11:32:09",
     "topic": "Storing and disposing of medicines safely: myths vs facts",
     "requested_topic": "Storing and disposing of medicines safely: myths vs facts",
-    "title": "Your Medicine Cabinet Is the Wrong Place for Pills",
+    "title": "Where Should You Store Your Medicines?",
     "style": "Myth vs Fact",
     "script_file": "075-medicine-storage-disposal.yaml",
     "planned_publish_at": "2026-12-03T16:00:00Z",
@@ -2571,6 +2571,47 @@
     "short_youtube_id": "GDgSQN7Grz8",
     "short2_youtube_id": "A2LtLNBiBP0",
     "short3_youtube_id": "L8D8EboRnEM",
-    "preview": "previews/JWQ34YYhz_Q.mp4"
+    "preview": "previews/JWQ34YYhz_Q.mp4",
+    "pin_question": "Where do you keep your medicines at home right now, and would you change it after this video? Share below.",
+    "packages": [
+      {
+        "title": "Is Your Bathroom the Wrong Place for Pills?",
+        "thumbnail_text": "HEAT DAMAGE",
+        "thumbnail_highlight": "HEAT"
+      },
+      {
+        "title": "Where Should You Store Your Medicines?",
+        "thumbnail_text": "NOT HERE",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "How to Throw Away Old Medicines Safely",
+        "thumbnail_text": "NO FLUSHING",
+        "thumbnail_highlight": "FLUSHING"
+      },
+      {
+        "title": "Are Child-Resistant Caps Really Child-Proof?",
+        "thumbnail_text": "NOT QUITE",
+        "thumbnail_highlight": "QUITE"
+      },
+      {
+        "title": "Your Medicine Cabinet Is the Wrong Place for Pills",
+        "thumbnail_text": "MOVE THEM",
+        "thumbnail_highlight": "MOVE"
+      }
+    ],
+    "chosen": {
+      "title": "Where Should You Store Your Medicines?",
+      "thumbnail_text": "NOT HERE",
+      "thumbnail_highlight": "NOT"
+    },
+    "social_keywords": "store medicine safely · medicine cabinet · expired medicine · dispose of medicine · child safety",
+    "social_hashtags": [
+      "MedicationSafety",
+      "MedicineCabinet",
+      "SafeDisposal",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
