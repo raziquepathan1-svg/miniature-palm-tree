@@ -2557,5 +2557,20 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-02T16:00:00Z"
+  },
+  {
+    "date": "2026-12-02T11:32:09",
+    "topic": "Storing and disposing of medicines safely: myths vs facts",
+    "requested_topic": "Storing and disposing of medicines safely: myths vs facts",
+    "title": "Your Medicine Cabinet Is the Wrong Place for Pills",
+    "style": "Myth vs Fact",
+    "script_file": "075-medicine-storage-disposal.yaml",
+    "planned_publish_at": "2026-12-03T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "JWQ34YYhz_Q",
+    "short_youtube_id": "GDgSQN7Grz8",
+    "short2_youtube_id": "A2LtLNBiBP0",
+    "short3_youtube_id": "L8D8EboRnEM",
+    "preview": "previews/JWQ34YYhz_Q.mp4"
   }
 ]
