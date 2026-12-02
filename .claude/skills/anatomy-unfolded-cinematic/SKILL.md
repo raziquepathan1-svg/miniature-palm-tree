@@ -79,18 +79,17 @@ social_post.py posts the _fb file to Facebook + Instagram when it exists (YouTub
 - Implemented in Stage.focus() + Stage.picture() (ecg/osm_cell.py: zoom_through). Any focus() followed by a new picture
   becomes a zoom-through automatically; a picture without a focus before it is a cross-fade (use for side-steps, not depth).
 
-## HOUSE STYLE FROM 2 DEC 2026: "glass body" cinematic (owner approved the sample: "That was very nice I love it")
-Owner's reference: a caffeine Short (translucent glowing x-ray body, camera never stops, things move inside).
-From R1 (Respiratory, Mon 14 Dec) every NEW video uses this look; earlier scheduled videos stay as they are.
-- LOOK: dark cinematic 3D, translucent glowing glass-like adult body on a deep navy-black background, organs softly lit
-  in natural colours, blue rim light, floating particles. Image prompts end with the style line (right third empty dark,
-  no text/labels, adult proportions). The whiteboard style is retired for new videos.
+## HOUSE STYLE FROM 2 DEC 2026: whiteboard art + "live" cinematic motion (owner decided)
+Owner's reference: a caffeine Short (translucent glowing body, camera never stops, things move inside). Two samples were made
+(dark glass body, and the same techniques on our whiteboard art). Owner, 2 Dec: "Yes white board is good because our moto
+is to teach students." So:
+- LOOK: KEEP the realistic whiteboard watercolor art for all long videos and Shorts (clear anatomy for students).
+  The dark glass-body 3D style is used ONLY for thumbnails (as before) and may open a Short in the first seconds.
 - CAMERA NEVER STOPS: slow continuous push-in on every shot; dives (zoom-through) from one level into the next.
-- LIVE MOTION: glowing particles flow along the real path (air, blood, signals, drugs); pulses at the active spot
-  (e.g. SA node). If the owner sends Flow image-to-video clips (8 s, one motion line per shot), use the clips as the base.
-- MAGNIFIER CIRCLE: a round close-up pops out of the part being explained (link line + glow ring), then the camera
-  dives into it.
-- LABELS STAY (curriculum rule): every part gets its proper name in white with a coloured neon glow and a pointer line
-  ending in a ring + dot exactly on the part.
-- CAPTIONS: word-by-word, 4-word groups, bottom centre, white with black outline, current word gold.
-- Engine: ecg/glass.py (approved sample; view(), particles(), label(), inset(), caption()).
+- LIVE MOTION: particles flow along the real path (air, blood, signals, drugs); pulses at the active spot (e.g. SA node).
+  If the owner sends Flow image-to-video clips (8 s, one motion line per shot), use the clips as the base.
+- MAGNIFIER CIRCLE: a round close-up pops out of the part being explained (link line + ring), then the camera dives into it.
+- LABELS STAY (curriculum rule): every part gets its proper name with a pointer line ending in a ring + dot on the part
+  (dark coloured text on the white board).
+- CAPTIONS: word-by-word, 4-word groups, bottom centre, white with black outline, current word highlighted.
+- Engine: ecg/glass.py (approved sample engine; view(), particles(), label(), inset(), caption()).
