@@ -2504,7 +2504,7 @@
     "date": "2026-12-01T09:17:52",
     "topic": "Grapefruit and other foods that interact with medicines",
     "requested_topic": "Grapefruit and other foods that interact with medicines",
-    "title": "The Breakfast Fruit That Can Clash With Your Medicine",
+    "title": "Can You Drink Grapefruit Juice With Your Medicine?",
     "style": "Warning Signs",
     "script_file": "073-grapefruit-food-drug-interactions.yaml",
     "planned_publish_at": "2026-12-02T16:00:00Z",
@@ -2515,6 +2515,47 @@
     "short3_youtube_id": "PK5OuB4LwOo",
     "replaced_ids": [
       "hvXG_3BEy_4"
+    ],
+    "pin_question": "Do you drink grapefruit juice or eat grapefruit with your morning pills? Did you know about this before today? Share below.",
+    "packages": [
+      {
+        "title": "Can You Drink Grapefruit Juice With Your Medicine?",
+        "thumbnail_text": "HOURS APART?",
+        "thumbnail_highlight": "HOURS"
+      },
+      {
+        "title": "Grapefruit and Medicine: What You Need to Know",
+        "thumbnail_text": "ASK FIRST",
+        "thumbnail_highlight": "FIRST"
+      },
+      {
+        "title": "Which Foods Clash With Your Medicine?",
+        "thumbnail_text": "GRAPEFRUIT?",
+        "thumbnail_highlight": "GRAPEFRUIT"
+      },
+      {
+        "title": "Is Grapefruit Safe With Statins?",
+        "thumbnail_text": "NOT ALWAYS",
+        "thumbnail_highlight": "ALWAYS"
+      },
+      {
+        "title": "The Breakfast Fruit That Can Clash With Your Medicine",
+        "thumbnail_text": "ONE GLASS",
+        "thumbnail_highlight": "GLASS"
+      }
+    ],
+    "chosen": {
+      "title": "Can You Drink Grapefruit Juice With Your Medicine?",
+      "thumbnail_text": "HOURS APART?",
+      "thumbnail_highlight": "HOURS"
+    },
+    "social_keywords": "grapefruit and medicine · drug interactions · statins · warfarin · medication safety",
+    "social_hashtags": [
+      "MedicationSafety",
+      "DrugInteractions",
+      "Grapefruit",
+      "HealthTips",
+      "HealthEducation"
     ]
   }
 ]
