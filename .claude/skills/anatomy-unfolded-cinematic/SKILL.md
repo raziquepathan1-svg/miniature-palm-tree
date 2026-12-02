@@ -78,3 +78,19 @@ social_post.py posts the _fb file to Facebook + Instagram when it exists (YouTub
 - Then STOP: hold on the new level while we explain it with labels + pointers, then ZOOM AGAIN into the next point.
 - Implemented in Stage.focus() + Stage.picture() (ecg/osm_cell.py: zoom_through). Any focus() followed by a new picture
   becomes a zoom-through automatically; a picture without a focus before it is a cross-fade (use for side-steps, not depth).
+
+## HOUSE STYLE FROM 2 DEC 2026: "glass body" cinematic (owner approved the sample: "That was very nice I love it")
+Owner's reference: a caffeine Short (translucent glowing x-ray body, camera never stops, things move inside).
+From R1 (Respiratory, Mon 14 Dec) every NEW video uses this look; earlier scheduled videos stay as they are.
+- LOOK: dark cinematic 3D, translucent glowing glass-like adult body on a deep navy-black background, organs softly lit
+  in natural colours, blue rim light, floating particles. Image prompts end with the style line (right third empty dark,
+  no text/labels, adult proportions). The whiteboard style is retired for new videos.
+- CAMERA NEVER STOPS: slow continuous push-in on every shot; dives (zoom-through) from one level into the next.
+- LIVE MOTION: glowing particles flow along the real path (air, blood, signals, drugs); pulses at the active spot
+  (e.g. SA node). If the owner sends Flow image-to-video clips (8 s, one motion line per shot), use the clips as the base.
+- MAGNIFIER CIRCLE: a round close-up pops out of the part being explained (link line + glow ring), then the camera
+  dives into it.
+- LABELS STAY (curriculum rule): every part gets its proper name in white with a coloured neon glow and a pointer line
+  ending in a ring + dot exactly on the part.
+- CAPTIONS: word-by-word, 4-word groups, bottom centre, white with black outline, current word gold.
+- Engine: ecg/glass.py (approved sample; view(), particles(), label(), inset(), caption()).
