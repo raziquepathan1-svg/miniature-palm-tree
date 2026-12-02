@@ -1100,5 +1100,41 @@
   "variant": 2,
   "scene": true,
   "done": true
+ },
+ {
+  "youtube_id": "5P0ecBHdFAI",
+  "text": "HOURS APART?",
+  "highlight": "HOURS",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/5P0ecBHdFAI.jpg"
+ },
+ {
+  "youtube_id": "7Hor9LAWRO8",
+  "text": "PILL CLASH?",
+  "highlight": "CLASH",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/5P0ecBHdFAI.jpg",
+  "vertical": true,
+  "variant": 0
+ },
+ {
+  "youtube_id": "DcXxzXtmQxc",
+  "text": "KEEP IT STEADY",
+  "highlight": "STEADY",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/scenes/food.png",
+  "vertical": true,
+  "variant": 1,
+  "scene": true
+ },
+ {
+  "youtube_id": "PK5OuB4LwOo",
+  "text": "A DAY OR MORE",
+  "highlight": "DAY",
+  "style": "Explainer",
+  "image": "branding/health-support-studio/thumbs/scenes/clock.png",
+  "vertical": true,
+  "variant": 2,
+  "scene": true
  }
 ]
