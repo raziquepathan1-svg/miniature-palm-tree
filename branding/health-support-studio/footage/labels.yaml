@@ -248,7 +248,6 @@
     - {text: "Rectum", at: [0.16, 0.82], to: [0.45, 0.84], start: 4.6}
   note: {text: "Slow movement lets stool dry out and get stuck", start: 5.8}
 16x9_copd_lungs.mp4:
-  approved: false
   words: [copd lungs, copd windpipe, healthy lungs windpipe, what is copd]
   title: "The Lungs"
   labels:
@@ -259,7 +258,6 @@
   until: 5.0
   note: {text: "COPD makes it harder to breathe air out", start: 5.2}
 16x9_copd_air_sacs.mp4:
-  approved: false
   words: [emphysema air sacs, damaged air sacs, alveoli]
   title: "The Air Sacs"
   labels:
@@ -269,7 +267,6 @@
   until: 5.0
   note: {text: "Damaged air sacs cannot move air in and out well", start: 5.2}
 16x9_copd_airway.mp4:
-  approved: false
   words: [chronic bronchitis airway, narrowed airway, inflamed airway]
   title: "The Airway"
   labels:
