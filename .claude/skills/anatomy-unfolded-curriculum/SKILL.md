@@ -57,3 +57,18 @@ Cardiovascular series (first):
  Diseases:   11 High blood pressure | 12 Atherosclerosis + coronary artery disease | 13 Heart attack | 14 Heart failure
              15 Arrhythmias + AFib | 16 Valve disease | 17 Stroke (from the vessels) | 18 How to protect your heart (prevention)
 Earlier videos that fit a slot (heart electrical, heart valves, arrhythmia, blood pressure...) are linked as that slot or remade with labels.
+
+## COMPLETENESS RULE (owner, 2 Dec 2026, permanent)
+Owner: "And every system we need to finish every thing like this" + "in disease section main important disease that are
+common now we keep later while our page grow and student ask about diseases we make more videos".
+For EVERY system, before moving to the next system:
+1. Run a gap check against a standard A&P syllabus (OpenStax Anatomy & Physiology 2e chapters for that system):
+   list what is covered, what is missing, and present it to the owner.
+2. ANATOMY must be complete: location, every organ, its parts and layers, named vessels/nerves, the tissues/cells it is made of.
+3. PHYSIOLOGY must be complete: how each organ works, the cycle/steps, numbers students need, nerve + hormone control.
+4. DISEASES: only the MAIN COMMON diseases now (incl. ones common in India/Asia), each with warning signs, when to call
+   the local emergency number, and PREVENTION. Rare diseases wait until the channel grows and students ask in comments.
+5. Practical/first-aid video where the system has one (e.g. CPR + AED for cardiovascular, choking for airways).
+Cardiovascular final plan: C1-C6 done; C7 cardiac cycle/output/ECG/nerve control; C8 arteries+veins map, pulse points,
+fetal circulation, BP hormones, edema; C9 common diseases (stroke FAST, PAD, rheumatic heart disease, fainting/low BP);
+C10 CPR + AED. Then Respiratory.
