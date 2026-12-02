@@ -224,7 +224,7 @@ plan:
     - Some strong opioids
     - Fentanyl patches
     - Only if no take back
-    footage_query: fentanyl patch box
+    footage_query: medicine disposal box
     narration: The flush list includes certain medicines that could be especially harmful, even deadly, with just one dose
       if someone else took them, such as some strong opioid pain medicines. For these, quick disposal is safest. A used fentanyl
       patch, for example, still has medicine in it. Fold it sticky sides together, and flush it if take back is not available.
@@ -369,3 +369,17 @@ plan:
     - On YouTube
     footage_query: pharmacy counter
     narration: Learn how to safely get rid of old medicines in our full video, on the Health Support Studio YouTube channel.
+story:
+  open: >-
+    Imagine Sandra. She keeps all her medicines in the bathroom cabinet, and the bottles are within easy reach of her
+    toddler. By the end of this video, you will know why both of those are mistakes, and where the pills should go.
+  twist: >-
+    Remember Sandra? Here is the twist. Showers make the bathroom hot and humid, which can damage some medicines, and a
+    child resistant cap does not make a bottle childproof, so storage up and away is the real protection.
+  end: >-
+    So what should Sandra do? Move her medicines to a cool, dry high shelf, keep them up and away from children every
+    time, clean out old medicines once a year, and call Poison Control if a child swallows one.
+  short_cliff: >-
+    Sandra keeps all her medicines in the bathroom cabinet. Is that the best place for pills?
+  reel_answer: >-
+    The answer: no. Showers make the bathroom hot and humid, which can damage some medicines. A cool, dry high shelf is better.
