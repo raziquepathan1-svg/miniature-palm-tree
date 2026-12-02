@@ -247,3 +247,33 @@
     - {text: "Hard stool stuck", at: [0.74, 0.3], to: [0.65, 0.55], start: 4.2}
     - {text: "Rectum", at: [0.16, 0.82], to: [0.45, 0.84], start: 4.6}
   note: {text: "Slow movement lets stool dry out and get stuck", start: 5.8}
+16x9_copd_lungs.mp4:
+  approved: false
+  words: [copd lungs, copd windpipe, healthy lungs windpipe, what is copd]
+  title: "The Lungs"
+  labels:
+    - {text: "Windpipe (trachea)", at: [0.31, 0.27], to: [0.495, 0.25], start: 0.6}
+    - {text: "Airways (bronchi)", at: [0.69, 0.30], to: [0.545, 0.36], start: 1.2}
+    - {text: "Right lung", at: [0.29, 0.52], to: [0.42, 0.46], start: 1.8}
+    - {text: "Left lung", at: [0.71, 0.55], to: [0.58, 0.46], start: 2.4}
+  until: 5.0
+  note: {text: "COPD makes it harder to breathe air out", start: 5.2}
+16x9_copd_air_sacs.mp4:
+  approved: false
+  words: [emphysema air sacs, damaged air sacs, alveoli]
+  title: "The Air Sacs"
+  labels:
+    - {text: "Airway", at: [0.66, 0.20], to: [0.51, 0.28], start: 0.6}
+    - {text: "Healthy air sacs", at: [0.30, 0.82], to: [0.40, 0.66], start: 1.2}
+    - {text: "Emphysema damage", at: [0.66, 0.84], to: [0.60, 0.60], start: 1.8}
+  until: 5.0
+  note: {text: "Damaged air sacs cannot move air in and out well", start: 5.2}
+16x9_copd_airway.mp4:
+  approved: false
+  words: [chronic bronchitis airway, narrowed airway, inflamed airway]
+  title: "The Airway"
+  labels:
+    - {text: "Healthy open airway", at: [0.30, 0.24], to: [0.30, 0.46], start: 0.6}
+    - {text: "Narrowed airway", at: [0.72, 0.24], to: [0.66, 0.47], start: 1.2}
+  until: 5.0
+  note: {text: "Swelling and mucus narrow the airway", start: 5.2}

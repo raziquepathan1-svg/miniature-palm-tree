@@ -44,7 +44,7 @@ plan:
     - layout: "bullets"
       heading: "What Is COPD?"
       points: ["Chronic obstructive pulmonary disease", "Airways narrowed and inflamed", "Air sacs damaged", "Hard to breathe out"]
-      footage_query: "medical illustration lungs"
+      footage_query: "copd lungs windpipe"
       narration: >-
         COPD stands for chronic obstructive pulmonary disease. It is a group of lung diseases that block airflow and make it
         hard to breathe. The airways become inflamed, thickened and full of mucus, and the tiny air sacs at the ends lose
@@ -52,7 +52,7 @@ plan:
     - layout: "bullets"
       heading: "Emphysema and Bronchitis"
       points: ["Emphysema: damaged air sacs", "Chronic bronchitis: inflamed airways", "Many people have both", "Both are COPD"]
-      footage_query: "doctor explaining anatomy model"
+      footage_query: "emphysema air sacs"
       narration: >-
         You may have heard of emphysema and chronic bronchitis. Both are types of COPD. In emphysema, the walls between the
         air sacs are damaged, so the lungs cannot move oxygen into the blood as well. In chronic bronchitis, the lining of the
@@ -60,7 +60,7 @@ plan:
     - layout: "bullets"
       heading: "The Main Cause: Smoking"
       points: ["Most cases linked to smoking", "Cigarettes, pipes, cigars", "Secondhand smoke", "Damage builds over years"]
-      footage_query: "man smoking cigarette"
+      footage_query: "no smoking sign"
       narration: >-
         The main cause of COPD in the United States is smoking. Most people with COPD smoke or used to smoke. Cigarettes cause
         most cases, but pipes, cigars and other tobacco can too. Breathing secondhand smoke also raises the risk. The damage
@@ -126,7 +126,7 @@ plan:
     - layout: "big_number"
       heading: "Quit Smoking"
       points: ["Number 1", "Step to slow COPD"]
-      footage_query: "broken cigarette close up"
+      footage_query: "no smoking sign"
       narration: >-
         The single most important thing a person with COPD who smokes can do is quit. Quitting slows the loss of lung
         function, reduces symptoms and flare ups, and helps you live longer, at any age and any stage. It is never too late.
@@ -279,3 +279,17 @@ plan:
       footage_query: "older couple walking park"
       narration: >-
         Learn more about COPD in our full video, on the Health Support Studio YouTube channel.
+story:
+  open: >-
+    Imagine Arthur. He is sixty four, he has smoked for years, and he coughs every morning, which he calls his smoker's
+    cough. Lately he gets out of breath on the stairs. By the end of this video, you will know what that cough might mean.
+  twist: >-
+    Remember Arthur? Here is the twist. A long lasting cough is not normal for anyone, and it is often one of the first
+    signs of COPD, which a simple breathing test called spirometry can check.
+  end: >-
+    So what should Arthur do? Ask his doctor for a breathing test, quit smoking with free help at one eight hundred QUIT
+    NOW, use his inhalers as prescribed, and call 911 for severe trouble breathing.
+  short_cliff: >-
+    Arthur has coughed every morning for years and calls it a smoker's cough. Is that normal?
+  reel_answer: >-
+    The answer: no. A long lasting cough is not normal for anyone, and it can be an early sign of COPD. Ask your doctor about a simple breathing test.
