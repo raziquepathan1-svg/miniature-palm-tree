@@ -135,6 +135,21 @@ def _key_frames(src: Path, height: int, sink, shows: list[tuple[float, float]] |
     return w, h, fps
 
 
+def _same_length(a: Path, b: Path) -> bool:
+    """True when two media files are within a second of each other in length."""
+    import re
+    import subprocess
+
+    from .editor import ffmpeg_bin
+
+    def dur(f: Path) -> float:
+        err = subprocess.run([ffmpeg_bin(), "-hide_banner", "-i", str(f)], capture_output=True, text=True).stderr
+        m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", err)
+        return int(m.group(1)) * 3600 + int(m.group(2)) * 60 + float(m.group(3)) if m else -1.0
+
+    return abs(dur(a) - dur(b)) < 1.0
+
+
 def add_presenter(video: Path, shows: list[tuple[float, float]], cfg: dict, workdir: Path) -> Path:
     """The lip-synced presenter in the bottom-right corner during `shows` (start, end seconds) of the video.
     Returns the original video if anything fails, so the day's video is never lost."""
@@ -150,7 +165,15 @@ def add_presenter(video: Path, shows: list[tuple[float, float]], cfg: dict, work
                         "-af", "acompressor=threshold=-28dB:ratio=6:attack=5:release=80,loudnorm=I=-14:TP=-1",
                         str(wav)], check=True)
         print(f"    Corner presenter: lip-syncing {len(clips)} clips to the narration on Kaggle...")
-        lip = lipsync(clips, wav, workdir / "presenter_lipsync.mp4", cfg.get("engine", "wav2lip"))
+        lip_file = workdir / "presenter_lipsync.mp4"
+        lip = None
+        if lip_file.exists() and lip_file.stat().st_size > 1_000_000 and _same_length(lip_file, video):
+            # Dec 3: a page fix (fix-scene / add-presenter with said+clip) keeps the sound, so the lip-sync the daily
+            # run already made fits: no second Kaggle wait.
+            print("    Corner presenter: reusing the lip-sync from the daily run")
+            lip = lip_file
+        if not lip:
+            lip = lipsync(clips, wav, lip_file, cfg.get("engine", "wav2lip"))
         if not lip:
             print("    (Corner presenter skipped: lip-sync did not come back)")
             return video
