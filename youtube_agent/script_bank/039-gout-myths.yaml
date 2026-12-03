@@ -27,7 +27,7 @@ plan:
     - layout: "title"
       heading: "Gout Myths"
       points: ["What really causes the pain"]
-      footage_query: "man holding foot pain"
+      footage_query: "gout foot big toe"
       narration: >-
         You go to bed feeling fine, and wake up at night with your big toe on fire, so painful that even a bedsheet hurts.
         That is often how gout begins. Gout is one of the most painful kinds of arthritis, but it is also one of the most
@@ -43,7 +43,7 @@ plan:
     - layout: "bullets"
       heading: "What Causes Gout?"
       points: ["Too much uric acid", "Forms sharp crystals", "Crystals collect in joints", "Body attacks them"]
-      footage_query: "medical illustration foot joint"
+      footage_query: "gout crystals joint"
       narration: >-
         What causes gout? Uric acid is a normal waste product in the blood. When there is too much of it, it can form tiny,
         needle shaped crystals that collect in and around joints. The immune system sees the crystals as invaders and attacks
@@ -51,7 +51,7 @@ plan:
     - layout: "warning"
       heading: "Signs of a Gout Flare"
       points: ["Sudden, severe joint pain", "Red, hot, swollen joint", "Often the big toe", "Often starts at night"]
-      footage_query: "swollen foot close up"
+      footage_query: "gout foot big toe"
       narration: >-
         A gout flare usually comes on fast, often at night. The joint becomes extremely painful, swollen, red or purple, and
         hot to the touch. The big toe is the most common place, but gout can also affect the ankle, foot, knee, wrist, elbow
@@ -109,7 +109,7 @@ plan:
     - layout: "myth_fact"
       heading: "Wine Is Safe for Gout"
       points: ["Only beer causes flares", "Any alcohol can trigger gout"]
-      footage_query: "wine glasses table"
+      footage_query: "kitchen table water glass"
       narration: >-
         Myth three: only beer causes gout, so wine is safe. Fact: beer and liquor raise uric acid the most, but studies show
         any type of alcohol, including wine, can trigger a gout flare, especially when you drink several drinks at once. If
@@ -117,7 +117,7 @@ plan:
     - layout: "myth_fact"
       heading: "The Pain Will Just Go Away"
       points: ["Flares stop, so no treatment needed", "Untreated gout gets worse"]
-      footage_query: "man holding foot pain"
+      footage_query: "doctor talking patient office"
       narration: >-
         Myth four: once the flare goes away, the gout is gone. Fact: the crystals stay in the body between flares. Without
         treatment, flares usually come more often, last longer, and spread to more joints. Over years, uric acid can form
@@ -133,7 +133,7 @@ plan:
     - layout: "bullets"
       heading: "How Gout Is Diagnosed"
       points: ["History and exam", "Fluid from the joint", "Uric acid blood test", "Imaging sometimes"]
-      footage_query: "doctor examining foot"
+      footage_query: "doctor looking at blood test results"
       narration: >-
         How is gout diagnosed? Your doctor will ask about your symptoms and examine the joint. The most certain test is taking
         a small amount of fluid from the joint with a needle and looking for uric acid crystals under a microscope. A blood
@@ -150,7 +150,7 @@ plan:
     - layout: "bullets"
       heading: "Home Care During a Flare"
       points: ["Rest the joint", "Ice for 20 minutes", "Raise the joint", "Drink plenty of water"]
-      footage_query: "ice pack foot"
+      footage_query: "man resting couch"
       narration: >-
         At home during a flare, rest the joint and keep weight off it. Put ice wrapped in a cloth on the joint for about
         twenty minutes at a time, several times a day. Raise the joint on a pillow. Drink plenty of water, and avoid alcohol
@@ -199,7 +199,7 @@ plan:
     - layout: "bullets"
       heading: "Gout and Your Heart and Kidneys"
       points: ["Linked to heart disease", "Linked to kidney disease", "Check blood pressure", "Check sugar and cholesterol"]
-      footage_query: "blood pressure monitor arm"
+      footage_query: "gout kidneys uric acid"
       narration: >-
         Gout is linked to heart disease, high blood pressure, diabetes and kidney disease. That does not mean gout causes all
         of them, but they often go together. If you have gout, ask your doctor to check your blood pressure, blood sugar,
@@ -270,7 +270,7 @@ plan:
     - layout: "title"
       heading: "Big Toe on Fire?"
       points: ["It could be gout"]
-      footage_query: "man holding foot pain"
+      footage_query: "gout foot big toe"
       narration: >-
         Waking up at night with your big toe red, swollen and on fire is a classic sign of gout.
     - layout: "myth_fact"
@@ -286,3 +286,17 @@ plan:
       footage_query: "man walking outdoors"
       narration: >-
         Learn more gout myths in our full video, on the Health Support Studio YouTube channel.
+story:
+  open: >-
+    Imagine Calvin. He wakes at night with a big toe that is red, hot, and so swollen he cannot stand a bedsheet on it. He
+    plans to wait it out, because the pain will pass. By the end of this video, you will know why that is a mistake.
+  twist: >-
+    Remember Calvin? Here is the twist. Once the flare goes away, the crystals stay in the body, and without treatment the
+    flares come more often, last longer, and spread to more joints.
+  end: >-
+    So what should Calvin do? See his doctor, treat the flare, ask about daily medicine to lower uric acid, keep taking it
+    during a flare, and get care the same day for fever, chills, or a very ill feeling.
+  short_cliff: >-
+    Calvin's swollen toe pain faded after a few days. Is the gout gone?
+  reel_answer: >-
+    The answer: no. The crystals stay in the body between flares, and without treatment flares usually come more often and spread to more joints.

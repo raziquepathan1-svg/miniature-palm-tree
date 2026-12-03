@@ -274,3 +274,29 @@
     - {text: "Narrowed airway", at: [0.72, 0.24], to: [0.66, 0.47], start: 1.2}
   until: 5.0
   note: {text: "Swelling and mucus narrow the airway", start: 5.2}
+16x9_gout_foot.mp4:
+  approved: false
+  words: [gout foot big toe, swollen big toe]
+  title: "A Gout Flare"
+  labels:
+    - {text: "Swollen, painful big toe", at: [0.30, 0.55], to: [0.385, 0.84], start: 0.6}
+    - {text: "Healthy foot", at: [0.82, 0.60], to: [0.74, 0.78], start: 1.4}
+  until: 5.0
+  note: {text: "Gout often starts in the big toe joint", start: 5.2}
+16x9_gout_joint.mp4:
+  approved: false
+  words: [gout crystals joint, uric acid crystals]
+  title: "Inside the Joint"
+  labels:
+    - {text: "Uric acid crystals", at: [0.78, 0.32], to: [0.53, 0.50], start: 0.6}
+    - {text: "Swollen, inflamed joint", at: [0.29, 0.80], to: [0.40, 0.62], start: 1.4}
+  until: 5.0
+  note: {text: "Sharp crystals cause sudden pain and swelling", start: 5.2}
+16x9_gout_kidneys.mp4:
+  approved: false
+  words: [gout kidneys uric acid, kidneys filter uric acid]
+  title: "The Kidneys"
+  labels:
+    - {text: "Kidneys filter uric acid", at: [0.72, 0.82], to: [0.60, 0.68], start: 0.6}
+  until: 5.0
+  note: {text: "Healthy kidneys remove uric acid in the urine", start: 5.2}
