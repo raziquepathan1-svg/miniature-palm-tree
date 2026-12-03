@@ -71,6 +71,9 @@ class Stage:
         self.text, self.sub, self.lead, self.pop, self.panel, self.title = kit
         self.img, self.labels = None, []
         self.pending = None                                           # a focus() waiting to become a zoom-through
+        self.last_part = None                                         # last labelled part: default dive point
+        self.auto_zoom = True                                         # OWNER RULE (27 Nov, re-told 3 Dec): every picture
+                                                                      # change is an infinite-zoom dive, never a plain fade
 
     def picture(self, im, t, dur=XF):
         if self.pending is not None:
@@ -79,9 +82,14 @@ class Stage:
             if cam_entry in self.bd.cam and t + 0.6 - ts >= 1.0:
                 self.bd.cam.remove(cam_entry)
                 return self.zoom_through(im, pt, ts, t + 0.6)
+        if self.auto_zoom and self.img is not None:                   # no focus() given: dive into the last labelled part
+            pt = self.last_part or (960, 540)
+            ts = t - 1.0
+            self.clear(ts - 0.4)
+            return self.zoom_through(im, pt, ts, t + 0.6)
         new = self.pop(im, 960, 540, w=1920, t=t, dur=dur)
         if self.img is not None:
-            self.bd.erase(t + dur + 0.15, [self.img], 0.05)          # old picture removed only once the new one covers it
+            self.bd.erase(t + dur + 0.15, [self.img], 0)          # old picture removed only once the new one covers it
         self.img = new
         self.bd.camera(t, 960, 540, 1.0, dur + 0.4)                   # glide back to the full view while dissolving
         return new
@@ -101,6 +109,7 @@ class Stage:
         tx = self.text(name, LX, y, size, col, t)
         ln = self.lead([(LX - 12, y - 4), ((LX - 12 + part[0]) / 2, y - 4 + (part[1] - y) * 0.2), part], t - 0.05, col, 4, 0.5, arrow=True)
         self.labels += [tx, ln]
+        self.last_part = part
         self.cv.glow(t + 0.3, part, 2.2, 40, col)
         return tx
 
@@ -123,7 +132,7 @@ class Stage:
         self.bd.camera(te, 960, 540, K, 0)                            # identical view, now the full-resolution picture
         self.bd.camera(te + 0.02, 960, 540, 1.0, 1.3)                  # ...and settle back out to the whole picture
         gone = [small] + ([self.img] if self.img is not None else [])
-        self.bd.erase(te + 0.06, gone, 0.02)
+        self.bd.erase(te + 0.06, gone, 0)
         self.img = full
         return full
 

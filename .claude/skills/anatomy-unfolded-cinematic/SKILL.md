@@ -93,3 +93,12 @@ is to teach students." So:
   (dark coloured text on the white board).
 - CAPTIONS: word-by-word, 4-word groups, bottom centre, white with black outline, current word highlighted.
 - Engine: ecg/glass.py (approved sample engine; view(), particles(), label(), inset(), caption()).
+
+## ENFORCED IN CODE (owner, 3 Dec 2026: "Why you forget that rule again... again and again I am reminding you")
+C7 went out for review with plain fades + a 1-2 frame flash at every picture change. Never again:
+- Stage.picture() (ecg/osm_cell.py) now ALWAYS dives (infinite zoom) into the last labelled part when no focus() was
+  given; auto_zoom is True by default. Do not turn it off.
+- Old picture is removed without a fade (erase dur 0): the fading copy used to be drawn ON TOP = the flash.
+- captions.burn() runs ecg/qc.py on every finished video and REFUSES (raises) if any flash/glitch is found.
+- Before sending ANY video to the owner: run qc.py, watch the transitions, and check every rule in this file
+  (zoom dives, live motion, labels with pointers, word captions, labels never cut off by the camera).
