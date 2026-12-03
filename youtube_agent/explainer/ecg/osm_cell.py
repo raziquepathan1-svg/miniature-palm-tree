@@ -86,6 +86,11 @@ class Stage:
             pt = self.last_part or (960, 540)
             ts = t - 1.0
             self.clear(ts - 0.4)
+            lc = getattr(self, "_last_clear", None)
+            if lc and lc[0] > ts - 0.4:                               # labels must be gone BEFORE the dive starts
+                ids = {id(i) for i in lc[1]}                          # drop the later erase, or its fading copy redraws them
+                self.bd.erases = [e for e in self.bd.erases if not (e[0] > ts - 0.4 and ids & set(e[2]))]
+                self.bd.erase(ts - 0.4, lc[1], 0.4)
             return self.zoom_through(im, pt, ts, t + 0.6)
         new = self.pop(im, 960, 540, w=1920, t=t, dur=dur)
         if self.img is not None:
@@ -97,6 +102,7 @@ class Stage:
     def clear(self, t):
         if self.labels:
             self.bd.erase(t, self.labels, 0.5)
+            self._last_clear = (t, list(self.labels))
         self.labels = []
 
     def say(self, s, x, y, size, col, t, anchor="l"):
@@ -128,7 +134,7 @@ class Stage:
         dur = te - ts
         self.bd.camera(ts, cx, cy, Z, dur)
         small = self.pop(feather(im, 0.05), cx, cy, w=vw * K, t=ts + 0.2 * dur, dur=0.5 * dur)
-        full = self.pop(im, 960, 540, w=1920, t=te, dur=0.02)
+        full = self.pop(im, 960, 540, w=1920, t=te - 0.001, dur=0.001)   # fully opaque on the very frame the camera jumps
         self.bd.camera(te, 960, 540, K, 0)                            # identical view, now the full-resolution picture
         self.bd.camera(te + 0.02, 960, 540, 1.0, 1.3)                  # ...and settle back out to the whole picture
         gone = [small] + ([self.img] if self.img is not None else [])
