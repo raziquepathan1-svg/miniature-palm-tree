@@ -2623,8 +2623,7 @@
     "script_file": "035-sunscreen-skin-cancer-myths.yaml",
     "series": "Healthy Habits",
     "episode": 2,
-    "planned_publish_at": "2026-12-04T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "cwDjFgqoWKM",
     "replaced_ids": [
       "cx2ENIMFfL8",
@@ -2679,6 +2678,7 @@
       "SunSafety",
       "HealthTips",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-04T16:00:00Z"
   }
 ]
