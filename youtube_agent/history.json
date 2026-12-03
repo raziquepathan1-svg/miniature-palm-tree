@@ -2613,5 +2613,20 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-03T16:00:00Z"
+  },
+  {
+    "date": "2026-12-03T04:34:59",
+    "topic": "Sunscreen and skin cancer: myths vs facts",
+    "requested_topic": "Sunscreen and skin cancer: myths vs facts",
+    "title": "Sunscreen Myths That Put Your Skin at Risk",
+    "style": "Myth vs Fact",
+    "script_file": "035-sunscreen-skin-cancer-myths.yaml",
+    "series": "Healthy Habits",
+    "episode": 2,
+    "planned_publish_at": "2026-12-04T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "cx2ENIMFfL8",
+    "short_youtube_id": "vimW3LG13B8",
+    "preview": "previews/cx2ENIMFfL8.mp4"
   }
 ]
