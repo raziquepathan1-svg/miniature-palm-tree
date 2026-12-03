@@ -26,6 +26,19 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:   # only code, queue files and the Shorts (~200 MB instead of the whole 2+ GB repo; checkout took 13 min on 3 Dec)
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/*/
+            !/*.mp4
+            /youtube_agent/**/*.py
+            /youtube_agent/**/*.json
+            /youtube_agent/**/*.yaml
+            /youtube_agent/**/*.yml
+            /explainer_queue/*.json
+            /explainer_queue/*.txt
+            /explainer_queue/*_short*.mp4
       - name: Use the newest files
         run: git fetch -q origin "${{ github.ref_name }}" && git reset -q --hard FETCH_HEAD
       - uses: actions/setup-python@v5
