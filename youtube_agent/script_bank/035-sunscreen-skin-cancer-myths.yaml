@@ -27,7 +27,7 @@ plan:
     - layout: "title"
       heading: "Sunscreen Myths"
       points: ["That put your skin at risk"]
-      footage_query: "applying sunscreen beach"
+      footage_query: "sunscreen hands"
       narration: >-
         Skin cancer is the most common cancer in the United States, and most cases are linked to too much sun. Yet many people
         skip sunscreen on cloudy days, use far too little, or believe darker skin cannot burn. Here are the biggest sunscreen myths, and how to spot skin cancer early, when it is easiest to treat.
@@ -50,7 +50,7 @@ plan:
     - layout: "bullets"
       heading: "Who Is at Higher Risk"
       points: ["Fair skin that burns easily", "Many or unusual moles", "Family history of skin cancer", "Many past sunburns"]
-      footage_query: "woman freckles sunlight"
+      footage_query: "sun shining sky"
       narration: >-
         Anyone can get skin cancer, but the risk is higher for people with fair skin that burns easily, light hair, and light
         eyes. Having many moles or unusual moles, a family history of skin cancer, a history of sunburns, especially
@@ -66,7 +66,7 @@ plan:
     - layout: "myth_fact"
       heading: "Cloudy Days Are Safe"
       points: ["No sun, no need for sunscreen", "UV rays pass through clouds"]
-      footage_query: "cloudy sky beach"
+      footage_query: "cloudy sky"
       narration: >-
         Myth two: you do not need sunscreen on cloudy days. Fact: most UV rays pass right through clouds. Many people get
         their worst sunburns on cool or cloudy days, because they do not feel the heat and stay out longer. Check the UV index
@@ -74,7 +74,7 @@ plan:
     - layout: "myth_fact"
       heading: "A Base Tan Protects You"
       points: ["Tan first to prevent burns", "A tan is skin damage"]
-      footage_query: "woman tanning beach"
+      footage_query: "tanning bed salon"
       narration: >-
         Myth three: getting a base tan protects you from sunburn. Fact: a tan is your skin's response to injury from UV rays.
         A tan gives very little protection, about the same as a very low SPF sunscreen, and the damage that caused it raises
@@ -122,7 +122,7 @@ plan:
     - layout: "myth_fact"
       heading: "Once a Day Is Enough"
       points: ["Morning sunscreen lasts all day", "Reapply every 2 hours"]
-      footage_query: "family beach sunscreen"
+      footage_query: "applying sunscreen face"
       narration: >-
         Myth five: if you put sunscreen on in the morning, you are covered all day. Fact: sunscreen wears off. Reapply at
         least every two hours when outside, and right after swimming, sweating or towel drying. Water resistant sunscreens
@@ -130,7 +130,7 @@ plan:
     - layout: "myth_fact"
       heading: "Sunscreen Is Toxic"
       points: ["Sunscreen chemicals are dangerous", "Sun damage is the proven risk"]
-      footage_query: "sunscreen bottle beach"
+      footage_query: "sunscreen bottle close up"
       narration: >-
         Myth six: sunscreen is toxic and does more harm than good. Fact: the FDA is studying some sunscreen ingredients, but
         there is no evidence that they cause harm in people at normal use, while the harm from UV rays is well proven. If you
@@ -139,7 +139,7 @@ plan:
     - layout: "bullets"
       heading: "Spray Sunscreen Tips"
       points: ["Spray until skin glistens", "Rub it in", "Not on the face directly", "Avoid breathing it in"]
-      footage_query: "spray sunscreen arm"
+      footage_query: "sunscreen bottle label"
       narration: >-
         Spray sunscreens are convenient, but easy to underuse. Spray until your skin glistens, then rub it in to make sure it
         covers evenly. Do not spray directly on the face. Spray it into your hands and apply it, to avoid breathing it in.
@@ -171,7 +171,7 @@ plan:
     - layout: "bullets"
       heading: "Water, Snow and Sand"
       points: ["Reflect the sun's rays", "Higher altitude, stronger UV", "Reapply more often", "Protect your eyes"]
-      footage_query: "snow skiing mountains"
+      footage_query: "tree shade park"
       narration: >-
         Water, sand and snow reflect UV rays, which increases your exposure. Snow can reflect most of the sun's UV rays, so
         skiers can burn badly, even on cold days. UV also gets stronger at higher altitudes. At the beach, on the water, or on
@@ -244,7 +244,7 @@ plan:
     - layout: "outro"
       heading: "Remember"
       points: ["Protect every day", "Use enough, reapply", "Know the ABCDEs"]
-      footage_query: "family beach shade"
+      footage_query: "tree shade park"
       narration: >-
         Remember: protect your skin every day, use enough sunscreen and reapply, and know the ABCDEs of melanoma. Share this
         with someone who loves the beach. This video is for education only, not medical advice. Like and subscribe to Health
@@ -257,7 +257,7 @@ plan:
     - layout: "title"
       heading: "Using Enough Sunscreen?"
       points: ["Most people do not"]
-      footage_query: "applying sunscreen beach"
+      footage_query: "sunscreen hands"
       narration: >-
         Most people use only a quarter to half of the sunscreen they need.
     - layout: "bullets"
@@ -271,6 +271,6 @@ plan:
     - layout: "outro"
       heading: "Full Video"
       points: ["On YouTube"]
-      footage_query: "family beach shade"
+      footage_query: "tree shade park"
       narration: >-
         Learn more sun safety myths in our full video, on the Health Support Studio YouTube channel.
