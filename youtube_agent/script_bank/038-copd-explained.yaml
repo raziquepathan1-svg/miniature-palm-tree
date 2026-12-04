@@ -93,7 +93,7 @@ plan:
     - layout: "myth_fact"
       heading: "Just a Smoker's Cough"
       points: ["A daily cough is normal for smokers", "It can be early COPD"]
-      footage_query: "man coughing outdoors"
+      footage_query: "man coughing into elbow"
       narration: >-
         Myth: a daily cough is just normal for a smoker. Fact: a long lasting cough is not normal for anyone. It is often one
         of the first signs of COPD, sometimes years before shortness of breath appears. If you smoke or used to smoke and have
@@ -135,7 +135,7 @@ plan:
     - layout: "myth_fact"
       heading: "Too Late to Quit"
       points: ["The damage is done, why bother?", "Quitting helps at any stage"]
-      footage_query: "older man smiling outdoors"
+      footage_query: "older woman smiling outdoors"
       narration: >-
         Myth: I already have COPD, so there is no point in quitting. Fact: lung damage from COPD cannot be fully reversed, but
         quitting slows how fast it gets worse. People who quit have fewer flare ups, better breathing, and longer lives than
@@ -225,7 +225,7 @@ plan:
     - layout: "bullets"
       heading: "Mood and COPD"
       points: ["Anxiety and breathlessness", "Depression is common", "Support groups help", "Talk to your doctor"]
-      footage_query: "man sad sitting"
+      footage_query: "man looking tired window"
       narration: >-
         Living with COPD can be hard. Feeling short of breath can cause anxiety, which makes breathing even harder. Depression
         is also common. Both are treatable. Talk to your doctor if you feel anxious, hopeless, or are losing interest in
@@ -249,7 +249,7 @@ plan:
     - layout: "outro"
       heading: "Remember"
       points: ["Lasting cough? Get tested", "Quit smoking", "Ask about pulmonary rehab"]
-      footage_query: "older couple walking park"
+      footage_query: "older man walking park"
       narration: >-
         Remember: a cough that will not go away deserves a breathing test, quitting smoking helps at any stage, and pulmonary
         rehab can help you breathe and live better. Share this with someone who has a smoker's cough. This video is for
@@ -276,7 +276,7 @@ plan:
     - layout: "outro"
       heading: "Full Video"
       points: ["On YouTube"]
-      footage_query: "older couple walking park"
+      footage_query: "older man walking park"
       narration: >-
         Learn more about COPD in our full video, on the Health Support Studio YouTube channel.
 story:
