@@ -2680,5 +2680,20 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-04T16:00:00Z"
+  },
+  {
+    "date": "2026-12-04T07:47:27",
+    "topic": "COPD: symptoms, causes and how to breathe easier",
+    "requested_topic": "COPD: symptoms, causes and how to breathe easier",
+    "title": "Smoker's Cough or COPD? Signs You Shouldn't Ignore",
+    "style": "Explainer",
+    "script_file": "038-copd-explained.yaml",
+    "planned_publish_at": "2026-12-05T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "k76ozM3D0hI",
+    "short_youtube_id": "M6aFhewVy2I",
+    "short2_youtube_id": "9n7io5N_Wwo",
+    "short3_youtube_id": "AXlB3cfvXJ8",
+    "preview": "previews/k76ozM3D0hI.mp4"
   }
 ]
