@@ -2688,8 +2688,7 @@
     "title": "Is a Daily Cough Normal for Smokers?",
     "style": "Explainer",
     "script_file": "038-copd-explained.yaml",
-    "planned_publish_at": "2026-12-05T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "FRYmj5hvbhI",
     "short_youtube_id": "M6aFhewVy2I",
     "replaced_ids": [
@@ -2744,6 +2743,7 @@
       "SmokersCough",
       "HealthTips",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-05T16:00:00Z"
   }
 ]
