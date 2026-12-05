@@ -2745,5 +2745,22 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-05T16:00:00Z"
+  },
+  {
+    "date": "2026-12-05T16:01:44",
+    "topic": "Gout: myths vs facts",
+    "requested_topic": "Gout: myths vs facts",
+    "title": "Gout Myths: Why Your Big Toe Is on Fire",
+    "style": "Myth vs Fact",
+    "script_file": "039-gout-myths.yaml",
+    "series": "Healthy Habits",
+    "episode": 3,
+    "planned_publish_at": "2026-12-06T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "2BiNINE0SXc",
+    "short_youtube_id": "Ek_x3GglBNk",
+    "short2_youtube_id": "41G_gM-6rSo",
+    "short3_youtube_id": "3KdBjeQfQSY",
+    "preview": "previews/2BiNINE0SXc.mp4"
   }
 ]
