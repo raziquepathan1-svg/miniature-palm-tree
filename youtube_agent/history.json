@@ -2685,7 +2685,7 @@
     "date": "2026-12-04T07:47:27",
     "topic": "COPD: symptoms, causes and how to breathe easier",
     "requested_topic": "COPD: symptoms, causes and how to breathe easier",
-    "title": "Smoker's Cough or COPD? Signs You Shouldn't Ignore",
+    "title": "Is a Daily Cough Normal for Smokers?",
     "style": "Explainer",
     "script_file": "038-copd-explained.yaml",
     "planned_publish_at": "2026-12-05T16:00:00Z",
@@ -2703,6 +2703,47 @@
       "Just a Smoker's Cough",
       "Too Late to Quit"
     ],
-    "shorts_remade": "2026-12-05T09:47:16Z"
+    "shorts_remade": "2026-12-05T09:47:16Z",
+    "pin_question": "Has anyone in your family had a cough that would not go away for weeks? What finally got it checked? Share below.",
+    "packages": [
+      {
+        "title": "Is a Daily Cough Normal for Smokers?",
+        "thumbnail_text": "EARLY COPD?",
+        "thumbnail_highlight": "EARLY"
+      },
+      {
+        "title": "COPD: Early Signs You Shouldn't Ignore",
+        "thumbnail_text": "CHECK YOUR LUNGS",
+        "thumbnail_highlight": "LUNGS"
+      },
+      {
+        "title": "Can You Have COPD and Not Know It?",
+        "thumbnail_text": "MILLIONS UNAWARE",
+        "thumbnail_highlight": "MILLIONS"
+      },
+      {
+        "title": "Is Quitting Smoking Worth It With COPD?",
+        "thumbnail_text": "NEVER TOO LATE",
+        "thumbnail_highlight": "NEVER"
+      },
+      {
+        "title": "Smoker's Cough or COPD? Signs You Shouldn't Ignore",
+        "thumbnail_text": "BREATHING TEST",
+        "thumbnail_highlight": "TEST"
+      }
+    ],
+    "chosen": {
+      "title": "Is a Daily Cough Normal for Smokers?",
+      "thumbnail_text": "EARLY COPD?",
+      "thumbnail_highlight": "EARLY"
+    },
+    "social_keywords": "COPD · smoker's cough · emphysema · chronic bronchitis · breathing test",
+    "social_hashtags": [
+      "COPD",
+      "LungHealth",
+      "SmokersCough",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
