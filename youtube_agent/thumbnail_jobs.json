@@ -1249,5 +1249,41 @@
     "variant": 2,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "2BiNINE0SXc",
+    "text": "IT COMES BACK",
+    "highlight": "BACK",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/2BiNINE0SXc.jpg"
+  },
+  {
+    "youtube_id": "Ek_x3GglBNk",
+    "text": "TOE ON FIRE?",
+    "highlight": "FIRE",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/2BiNINE0SXc.jpg",
+    "vertical": true,
+    "variant": 0
+  },
+  {
+    "youtube_id": "98D0ArUQWKQ",
+    "text": "THINK AGAIN",
+    "highlight": "AGAIN",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/water.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "3KdBjeQfQSY",
+    "text": "NOT GONE",
+    "highlight": "NOT",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/clock.png",
+    "vertical": true,
+    "variant": 2,
+    "scene": true
   }
 ]
