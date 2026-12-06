@@ -2750,7 +2750,7 @@
     "date": "2026-12-05T16:01:44",
     "topic": "Gout: myths vs facts",
     "requested_topic": "Gout: myths vs facts",
-    "title": "Gout Myths: Why Your Big Toe Is on Fire",
+    "title": "Can Gout Go Away on Its Own?",
     "style": "Myth vs Fact",
     "script_file": "039-gout-myths.yaml",
     "series": "Healthy Habits",
@@ -2766,6 +2766,47 @@
     "remade_short_pages": [
       "Wine Is Safe for Gout"
     ],
-    "shorts_remade": "2026-12-06T09:14:44Z"
+    "shorts_remade": "2026-12-06T09:14:44Z",
+    "pin_question": "Has gout, or a swollen big toe, ever caught you by surprise in the middle of the night? What did you try first? Share below.",
+    "packages": [
+      {
+        "title": "Can Gout Go Away on Its Own?",
+        "thumbnail_text": "IT COMES BACK",
+        "thumbnail_highlight": "BACK"
+      },
+      {
+        "title": "Gout Myths: What Really Causes Flares?",
+        "thumbnail_text": "TOE ON FIRE?",
+        "thumbnail_highlight": "FIRE"
+      },
+      {
+        "title": "Is Gout Really a Rich Man's Disease?",
+        "thumbnail_text": "ANYONE CAN",
+        "thumbnail_highlight": "ANYONE"
+      },
+      {
+        "title": "Big Toe Pain at Night? It Could Be Gout",
+        "thumbnail_text": "CHECK URIC ACID",
+        "thumbnail_highlight": "URIC"
+      },
+      {
+        "title": "Gout Flare: What Helps and What Doesn't",
+        "thumbnail_text": "STOP GUESSING",
+        "thumbnail_highlight": "GUESSING"
+      }
+    ],
+    "chosen": {
+      "title": "Can Gout Go Away on Its Own?",
+      "thumbnail_text": "IT COMES BACK",
+      "thumbnail_highlight": "BACK"
+    },
+    "social_keywords": "gout · big toe pain · uric acid · gout flare · gout myths",
+    "social_hashtags": [
+      "Gout",
+      "UricAcid",
+      "JointPain",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
