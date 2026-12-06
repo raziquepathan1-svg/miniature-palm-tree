@@ -109,7 +109,7 @@ plan:
     - layout: "myth_fact"
       heading: "Wine Is Safe for Gout"
       points: ["Only beer causes flares", "Any alcohol can trigger gout"]
-      footage_query: "kitchen table water glass"
+      footage_query: "pitcher of water on kitchen counter"
       narration: >-
         Myth three: only beer causes gout, so wine is safe. Fact: beer and liquor raise uric acid the most, but studies show
         any type of alcohol, including wine, can trigger a gout flare, especially when you drink several drinks at once. If
