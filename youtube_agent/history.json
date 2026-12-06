@@ -2755,8 +2755,7 @@
     "script_file": "039-gout-myths.yaml",
     "series": "Healthy Habits",
     "episode": 3,
-    "planned_publish_at": "2026-12-06T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "2BiNINE0SXc",
     "short_youtube_id": "Ek_x3GglBNk",
     "short3_youtube_id": "3KdBjeQfQSY",
@@ -2807,6 +2806,7 @@
       "JointPain",
       "HealthTips",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-06T16:00:00Z"
   }
 ]
