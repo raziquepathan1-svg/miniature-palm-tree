@@ -1,2766 +1,2766 @@
 [
- {
-  "date": "2026-09-27T14:42:13",
-  "topic": "High blood pressure: what the numbers mean and how to lower it",
-  "requested_topic": "High blood pressure: what the numbers mean and how to lower it",
-  "title": "Blood Pressure Numbers Explained (And How to Lower Yours)",
-  "style": "Explainer",
-  "youtube_id": "eBLOQcBeKy8"
- },
- {
-  "date": "2026-09-27T15:34:05",
-  "topic": "Heart attack warning signs and how they can differ in women",
-  "requested_topic": "Heart attack warning signs, and how they can differ in women",
-  "title": "Heart Attack Signs in Women: 5 Myths That Cost Time",
-  "style": "Myth vs Fact",
-  "youtube_id": "Jhis4mR0Rsg",
-  "publish_at": "2026-09-28T16:00:00Z"
- },
- {
-  "date": "2026-09-28T03:32:29",
-  "topic": "Stroke signs: BE FAST and why every minute matters",
-  "requested_topic": "Stroke signs: BE FAST and why every minute matters",
-  "title": "BE FAST: The Stroke Warning Signs You Can't Miss",
-  "style": "Quick Short",
-  "youtube_id": "_0rvT4bACUQ",
-  "publish_at": "2026-09-29T16:00:00Z"
- },
- {
-  "date": "2026-09-29T03:37:07",
-  "topic": "Type 2 diabetes vs prediabetes: what your A1C means",
-  "requested_topic": "Type 2 diabetes vs prediabetes: what your A1C means",
-  "title": "Type 2 Diabetes vs Prediabetes: What Your A1C Really Means",
-  "style": "Warning Signs",
-  "youtube_id": "SY8X5CDRW_U",
-  "publish_at": "2026-09-30T16:00:00Z",
-  "short_youtube_id": "KbjQSSUJI8M"
- },
- {
-  "date": "2026-09-30T03:33:17",
-  "topic": "How to read your blood test results (CBC and metabolic panel)",
-  "requested_topic": "How to read your blood test results (CBC and metabolic panel)",
-  "title": "Your Blood Test Results Explained: CBC and Metabolic Panel",
-  "style": "Top Questions",
-  "script_file": "001-blood-test-results.yaml",
-  "youtube_id": "MSMDnPoLhsk",
-  "publish_at": "2026-10-01T16:00:00Z",
-  "short_youtube_id": "LY6LBNrAEyA"
- },
- {
-  "date": "2026-10-01T03:34:26",
-  "topic": "Antibiotics: why they don't work on colds and flu",
-  "requested_topic": "Antibiotics: why they don't work on colds and flu",
-  "title": "Why Antibiotics Won't Fix Your Cold or Flu",
-  "style": "Explainer",
-  "script_file": "002-antibiotics-colds-flu.yaml",
-  "youtube_id": "SBCDPO_wfwc",
-  "publish_at": "2026-10-02T16:00:00Z",
-  "short_youtube_id": "sd59JuYdHBQ"
- },
- {
-  "date": "2026-10-02T03:34:48",
-  "topic": "Seasonal flu and vaccines: myths vs facts",
-  "requested_topic": "Seasonal flu and vaccines: myths vs facts",
-  "title": "5 Flu Shot Myths You Probably Still Believe",
-  "style": "Myth vs Fact",
-  "script_file": "003-flu-vaccine-myths.yaml",
-  "youtube_id": "qtgvwLYchD8",
-  "publish_at": "2026-10-03T16:00:00Z",
-  "short_youtube_id": "zqbaxNdWzv0"
- },
- {
-  "date": "2026-10-03T03:37:39",
-  "topic": "Hands-only CPR: how to save a life",
-  "requested_topic": "Hand-only CPR: how to save a life in 2 minutes",
-  "title": "Hands-Only CPR in 2 Steps: This Could Save a Life",
-  "style": "Quick Short",
-  "script_file": "004-hands-only-cpr.yaml",
-  "youtube_id": "xx7SmrWj7Jg",
-  "publish_at": "2026-10-04T16:00:00Z"
- },
- {
-  "date": "2026-10-04T05:23:59",
-  "topic": "Dehydration: signs to watch for in kids and older adults",
-  "requested_topic": "Dehydration: signs to watch for in kids and older adults",
-  "title": "Dehydration Warning Signs in Kids and Older Adults",
-  "style": "Warning Signs",
-  "script_file": "005-dehydration-signs.yaml",
-  "youtube_id": "selS9_QfgJE",
-  "publish_at": "2026-10-05T16:00:00Z",
-  "short_youtube_id": "15HONB9EDTY"
- },
- {
-  "date": "2026-10-05T04:09:17",
-  "topic": "Fever in children: when to worry and when to call the doctor",
-  "requested_topic": "Fever in children: when to worry and when to call the doctor",
-  "title": "Child Has a Fever? When to Worry and When to Call",
-  "style": "Top Questions",
-  "script_file": "006-fever-in-children.yaml",
-  "youtube_id": "bayuaduGQqc",
-  "publish_at": "2026-10-06T16:00:00Z",
-  "short_youtube_id": "EH_41v8y_bk"
- },
- {
-  "date": "2026-10-06T03:54:39",
-  "topic": "Urgent care vs the ER: which one do you need?",
-  "requested_topic": "Urgent care vs the ER: which one do you need?",
-  "title": "Urgent Care or ER? How to Choose in 30 Seconds",
-  "style": "Explainer",
-  "script_file": "007-urgent-care-vs-er.yaml",
-  "youtube_id": "ap47sf9a5Qk",
-  "publish_at": "2026-10-07T16:00:00Z",
-  "short_youtube_id": "Oissyg_rRNc"
- },
- {
-  "date": "2026-10-07T04:47:57",
-  "topic": "Sleep: how much you really need and how to improve it",
-  "requested_topic": "Sleep: how much you really need and how to improve it",
-  "title": "10 Sleep Myths That Are Wrecking Your Rest",
-  "style": "Myth vs Fact",
-  "script_file": "008-sleep-myths.yaml",
-  "youtube_id": "GbUiKFvmobc",
-  "publish_at": "2026-10-08T16:00:00Z",
-  "short_youtube_id": "7W6jSyuA2C4"
- },
- {
-  "date": "2026-10-08T05:22:40",
-  "topic": "Sepsis: the emergency most people have never heard of",
-  "requested_topic": "Sepsis: the emergency most people have never heard of",
-  "title": "Sepsis: The Deadly Emergency Most People Don't Know",
-  "style": "Warning Signs",
-  "script_file": "010-sepsis-signs.yaml",
-  "youtube_id": "rmcgEZjyhQ8",
-  "publish_at": "2026-10-09T16:00:00Z",
-  "short_youtube_id": "DdnTKyU33fc",
-  "short2_youtube_id": "Hn8YAbR6SqI"
- },
- {
-  "date": "2026-10-09T05:18:19",
-  "topic": "Over-the-counter pain relievers: acetaminophen vs ibuprofen safety",
-  "requested_topic": "Over-the-counter pain relievers: acetaminophen vs ibuprofen safety",
-  "title": "Tylenol or Advil? What to Know Before You Take Them",
-  "style": "Top Questions",
-  "script_file": "011-otc-pain-relievers.yaml",
-  "youtube_id": "hHIxJVUTm1k",
-  "publish_at": "2026-10-10T16:00:00Z",
-  "short_youtube_id": "bkk_1-y10hA",
-  "short2_youtube_id": "G6hVt-eIk8k"
- },
- {
-  "date": "2026-10-10T04:38:30",
-  "topic": "Cholesterol explained: LDL, HDL and triglycerides",
-  "requested_topic": "Cholesterol explained: LDL, HDL and triglycerides",
-  "title": "Cholesterol Explained: LDL, HDL and Triglycerides",
-  "style": "Explainer",
-  "script_file": "012-cholesterol-explained.yaml",
-  "youtube_id": "Y6y9rJEg5AU",
-  "publish_at": "2026-10-11T16:00:00Z",
-  "short_youtube_id": "hQt_jZVjJKQ",
-  "short2_youtube_id": "VmkIxKZ2j2E"
- },
- {
-  "date": "2026-10-11T05:07:41",
-  "topic": "How to prevent a fall at home for older adults",
-  "requested_topic": "How to prevent a fall at home for older adults",
-  "title": "Falls Aren't Just Part of Aging: 5 Myths Busted",
-  "style": "Myth vs Fact",
-  "script_file": "013-falls-older-adults.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "yeRj5dGymRU",
-  "short_youtube_id": "740GYrC3lmk",
-  "short2_youtube_id": "Qj7qKKSuFsQ",
-  "preview": "previews/yeRj5dGymRU.mp4",
-  "publish_at": "2026-10-12T16:00:00Z"
- },
- {
-  "date": "2026-10-12T05:22:55",
-  "topic": "Severe allergic reactions (anaphylaxis): signs and what to do",
-  "requested_topic": "Severe allergic reactions (anaphylaxis): signs and what to do",
-  "title": "Anaphylaxis: Signs of a Severe Allergic Reaction",
-  "style": "Warning Signs",
-  "script_file": "015-anaphylaxis-signs.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "B8kEqFsTjXQ",
-  "short_youtube_id": "d7qx1WS4aH8",
-  "short2_youtube_id": "YSHK64Iz-Xw",
-  "preview": "previews/B8kEqFsTjXQ.mp4",
-  "publish_at": "2026-10-13T16:00:00Z"
- },
- {
-  "date": "2026-10-13T06:51:59",
-  "topic": "What to know before going to the hospital",
-  "requested_topic": "What to know before going to the hospital",
-  "title": "Going to the Hospital? 6 Questions to Ask First",
-  "style": "Top Questions",
-  "script_file": "016-before-hospital-stay.yaml",
-  "series": "Doctor Visits Made Simple",
-  "episode": 1,
-  "awaiting_approval": false,
-  "youtube_id": "jNmAsvC6-1A",
-  "short_youtube_id": "8jJXfm-VugY",
-  "short2_youtube_id": "RPJEJeWA7n0",
-  "publish_at": "2026-10-14T16:00:00Z"
- },
- {
-  "date": "2026-10-14T06:33:50",
-  "topic": "Colon cancer screening at 45: myths vs facts",
-  "requested_topic": "Colon cancer screening at 45: myths vs facts",
-  "title": "Colon Cancer Screening Starts at 45: 5 Myths Busted",
-  "style": "Myth vs Fact",
-  "script_file": "023-colon-cancer-screening-myths.yaml",
-  "series": "Doctor Visits Made Simple",
-  "episode": 2,
-  "awaiting_approval": false,
-  "youtube_id": "42CvOXqrJDw",
-  "short_youtube_id": "VBtUeVik9xM",
-  "short2_youtube_id": "L2K-BAK3bHI",
-  "preview": "previews/42CvOXqrJDw.mp4",
-  "publish_at": "2026-10-15T16:00:00Z"
- },
- {
-  "date": "2026-10-15T06:59:15",
-  "topic": "How to get the most out of a 15-minute doctor's appointment",
-  "requested_topic": "How to get the most out of a 15-minute doctor's appointment",
-  "title": "Short Doctor Visit? Do This to Get Real Answers",
-  "style": "Top Questions",
-  "script_file": "032-doctor-visit-tips-long.yaml",
-  "series": "Doctor Visits Made Simple",
-  "episode": 3,
-  "awaiting_approval": false,
-  "youtube_id": "rHtvGk7TqzM",
-  "short_youtube_id": "ykCzkZ_NlwU",
-  "short2_youtube_id": "vPsYwn7zyYc",
-  "preview": "previews/rHtvGk7TqzM.mp4",
-  "publish_at": "2026-10-16T16:00:00Z"
- },
- {
-  "date": "2026-10-16T06:01:18",
-  "topic": "Breast cancer screening: myths vs facts and the new advice",
-  "requested_topic": "Breast cancer screening: myths vs facts and the new advice",
-  "title": "The Mammogram Rule That Changed in 2024",
-  "style": "Myth vs Fact",
-  "script_file": "048-breast-cancer-screening-myths.yaml",
-  "series": "Doctor Visits Made Simple",
-  "episode": 4,
-  "awaiting_approval": false,
-  "youtube_id": "spq8oOrKcWs",
-  "short_youtube_id": "65mR7AfwPUc",
-  "short2_youtube_id": "VZmJ9OGvN3c",
-  "replaced_ids": [
-   "bzpbKhWj_t4"
-  ],
-  "publish_at": "2026-10-17T16:00:00Z",
-  "packages": [
-   {
+  {
+    "date": "2026-09-27T14:42:13",
+    "topic": "High blood pressure: what the numbers mean and how to lower it",
+    "requested_topic": "High blood pressure: what the numbers mean and how to lower it",
+    "title": "Blood Pressure Numbers Explained (And How to Lower Yours)",
+    "style": "Explainer",
+    "youtube_id": "eBLOQcBeKy8"
+  },
+  {
+    "date": "2026-09-27T15:34:05",
+    "topic": "Heart attack warning signs and how they can differ in women",
+    "requested_topic": "Heart attack warning signs, and how they can differ in women",
+    "title": "Heart Attack Signs in Women: 5 Myths That Cost Time",
+    "style": "Myth vs Fact",
+    "youtube_id": "Jhis4mR0Rsg",
+    "publish_at": "2026-09-28T16:00:00Z"
+  },
+  {
+    "date": "2026-09-28T03:32:29",
+    "topic": "Stroke signs: BE FAST and why every minute matters",
+    "requested_topic": "Stroke signs: BE FAST and why every minute matters",
+    "title": "BE FAST: The Stroke Warning Signs You Can't Miss",
+    "style": "Quick Short",
+    "youtube_id": "_0rvT4bACUQ",
+    "publish_at": "2026-09-29T16:00:00Z"
+  },
+  {
+    "date": "2026-09-29T03:37:07",
+    "topic": "Type 2 diabetes vs prediabetes: what your A1C means",
+    "requested_topic": "Type 2 diabetes vs prediabetes: what your A1C means",
+    "title": "Type 2 Diabetes vs Prediabetes: What Your A1C Really Means",
+    "style": "Warning Signs",
+    "youtube_id": "SY8X5CDRW_U",
+    "publish_at": "2026-09-30T16:00:00Z",
+    "short_youtube_id": "KbjQSSUJI8M"
+  },
+  {
+    "date": "2026-09-30T03:33:17",
+    "topic": "How to read your blood test results (CBC and metabolic panel)",
+    "requested_topic": "How to read your blood test results (CBC and metabolic panel)",
+    "title": "Your Blood Test Results Explained: CBC and Metabolic Panel",
+    "style": "Top Questions",
+    "script_file": "001-blood-test-results.yaml",
+    "youtube_id": "MSMDnPoLhsk",
+    "publish_at": "2026-10-01T16:00:00Z",
+    "short_youtube_id": "LY6LBNrAEyA"
+  },
+  {
+    "date": "2026-10-01T03:34:26",
+    "topic": "Antibiotics: why they don't work on colds and flu",
+    "requested_topic": "Antibiotics: why they don't work on colds and flu",
+    "title": "Why Antibiotics Won't Fix Your Cold or Flu",
+    "style": "Explainer",
+    "script_file": "002-antibiotics-colds-flu.yaml",
+    "youtube_id": "SBCDPO_wfwc",
+    "publish_at": "2026-10-02T16:00:00Z",
+    "short_youtube_id": "sd59JuYdHBQ"
+  },
+  {
+    "date": "2026-10-02T03:34:48",
+    "topic": "Seasonal flu and vaccines: myths vs facts",
+    "requested_topic": "Seasonal flu and vaccines: myths vs facts",
+    "title": "5 Flu Shot Myths You Probably Still Believe",
+    "style": "Myth vs Fact",
+    "script_file": "003-flu-vaccine-myths.yaml",
+    "youtube_id": "qtgvwLYchD8",
+    "publish_at": "2026-10-03T16:00:00Z",
+    "short_youtube_id": "zqbaxNdWzv0"
+  },
+  {
+    "date": "2026-10-03T03:37:39",
+    "topic": "Hands-only CPR: how to save a life",
+    "requested_topic": "Hand-only CPR: how to save a life in 2 minutes",
+    "title": "Hands-Only CPR in 2 Steps: This Could Save a Life",
+    "style": "Quick Short",
+    "script_file": "004-hands-only-cpr.yaml",
+    "youtube_id": "xx7SmrWj7Jg",
+    "publish_at": "2026-10-04T16:00:00Z"
+  },
+  {
+    "date": "2026-10-04T05:23:59",
+    "topic": "Dehydration: signs to watch for in kids and older adults",
+    "requested_topic": "Dehydration: signs to watch for in kids and older adults",
+    "title": "Dehydration Warning Signs in Kids and Older Adults",
+    "style": "Warning Signs",
+    "script_file": "005-dehydration-signs.yaml",
+    "youtube_id": "selS9_QfgJE",
+    "publish_at": "2026-10-05T16:00:00Z",
+    "short_youtube_id": "15HONB9EDTY"
+  },
+  {
+    "date": "2026-10-05T04:09:17",
+    "topic": "Fever in children: when to worry and when to call the doctor",
+    "requested_topic": "Fever in children: when to worry and when to call the doctor",
+    "title": "Child Has a Fever? When to Worry and When to Call",
+    "style": "Top Questions",
+    "script_file": "006-fever-in-children.yaml",
+    "youtube_id": "bayuaduGQqc",
+    "publish_at": "2026-10-06T16:00:00Z",
+    "short_youtube_id": "EH_41v8y_bk"
+  },
+  {
+    "date": "2026-10-06T03:54:39",
+    "topic": "Urgent care vs the ER: which one do you need?",
+    "requested_topic": "Urgent care vs the ER: which one do you need?",
+    "title": "Urgent Care or ER? How to Choose in 30 Seconds",
+    "style": "Explainer",
+    "script_file": "007-urgent-care-vs-er.yaml",
+    "youtube_id": "ap47sf9a5Qk",
+    "publish_at": "2026-10-07T16:00:00Z",
+    "short_youtube_id": "Oissyg_rRNc"
+  },
+  {
+    "date": "2026-10-07T04:47:57",
+    "topic": "Sleep: how much you really need and how to improve it",
+    "requested_topic": "Sleep: how much you really need and how to improve it",
+    "title": "10 Sleep Myths That Are Wrecking Your Rest",
+    "style": "Myth vs Fact",
+    "script_file": "008-sleep-myths.yaml",
+    "youtube_id": "GbUiKFvmobc",
+    "publish_at": "2026-10-08T16:00:00Z",
+    "short_youtube_id": "7W6jSyuA2C4"
+  },
+  {
+    "date": "2026-10-08T05:22:40",
+    "topic": "Sepsis: the emergency most people have never heard of",
+    "requested_topic": "Sepsis: the emergency most people have never heard of",
+    "title": "Sepsis: The Deadly Emergency Most People Don't Know",
+    "style": "Warning Signs",
+    "script_file": "010-sepsis-signs.yaml",
+    "youtube_id": "rmcgEZjyhQ8",
+    "publish_at": "2026-10-09T16:00:00Z",
+    "short_youtube_id": "DdnTKyU33fc",
+    "short2_youtube_id": "Hn8YAbR6SqI"
+  },
+  {
+    "date": "2026-10-09T05:18:19",
+    "topic": "Over-the-counter pain relievers: acetaminophen vs ibuprofen safety",
+    "requested_topic": "Over-the-counter pain relievers: acetaminophen vs ibuprofen safety",
+    "title": "Tylenol or Advil? What to Know Before You Take Them",
+    "style": "Top Questions",
+    "script_file": "011-otc-pain-relievers.yaml",
+    "youtube_id": "hHIxJVUTm1k",
+    "publish_at": "2026-10-10T16:00:00Z",
+    "short_youtube_id": "bkk_1-y10hA",
+    "short2_youtube_id": "G6hVt-eIk8k"
+  },
+  {
+    "date": "2026-10-10T04:38:30",
+    "topic": "Cholesterol explained: LDL, HDL and triglycerides",
+    "requested_topic": "Cholesterol explained: LDL, HDL and triglycerides",
+    "title": "Cholesterol Explained: LDL, HDL and Triglycerides",
+    "style": "Explainer",
+    "script_file": "012-cholesterol-explained.yaml",
+    "youtube_id": "Y6y9rJEg5AU",
+    "publish_at": "2026-10-11T16:00:00Z",
+    "short_youtube_id": "hQt_jZVjJKQ",
+    "short2_youtube_id": "VmkIxKZ2j2E"
+  },
+  {
+    "date": "2026-10-11T05:07:41",
+    "topic": "How to prevent a fall at home for older adults",
+    "requested_topic": "How to prevent a fall at home for older adults",
+    "title": "Falls Aren't Just Part of Aging: 5 Myths Busted",
+    "style": "Myth vs Fact",
+    "script_file": "013-falls-older-adults.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "yeRj5dGymRU",
+    "short_youtube_id": "740GYrC3lmk",
+    "short2_youtube_id": "Qj7qKKSuFsQ",
+    "preview": "previews/yeRj5dGymRU.mp4",
+    "publish_at": "2026-10-12T16:00:00Z"
+  },
+  {
+    "date": "2026-10-12T05:22:55",
+    "topic": "Severe allergic reactions (anaphylaxis): signs and what to do",
+    "requested_topic": "Severe allergic reactions (anaphylaxis): signs and what to do",
+    "title": "Anaphylaxis: Signs of a Severe Allergic Reaction",
+    "style": "Warning Signs",
+    "script_file": "015-anaphylaxis-signs.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "B8kEqFsTjXQ",
+    "short_youtube_id": "d7qx1WS4aH8",
+    "short2_youtube_id": "YSHK64Iz-Xw",
+    "preview": "previews/B8kEqFsTjXQ.mp4",
+    "publish_at": "2026-10-13T16:00:00Z"
+  },
+  {
+    "date": "2026-10-13T06:51:59",
+    "topic": "What to know before going to the hospital",
+    "requested_topic": "What to know before going to the hospital",
+    "title": "Going to the Hospital? 6 Questions to Ask First",
+    "style": "Top Questions",
+    "script_file": "016-before-hospital-stay.yaml",
+    "series": "Doctor Visits Made Simple",
+    "episode": 1,
+    "awaiting_approval": false,
+    "youtube_id": "jNmAsvC6-1A",
+    "short_youtube_id": "8jJXfm-VugY",
+    "short2_youtube_id": "RPJEJeWA7n0",
+    "publish_at": "2026-10-14T16:00:00Z"
+  },
+  {
+    "date": "2026-10-14T06:33:50",
+    "topic": "Colon cancer screening at 45: myths vs facts",
+    "requested_topic": "Colon cancer screening at 45: myths vs facts",
+    "title": "Colon Cancer Screening Starts at 45: 5 Myths Busted",
+    "style": "Myth vs Fact",
+    "script_file": "023-colon-cancer-screening-myths.yaml",
+    "series": "Doctor Visits Made Simple",
+    "episode": 2,
+    "awaiting_approval": false,
+    "youtube_id": "42CvOXqrJDw",
+    "short_youtube_id": "VBtUeVik9xM",
+    "short2_youtube_id": "L2K-BAK3bHI",
+    "preview": "previews/42CvOXqrJDw.mp4",
+    "publish_at": "2026-10-15T16:00:00Z"
+  },
+  {
+    "date": "2026-10-15T06:59:15",
+    "topic": "How to get the most out of a 15-minute doctor's appointment",
+    "requested_topic": "How to get the most out of a 15-minute doctor's appointment",
+    "title": "Short Doctor Visit? Do This to Get Real Answers",
+    "style": "Top Questions",
+    "script_file": "032-doctor-visit-tips-long.yaml",
+    "series": "Doctor Visits Made Simple",
+    "episode": 3,
+    "awaiting_approval": false,
+    "youtube_id": "rHtvGk7TqzM",
+    "short_youtube_id": "ykCzkZ_NlwU",
+    "short2_youtube_id": "vPsYwn7zyYc",
+    "preview": "previews/rHtvGk7TqzM.mp4",
+    "publish_at": "2026-10-16T16:00:00Z"
+  },
+  {
+    "date": "2026-10-16T06:01:18",
+    "topic": "Breast cancer screening: myths vs facts and the new advice",
+    "requested_topic": "Breast cancer screening: myths vs facts and the new advice",
     "title": "The Mammogram Rule That Changed in 2024",
-    "thumbnail_text": "AGE 40?",
-    "thumbnail_highlight": "40?"
-   },
-   {
-    "title": "9 Breast Cancer Screening Myths, Busted",
-    "thumbnail_text": "NOT 50 ANYMORE",
-    "thumbnail_highlight": "50"
-   },
-   {
-    "title": "No Lump Doesn't Mean No Breast Cancer",
-    "thumbnail_text": "FEEL FINE?",
-    "thumbnail_highlight": "FINE?"
-   },
-   {
-    "title": "Mammogram Callback? Most Aren't Cancer",
-    "thumbnail_text": "DON'T PANIC",
-    "thumbnail_highlight": "PANIC"
-   },
-   {
-    "title": "No Family History? You Still Need This Test",
-    "thumbnail_text": "1 IN 8",
-    "thumbnail_highlight": "8"
-   }
-  ],
-  "chosen": {
-   "title": "The Mammogram Rule That Changed in 2024",
-   "thumbnail_text": "AGE 40?",
-   "thumbnail_highlight": "40?"
-  }
- },
- {
-  "date": "2026-10-17T06:20:46",
-  "topic": "Prostate health: enlarged prostate, prostate cancer and the PSA test",
-  "requested_topic": "Prostate health: enlarged prostate, prostate cancer and the PSA test",
-  "title": "Why Men Pee All Night, and What Helps",
-  "style": "Top Questions",
-  "script_file": "050-prostate-psa-questions.yaml",
-  "series": "Doctor Visits Made Simple",
-  "episode": 5,
-  "awaiting_approval": false,
-  "youtube_id": "ty-M5_xQGVA",
-  "short_youtube_id": "3Eb5y9rqj7A",
-  "short2_youtube_id": "A1JEnPLtHIo",
-  "preview": "previews/ty-M5_xQGVA.mp4",
-  "publish_at": "2026-10-18T16:00:00Z",
-  "packages": [
-   {
+    "style": "Myth vs Fact",
+    "script_file": "048-breast-cancer-screening-myths.yaml",
+    "series": "Doctor Visits Made Simple",
+    "episode": 4,
+    "awaiting_approval": false,
+    "youtube_id": "spq8oOrKcWs",
+    "short_youtube_id": "65mR7AfwPUc",
+    "short2_youtube_id": "VZmJ9OGvN3c",
+    "replaced_ids": [
+      "bzpbKhWj_t4"
+    ],
+    "publish_at": "2026-10-17T16:00:00Z",
+    "packages": [
+      {
+        "title": "The Mammogram Rule That Changed in 2024",
+        "thumbnail_text": "AGE 40?",
+        "thumbnail_highlight": "40?"
+      },
+      {
+        "title": "9 Breast Cancer Screening Myths, Busted",
+        "thumbnail_text": "NOT 50 ANYMORE",
+        "thumbnail_highlight": "50"
+      },
+      {
+        "title": "No Lump Doesn't Mean No Breast Cancer",
+        "thumbnail_text": "FEEL FINE?",
+        "thumbnail_highlight": "FINE?"
+      },
+      {
+        "title": "Mammogram Callback? Most Aren't Cancer",
+        "thumbnail_text": "DON'T PANIC",
+        "thumbnail_highlight": "PANIC"
+      },
+      {
+        "title": "No Family History? You Still Need This Test",
+        "thumbnail_text": "1 IN 8",
+        "thumbnail_highlight": "8"
+      }
+    ],
+    "chosen": {
+      "title": "The Mammogram Rule That Changed in 2024",
+      "thumbnail_text": "AGE 40?",
+      "thumbnail_highlight": "40?"
+    }
+  },
+  {
+    "date": "2026-10-17T06:20:46",
+    "topic": "Prostate health: enlarged prostate, prostate cancer and the PSA test",
+    "requested_topic": "Prostate health: enlarged prostate, prostate cancer and the PSA test",
     "title": "Why Men Pee All Night, and What Helps",
-    "thumbnail_text": "IT'S TREATABLE",
-    "thumbnail_highlight": "TREATABLE"
-   },
-   {
-    "title": "High PSA Doesn't Always Mean Cancer",
-    "thumbnail_text": "WHAT ELSE?",
-    "thumbnail_highlight": "ELSE?"
-   },
-   {
-    "title": "Prostate Cancer Often Has No Symptoms",
-    "thumbnail_text": "FEEL FINE?",
-    "thumbnail_highlight": "FINE?"
-   },
-   {
-    "title": "The PSA Test: What Every Man Should Know",
-    "thumbnail_text": "WORTH IT?",
-    "thumbnail_highlight": "WORTH"
-   },
-   {
-    "title": "Enlarged Prostate: The Signs Men Ignore",
-    "thumbnail_text": "NOT JUST AGING",
-    "thumbnail_highlight": "AGING"
-   }
-  ],
-  "chosen": {
-   "title": "Why Men Pee All Night, and What Helps",
-   "thumbnail_text": "IT'S TREATABLE",
-   "thumbnail_highlight": "TREATABLE"
-  }
- },
- {
-  "date": "2026-10-18T07:03:51",
-  "topic": "Caring for a loved one after hospital discharge",
-  "requested_topic": "Caring for a loved one after hospital discharge",
-  "title": "Bringing a Loved One Home From the Hospital? Watch This",
-  "style": "Explainer",
-  "script_file": "017-after-hospital-discharge.yaml",
-  "series": "Caring for Older Adults",
-  "episode": 1,
-  "awaiting_approval": false,
-  "youtube_id": "ynXYX0XwDlU",
-  "short_youtube_id": "0Zg0rxdo5J8",
-  "short2_youtube_id": "vVIkLP_7nUE",
-  "preview": "previews/ynXYX0XwDlU.mp4",
-  "publish_at": "2026-10-19T16:00:00Z"
- },
- {
-  "date": "2026-10-19T06:44:08",
-  "topic": "Osteoporosis: myths vs facts about bone health",
-  "requested_topic": "Osteoporosis: myths vs facts about bone health",
-  "title": "Osteoporosis: 5 Myths That Could Break You",
-  "style": "Myth vs Fact",
-  "script_file": "043-osteoporosis-myths.yaml",
-  "series": "Caring for Older Adults",
-  "episode": 2,
-  "packages": [
-   {
+    "style": "Top Questions",
+    "script_file": "050-prostate-psa-questions.yaml",
+    "series": "Doctor Visits Made Simple",
+    "episode": 5,
+    "awaiting_approval": false,
+    "youtube_id": "ty-M5_xQGVA",
+    "short_youtube_id": "3Eb5y9rqj7A",
+    "short2_youtube_id": "A1JEnPLtHIo",
+    "preview": "previews/ty-M5_xQGVA.mp4",
+    "publish_at": "2026-10-18T16:00:00Z",
+    "packages": [
+      {
+        "title": "Why Men Pee All Night, and What Helps",
+        "thumbnail_text": "IT'S TREATABLE",
+        "thumbnail_highlight": "TREATABLE"
+      },
+      {
+        "title": "High PSA Doesn't Always Mean Cancer",
+        "thumbnail_text": "WHAT ELSE?",
+        "thumbnail_highlight": "ELSE?"
+      },
+      {
+        "title": "Prostate Cancer Often Has No Symptoms",
+        "thumbnail_text": "FEEL FINE?",
+        "thumbnail_highlight": "FINE?"
+      },
+      {
+        "title": "The PSA Test: What Every Man Should Know",
+        "thumbnail_text": "WORTH IT?",
+        "thumbnail_highlight": "WORTH"
+      },
+      {
+        "title": "Enlarged Prostate: The Signs Men Ignore",
+        "thumbnail_text": "NOT JUST AGING",
+        "thumbnail_highlight": "AGING"
+      }
+    ],
+    "chosen": {
+      "title": "Why Men Pee All Night, and What Helps",
+      "thumbnail_text": "IT'S TREATABLE",
+      "thumbnail_highlight": "TREATABLE"
+    }
+  },
+  {
+    "date": "2026-10-18T07:03:51",
+    "topic": "Caring for a loved one after hospital discharge",
+    "requested_topic": "Caring for a loved one after hospital discharge",
+    "title": "Bringing a Loved One Home From the Hospital? Watch This",
+    "style": "Explainer",
+    "script_file": "017-after-hospital-discharge.yaml",
+    "series": "Caring for Older Adults",
+    "episode": 1,
+    "awaiting_approval": false,
+    "youtube_id": "ynXYX0XwDlU",
+    "short_youtube_id": "0Zg0rxdo5J8",
+    "short2_youtube_id": "vVIkLP_7nUE",
+    "preview": "previews/ynXYX0XwDlU.mp4",
+    "publish_at": "2026-10-19T16:00:00Z"
+  },
+  {
+    "date": "2026-10-19T06:44:08",
+    "topic": "Osteoporosis: myths vs facts about bone health",
+    "requested_topic": "Osteoporosis: myths vs facts about bone health",
     "title": "Osteoporosis: 5 Myths That Could Break You",
-    "thumbnail_text": "Truth Revealed",
-    "thumbnail_highlight": "Truth",
-    "thumbnail_scene": "Host chest up on the right with a shocked expression, a glowing X-ray of a fragile hip bone beside him, and a small red warning icon."
-   },
-   {
-    "title": "The Silent Disease Breaking Hips",
-    "thumbnail_text": "Hidden Bone Thief",
-    "thumbnail_highlight": "Hidden",
-    "thumbnail_scene": "Host chest up on the right looking concerned, an elderly silhouette using a cane beside him, and a cracked bone icon."
-   },
-   {
-    "title": "Your Bones Are Thinning and You Don't Know",
-    "thumbnail_text": "Early Warning Missed",
-    "thumbnail_highlight": "Missed",
-    "thumbnail_scene": "Host chest up on the right with worried eyes, a thinning honeycomb bone image beside him, and a question mark icon."
-   },
-   {
-    "title": "The Bone Test Doctors Want You to Take",
-    "thumbnail_text": "Quick Painless Scan",
-    "thumbnail_highlight": "Painless",
-    "thumbnail_scene": "Host chest up on the right with a calm reassuring look, a DXA scan machine image beside him, and a stopwatch icon."
-   },
-   {
-    "title": "Weak Bones, No Warning: The Osteoporosis Truth",
-    "thumbnail_text": "Silent Thief",
-    "thumbnail_highlight": "Silent",
-    "thumbnail_scene": "Host chest up on the right with a serious expression, a fragile bone graphic beside him, and a red exclamation icon."
-   }
-  ],
-  "chosen": {
-   "title": "Osteoporosis: 5 Myths That Could Break You",
-   "thumbnail_text": "Truth Revealed",
-   "thumbnail_highlight": "Truth",
-   "thumbnail_scene": "Host chest up on the right with a shocked expression, a glowing X-ray of a fragile hip bone beside him, and a small red warning icon."
+    "style": "Myth vs Fact",
+    "script_file": "043-osteoporosis-myths.yaml",
+    "series": "Caring for Older Adults",
+    "episode": 2,
+    "packages": [
+      {
+        "title": "Osteoporosis: 5 Myths That Could Break You",
+        "thumbnail_text": "Truth Revealed",
+        "thumbnail_highlight": "Truth",
+        "thumbnail_scene": "Host chest up on the right with a shocked expression, a glowing X-ray of a fragile hip bone beside him, and a small red warning icon."
+      },
+      {
+        "title": "The Silent Disease Breaking Hips",
+        "thumbnail_text": "Hidden Bone Thief",
+        "thumbnail_highlight": "Hidden",
+        "thumbnail_scene": "Host chest up on the right looking concerned, an elderly silhouette using a cane beside him, and a cracked bone icon."
+      },
+      {
+        "title": "Your Bones Are Thinning and You Don't Know",
+        "thumbnail_text": "Early Warning Missed",
+        "thumbnail_highlight": "Missed",
+        "thumbnail_scene": "Host chest up on the right with worried eyes, a thinning honeycomb bone image beside him, and a question mark icon."
+      },
+      {
+        "title": "The Bone Test Doctors Want You to Take",
+        "thumbnail_text": "Quick Painless Scan",
+        "thumbnail_highlight": "Painless",
+        "thumbnail_scene": "Host chest up on the right with a calm reassuring look, a DXA scan machine image beside him, and a stopwatch icon."
+      },
+      {
+        "title": "Weak Bones, No Warning: The Osteoporosis Truth",
+        "thumbnail_text": "Silent Thief",
+        "thumbnail_highlight": "Silent",
+        "thumbnail_scene": "Host chest up on the right with a serious expression, a fragile bone graphic beside him, and a red exclamation icon."
+      }
+    ],
+    "chosen": {
+      "title": "Osteoporosis: 5 Myths That Could Break You",
+      "thumbnail_text": "Truth Revealed",
+      "thumbnail_highlight": "Truth",
+      "thumbnail_scene": "Host chest up on the right with a shocked expression, a glowing X-ray of a fragile hip bone beside him, and a small red warning icon."
+    },
+    "pin_question": "Have you or someone you love ever had a bone density test? What was that experience like?",
+    "pin_questions": [
+      "Have you or someone you love ever had a bone density test? What was that experience like?",
+      "What's one change you've made to protect your bones or prevent falls at home?",
+      "Which myth in this video surprised you the most?"
+    ],
+    "bridge_id": "yeRj5dGymRU",
+    "awaiting_approval": false,
+    "youtube_id": "lIE-FuDwYEY",
+    "short_youtube_id": "Gh7ky0OLwdU",
+    "preview": "previews/lIE-FuDwYEY.mp4",
+    "publish_at": "2026-10-20T16:00:00Z"
   },
-  "pin_question": "Have you or someone you love ever had a bone density test? What was that experience like?",
-  "pin_questions": [
-   "Have you or someone you love ever had a bone density test? What was that experience like?",
-   "What's one change you've made to protect your bones or prevent falls at home?",
-   "Which myth in this video surprised you the most?"
-  ],
-  "bridge_id": "yeRj5dGymRU",
-  "awaiting_approval": false,
-  "youtube_id": "lIE-FuDwYEY",
-  "short_youtube_id": "Gh7ky0OLwdU",
-  "preview": "previews/lIE-FuDwYEY.mp4",
-  "publish_at": "2026-10-20T16:00:00Z"
- },
- {
-  "date": "2026-10-20T07:16:46",
-  "topic": "Alzheimer's disease: 10 warning signs and normal aging",
-  "requested_topic": "Alzheimer's disease: 10 warning signs and normal aging",
-  "title": "The Early Alzheimer's Sign Families Miss",
-  "style": "Warning Signs",
-  "script_file": "047-alzheimers-warning-signs.yaml",
-  "series": "Caring for Older Adults",
-  "episode": 3,
-  "packages": [
-   {
-    "title": "Alzheimer's or Normal Aging? 10 Signs",
-    "thumbnail_text": "Memory Red Flag",
-    "thumbnail_highlight": "Red",
-    "thumbnail_scene": "Host chest-up, concerned expression, glowing brain icon and a calendar with a question mark beside him"
-   },
-   {
+  {
+    "date": "2026-10-20T07:16:46",
+    "topic": "Alzheimer's disease: 10 warning signs and normal aging",
+    "requested_topic": "Alzheimer's disease: 10 warning signs and normal aging",
     "title": "The Early Alzheimer's Sign Families Miss",
-    "thumbnail_text": "Hidden Clue",
-    "thumbnail_highlight": "Hidden",
-    "thumbnail_scene": "Host chest-up, puzzled expression, a set of car keys resting beside him"
-   },
-   {
-    "title": "Is It Alzheimer's? 10 Signs to Watch",
-    "thumbnail_text": "Not Just Forgetting",
-    "thumbnail_highlight": "Forgetting",
-    "thumbnail_scene": "Host chest-up, worried expression, car keys sitting inside a small refrigerator beside him"
-   },
-   {
-    "title": "Alzheimer's Warning Signs Doctors Watch",
-    "thumbnail_text": "Brain Under Attack",
-    "thumbnail_highlight": "Attack",
-    "thumbnail_scene": "Host chest-up, serious expression, glowing brain graphic with dark spots beside him"
-   },
-   {
-    "title": "10 Alzheimer's Signs Most People Miss",
-    "thumbnail_text": "The Overlooked Clue",
-    "thumbnail_highlight": "Overlooked",
-    "thumbnail_scene": "Host chest-up, concerned expression, an elderly man staring blankly beside him"
-   }
-  ],
-  "chosen": {
-   "title": "The Early Alzheimer's Sign Families Miss",
-   "thumbnail_text": "Hidden Clue",
-   "thumbnail_highlight": "Hidden",
-   "thumbnail_scene": "Host chest-up, puzzled expression, a set of car keys resting beside him"
+    "style": "Warning Signs",
+    "script_file": "047-alzheimers-warning-signs.yaml",
+    "series": "Caring for Older Adults",
+    "episode": 3,
+    "packages": [
+      {
+        "title": "Alzheimer's or Normal Aging? 10 Signs",
+        "thumbnail_text": "Memory Red Flag",
+        "thumbnail_highlight": "Red",
+        "thumbnail_scene": "Host chest-up, concerned expression, glowing brain icon and a calendar with a question mark beside him"
+      },
+      {
+        "title": "The Early Alzheimer's Sign Families Miss",
+        "thumbnail_text": "Hidden Clue",
+        "thumbnail_highlight": "Hidden",
+        "thumbnail_scene": "Host chest-up, puzzled expression, a set of car keys resting beside him"
+      },
+      {
+        "title": "Is It Alzheimer's? 10 Signs to Watch",
+        "thumbnail_text": "Not Just Forgetting",
+        "thumbnail_highlight": "Forgetting",
+        "thumbnail_scene": "Host chest-up, worried expression, car keys sitting inside a small refrigerator beside him"
+      },
+      {
+        "title": "Alzheimer's Warning Signs Doctors Watch",
+        "thumbnail_text": "Brain Under Attack",
+        "thumbnail_highlight": "Attack",
+        "thumbnail_scene": "Host chest-up, serious expression, glowing brain graphic with dark spots beside him"
+      },
+      {
+        "title": "10 Alzheimer's Signs Most People Miss",
+        "thumbnail_text": "The Overlooked Clue",
+        "thumbnail_highlight": "Overlooked",
+        "thumbnail_scene": "Host chest-up, concerned expression, an elderly man staring blankly beside him"
+      }
+    ],
+    "chosen": {
+      "title": "The Early Alzheimer's Sign Families Miss",
+      "thumbnail_text": "Hidden Clue",
+      "thumbnail_highlight": "Hidden",
+      "thumbnail_scene": "Host chest-up, puzzled expression, a set of car keys resting beside him"
+    },
+    "pin_question": "Have you noticed any of these early signs in a parent or loved one?",
+    "pin_questions": [
+      "Have you noticed any of these early signs in a parent or loved one?",
+      "What's one memory change that first made you worried about someone you love?",
+      "If you're a caregiver, what's one piece of advice you wish someone had given you sooner?"
+    ],
+    "bridge_id": "spq8oOrKcWs",
+    "awaiting_approval": false,
+    "youtube_id": "2WpLrMDRE4c",
+    "short_youtube_id": "uyloSwMnTMU",
+    "short2_youtube_id": "xKJxq9yrURM",
+    "preview": "previews/2WpLrMDRE4c.mp4",
+    "publish_at": "2026-10-21T16:00:00Z"
   },
-  "pin_question": "Have you noticed any of these early signs in a parent or loved one?",
-  "pin_questions": [
-   "Have you noticed any of these early signs in a parent or loved one?",
-   "What's one memory change that first made you worried about someone you love?",
-   "If you're a caregiver, what's one piece of advice you wish someone had given you sooner?"
-  ],
-  "bridge_id": "spq8oOrKcWs",
-  "awaiting_approval": false,
-  "youtube_id": "2WpLrMDRE4c",
-  "short_youtube_id": "uyloSwMnTMU",
-  "short2_youtube_id": "xKJxq9yrURM",
-  "preview": "previews/2WpLrMDRE4c.mp4",
-  "publish_at": "2026-10-21T16:00:00Z"
- },
- {
-  "date": "2026-10-21T06:38:52",
-  "topic": "Hearing loss: warning signs, causes and hearing aids",
-  "requested_topic": "Hearing loss: warning signs, causes and hearing aids",
-  "title": "Hearing Loss Warning Signs You Shouldn't Ignore",
-  "style": "Warning Signs",
-  "script_file": "060-hearing-loss-signs.yaml",
-  "series": "Caring for Older Adults",
-  "episode": 4,
-  "awaiting_approval": false,
-  "youtube_id": "qayGBD_Q5aI",
-  "short_youtube_id": "3xs7hr0r3F0",
-  "preview": "previews/qayGBD_Q5aI.mp4",
-  "publish_at": "2026-10-22T16:00:00Z"
- },
- {
-  "date": "2026-10-22T07:36:27",
-  "topic": "Stroke recovery: rehab and preventing another stroke",
-  "requested_topic": "Stroke recovery: rehab and preventing another stroke",
-  "title": "Life After a Stroke: How Recovery Really Works",
-  "style": "Explainer",
-  "script_file": "064-stroke-recovery.yaml",
-  "series": "Caring for Older Adults",
-  "episode": 5,
-  "awaiting_approval": false,
-  "youtube_id": "QxaO4KhkHII",
-  "short_youtube_id": "rOOetBpgvZk",
-  "short2_youtube_id": "nEIE1-1fo60",
-  "preview": "previews/QxaO4KhkHII.mp4",
-  "publish_at": "2026-10-23T16:00:00Z"
- },
- {
-  "date": "2026-10-23T07:12:57",
-  "topic": "Choking first aid for adults, children and babies",
-  "requested_topic": "Choking first aid for adults, children and babies",
-  "title": "Someone Is Choking: What to Do in the First Minute",
-  "style": "Explainer",
-  "script_file": "051-choking-first-aid.yaml",
-  "series": "Emergency Basics",
-  "episode": 1,
-  "packaging_error": "ValidationError: 1 validation error for Retention\n  Invalid JSON: EOF while parsing a string at line 1 column 15900 [type=json_invalid, input_value='{\"packages\":[{\"title\":\"C...story, you need to know', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
-  "awaiting_approval": false,
-  "youtube_id": "O1dW60-m5a0",
-  "short_youtube_id": "mn9M4Io2KxA",
-  "short2_youtube_id": "K8W5uRDf95Y",
-  "preview": "previews/O1dW60-m5a0.mp4",
-  "publish_at": "2026-10-24T16:00:00Z",
-  "pin_question": "Have you ever had to help someone who was choking, or had a scary choking moment yourself? What happened?"
- },
- {
-  "date": "2026-10-24T06:47:34",
-  "topic": "Hypothermia and frostbite: warning signs and first aid",
-  "requested_topic": "Hypothermia and frostbite: warning signs and first aid",
-  "title": "Cold Can Kill: Hypothermia Signs Most People Miss",
-  "style": "Warning Signs",
-  "script_file": "063-hypothermia-frostbite-signs.yaml",
-  "series": "Emergency Basics",
-  "episode": 2,
-  "packaging_error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CgLNnBRgUgtZCavHB2w9i'}",
-  "awaiting_approval": false,
-  "youtube_id": "PcF6ztyMfjU",
-  "short_youtube_id": "ZGCixh_X4x0",
-  "preview": "previews/PcF6ztyMfjU.mp4",
-  "publish_at": "2026-10-25T16:00:00Z",
-  "pin_question": "Have you or someone you know ever been stuck out in the cold longer than planned? What helped you stay warm?"
- },
- {
-  "date": "2026-10-25T10:48:32",
-  "topic": "Carbon monoxide poisoning: warning signs and prevention",
-  "requested_topic": "Carbon monoxide poisoning: warning signs and prevention",
-  "title": "Carbon Monoxide: The Silent Killer in Your Home",
-  "style": "Warning Signs",
-  "script_file": "056-carbon-monoxide-signs.yaml",
-  "series": "Emergency Basics",
-  "episode": 3,
-  "awaiting_approval": false,
-  "youtube_id": "U0Hu-5sg2sg",
-  "short_youtube_id": "_l9Eo-dkeNg",
-  "short2_youtube_id": "XvQ9bttgwJc",
-  "preview": "previews/U0Hu-5sg2sg.mp4",
-  "pin_question": "Do you have a carbon monoxide alarm at home, and when did you last test it?",
-  "packages": [
-   {
+  {
+    "date": "2026-10-21T06:38:52",
+    "topic": "Hearing loss: warning signs, causes and hearing aids",
+    "requested_topic": "Hearing loss: warning signs, causes and hearing aids",
+    "title": "Hearing Loss Warning Signs You Shouldn't Ignore",
+    "style": "Warning Signs",
+    "script_file": "060-hearing-loss-signs.yaml",
+    "series": "Caring for Older Adults",
+    "episode": 4,
+    "awaiting_approval": false,
+    "youtube_id": "qayGBD_Q5aI",
+    "short_youtube_id": "3xs7hr0r3F0",
+    "preview": "previews/qayGBD_Q5aI.mp4",
+    "publish_at": "2026-10-22T16:00:00Z"
+  },
+  {
+    "date": "2026-10-22T07:36:27",
+    "topic": "Stroke recovery: rehab and preventing another stroke",
+    "requested_topic": "Stroke recovery: rehab and preventing another stroke",
+    "title": "Life After a Stroke: How Recovery Really Works",
+    "style": "Explainer",
+    "script_file": "064-stroke-recovery.yaml",
+    "series": "Caring for Older Adults",
+    "episode": 5,
+    "awaiting_approval": false,
+    "youtube_id": "QxaO4KhkHII",
+    "short_youtube_id": "rOOetBpgvZk",
+    "short2_youtube_id": "nEIE1-1fo60",
+    "preview": "previews/QxaO4KhkHII.mp4",
+    "publish_at": "2026-10-23T16:00:00Z"
+  },
+  {
+    "date": "2026-10-23T07:12:57",
+    "topic": "Choking first aid for adults, children and babies",
+    "requested_topic": "Choking first aid for adults, children and babies",
+    "title": "Someone Is Choking: What to Do in the First Minute",
+    "style": "Explainer",
+    "script_file": "051-choking-first-aid.yaml",
+    "series": "Emergency Basics",
+    "episode": 1,
+    "packaging_error": "ValidationError: 1 validation error for Retention\n  Invalid JSON: EOF while parsing a string at line 1 column 15900 [type=json_invalid, input_value='{\"packages\":[{\"title\":\"C...story, you need to know', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/json_invalid",
+    "awaiting_approval": false,
+    "youtube_id": "O1dW60-m5a0",
+    "short_youtube_id": "mn9M4Io2KxA",
+    "short2_youtube_id": "K8W5uRDf95Y",
+    "preview": "previews/O1dW60-m5a0.mp4",
+    "publish_at": "2026-10-24T16:00:00Z",
+    "pin_question": "Have you ever had to help someone who was choking, or had a scary choking moment yourself? What happened?"
+  },
+  {
+    "date": "2026-10-24T06:47:34",
+    "topic": "Hypothermia and frostbite: warning signs and first aid",
+    "requested_topic": "Hypothermia and frostbite: warning signs and first aid",
+    "title": "Cold Can Kill: Hypothermia Signs Most People Miss",
+    "style": "Warning Signs",
+    "script_file": "063-hypothermia-frostbite-signs.yaml",
+    "series": "Emergency Basics",
+    "episode": 2,
+    "packaging_error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011CgLNnBRgUgtZCavHB2w9i'}",
+    "awaiting_approval": false,
+    "youtube_id": "PcF6ztyMfjU",
+    "short_youtube_id": "ZGCixh_X4x0",
+    "preview": "previews/PcF6ztyMfjU.mp4",
+    "publish_at": "2026-10-25T16:00:00Z",
+    "pin_question": "Have you or someone you know ever been stuck out in the cold longer than planned? What helped you stay warm?"
+  },
+  {
+    "date": "2026-10-25T10:48:32",
+    "topic": "Carbon monoxide poisoning: warning signs and prevention",
+    "requested_topic": "Carbon monoxide poisoning: warning signs and prevention",
     "title": "Carbon Monoxide: The Silent Killer in Your Home",
-    "thumbnail_text": "NO SMELL?",
-    "thumbnail_highlight": "SMELL?"
-   },
-   {
-    "title": "Is It the Flu or Carbon Monoxide?",
-    "thumbnail_text": "CHECK YOUR ALARM",
-    "thumbnail_highlight": "ALARM"
-   },
-   {
-    "title": "The Silent Gas That Kills in Your Sleep",
-    "thumbnail_text": "NO SMELL?",
-    "thumbnail_highlight": "SMELL?"
-   },
-   {
-    "title": "Never Run a Generator in These Places",
-    "thumbnail_text": "DEADLY MISTAKE",
-    "thumbnail_highlight": "DEADLY"
-   },
-   {
-    "title": "Carbon Monoxide Myths That Can Kill You",
-    "thumbnail_text": "OPEN WINDOW?",
-    "thumbnail_highlight": "WINDOW?"
-   }
-  ],
-  "chosen": {
-   "title": "Carbon Monoxide: The Silent Killer in Your Home",
-   "thumbnail_text": "NO SMELL?",
-   "thumbnail_highlight": "SMELL?"
+    "style": "Warning Signs",
+    "script_file": "056-carbon-monoxide-signs.yaml",
+    "series": "Emergency Basics",
+    "episode": 3,
+    "awaiting_approval": false,
+    "youtube_id": "U0Hu-5sg2sg",
+    "short_youtube_id": "_l9Eo-dkeNg",
+    "short2_youtube_id": "XvQ9bttgwJc",
+    "preview": "previews/U0Hu-5sg2sg.mp4",
+    "pin_question": "Do you have a carbon monoxide alarm at home, and when did you last test it?",
+    "packages": [
+      {
+        "title": "Carbon Monoxide: The Silent Killer in Your Home",
+        "thumbnail_text": "NO SMELL?",
+        "thumbnail_highlight": "SMELL?"
+      },
+      {
+        "title": "Is It the Flu or Carbon Monoxide?",
+        "thumbnail_text": "CHECK YOUR ALARM",
+        "thumbnail_highlight": "ALARM"
+      },
+      {
+        "title": "The Silent Gas That Kills in Your Sleep",
+        "thumbnail_text": "NO SMELL?",
+        "thumbnail_highlight": "SMELL?"
+      },
+      {
+        "title": "Never Run a Generator in These Places",
+        "thumbnail_text": "DEADLY MISTAKE",
+        "thumbnail_highlight": "DEADLY"
+      },
+      {
+        "title": "Carbon Monoxide Myths That Can Kill You",
+        "thumbnail_text": "OPEN WINDOW?",
+        "thumbnail_highlight": "WINDOW?"
+      }
+    ],
+    "chosen": {
+      "title": "Carbon Monoxide: The Silent Killer in Your Home",
+      "thumbnail_text": "NO SMELL?",
+      "thumbnail_highlight": "SMELL?"
+    },
+    "publish_at": "2026-10-26T09:40:20Z"
   },
-  "publish_at": "2026-10-26T09:40:20Z"
- },
- {
-  "date": "2026-10-26T10:51:39",
-  "topic": "Opioid overdose: signs and how to use naloxone",
-  "requested_topic": "Opioid overdose: signs and how to use naloxone",
-  "title": "Naloxone: The Nasal Spray That Stops an Overdose",
-  "style": "Explainer",
-  "script_file": "059-naloxone-opioid-overdose.yaml",
-  "series": "Emergency Basics",
-  "episode": 4,
-  "awaiting_approval": false,
-  "youtube_id": "rotoo0t2KJU",
-  "short_youtube_id": "-Rki5tT1PYE",
-  "short2_youtube_id": "1IFLshlyNz4",
-  "preview": "previews/rotoo0t2KJU.mp4",
-  "note": "entry rebuilt from the run log (the run's save step hit a git conflict)",
-  "pin_question": "Do you keep naloxone at home, in your bag or car? Where would you want it in an emergency?",
-  "packages": [
-   {
+  {
+    "date": "2026-10-26T10:51:39",
+    "topic": "Opioid overdose: signs and how to use naloxone",
+    "requested_topic": "Opioid overdose: signs and how to use naloxone",
     "title": "Naloxone: The Nasal Spray That Stops an Overdose",
-    "thumbnail_text": "BLUE LIPS?",
-    "thumbnail_highlight": "LIPS?"
-   },
-   {
-    "title": "Someone Won't Wake Up? Do This Now",
-    "thumbnail_text": "NALOXONE SAVES LIVES",
-    "thumbnail_highlight": "SAVES"
-   },
-   {
-    "title": "How to Reverse an Opioid Overdose",
-    "thumbnail_text": "BLUE LIPS?",
-    "thumbnail_highlight": "LIPS?"
-   },
-   {
-    "title": "Naloxone: 6 Steps That Stop an Overdose",
-    "thumbnail_text": "CARRY THIS",
-    "thumbnail_highlight": "CARRY"
-   },
-   {
-    "title": "Opioid Overdose Myths That Cost Lives",
-    "thumbnail_text": "ICE BATH?",
-    "thumbnail_highlight": "BATH?"
-   }
-  ],
-  "chosen": {
-   "title": "Naloxone: The Nasal Spray That Stops an Overdose",
-   "thumbnail_text": "BLUE LIPS?",
-   "thumbnail_highlight": "LIPS?"
+    "style": "Explainer",
+    "script_file": "059-naloxone-opioid-overdose.yaml",
+    "series": "Emergency Basics",
+    "episode": 4,
+    "awaiting_approval": false,
+    "youtube_id": "rotoo0t2KJU",
+    "short_youtube_id": "-Rki5tT1PYE",
+    "short2_youtube_id": "1IFLshlyNz4",
+    "preview": "previews/rotoo0t2KJU.mp4",
+    "note": "entry rebuilt from the run log (the run's save step hit a git conflict)",
+    "pin_question": "Do you keep naloxone at home, in your bag or car? Where would you want it in an emergency?",
+    "packages": [
+      {
+        "title": "Naloxone: The Nasal Spray That Stops an Overdose",
+        "thumbnail_text": "BLUE LIPS?",
+        "thumbnail_highlight": "LIPS?"
+      },
+      {
+        "title": "Someone Won't Wake Up? Do This Now",
+        "thumbnail_text": "NALOXONE SAVES LIVES",
+        "thumbnail_highlight": "SAVES"
+      },
+      {
+        "title": "How to Reverse an Opioid Overdose",
+        "thumbnail_text": "BLUE LIPS?",
+        "thumbnail_highlight": "LIPS?"
+      },
+      {
+        "title": "Naloxone: 6 Steps That Stop an Overdose",
+        "thumbnail_text": "CARRY THIS",
+        "thumbnail_highlight": "CARRY"
+      },
+      {
+        "title": "Opioid Overdose Myths That Cost Lives",
+        "thumbnail_text": "ICE BATH?",
+        "thumbnail_highlight": "BATH?"
+      }
+    ],
+    "chosen": {
+      "title": "Naloxone: The Nasal Spray That Stops an Overdose",
+      "thumbnail_text": "BLUE LIPS?",
+      "thumbnail_highlight": "LIPS?"
+    },
+    "publish_at": "2026-10-27T10:37:06Z",
+    "planned_publish_at": "2026-10-27T16:00:00Z"
   },
-  "publish_at": "2026-10-27T10:37:06Z",
-  "planned_publish_at": "2026-10-27T16:00:00Z"
- },
- {
-  "date": "2026-10-27T10:37:38",
-  "topic": "Blood clots (DVT and pulmonary embolism): warning signs and prevention",
-  "requested_topic": "Blood clots (DVT and pulmonary embolism): warning signs and prevention",
-  "title": "Blood Clot Signs: Don't Ignore a Swollen Leg",
-  "style": "Warning Signs",
-  "script_file": "052-blood-clots-dvt-signs.yaml",
-  "series": "Emergency Basics",
-  "episode": 5,
-  "awaiting_approval": false,
-  "youtube_id": "TeXomVM-8do",
-  "short_youtube_id": "3lt8huc9PxY",
-  "short2_youtube_id": "OqoeKunjSIw",
-  "preview": "previews/TeXomVM-8do.mp4",
-  "pin_question": "Have you or someone close to you ever had a blood clot? What was the first sign you noticed?",
-  "packages": [
-   {
+  {
+    "date": "2026-10-27T10:37:38",
+    "topic": "Blood clots (DVT and pulmonary embolism): warning signs and prevention",
+    "requested_topic": "Blood clots (DVT and pulmonary embolism): warning signs and prevention",
     "title": "Blood Clot Signs: Don't Ignore a Swollen Leg",
-    "thumbnail_text": "JUST A CRAMP?",
-    "thumbnail_highlight": "CRAMP?"
-   },
-   {
-    "title": "The Leg Pain That Could Be a Blood Clot",
-    "thumbnail_text": "SWOLLEN CALF?",
-    "thumbnail_highlight": "CALF?"
-   },
-   {
-    "title": "Is It a Cramp or a Blood Clot?",
-    "thumbnail_text": "DON'T WAIT",
-    "thumbnail_highlight": "WAIT"
-   },
-   {
-    "title": "Blood Clots After Surgery: How to Stay Safe",
-    "thumbnail_text": "MOVE YOUR LEGS",
-    "thumbnail_highlight": "MOVE"
-   },
-   {
-    "title": "Blood Clot Myths That Put You at Risk",
-    "thumbnail_text": "ONLY FLYING?",
-    "thumbnail_highlight": "FLYING?"
-   }
-  ],
-  "chosen": {
-   "title": "Blood Clot Signs: Don't Ignore a Swollen Leg",
-   "thumbnail_text": "JUST A CRAMP?",
-   "thumbnail_highlight": "CRAMP?"
+    "style": "Warning Signs",
+    "script_file": "052-blood-clots-dvt-signs.yaml",
+    "series": "Emergency Basics",
+    "episode": 5,
+    "awaiting_approval": false,
+    "youtube_id": "TeXomVM-8do",
+    "short_youtube_id": "3lt8huc9PxY",
+    "short2_youtube_id": "OqoeKunjSIw",
+    "preview": "previews/TeXomVM-8do.mp4",
+    "pin_question": "Have you or someone close to you ever had a blood clot? What was the first sign you noticed?",
+    "packages": [
+      {
+        "title": "Blood Clot Signs: Don't Ignore a Swollen Leg",
+        "thumbnail_text": "JUST A CRAMP?",
+        "thumbnail_highlight": "CRAMP?"
+      },
+      {
+        "title": "The Leg Pain That Could Be a Blood Clot",
+        "thumbnail_text": "SWOLLEN CALF?",
+        "thumbnail_highlight": "CALF?"
+      },
+      {
+        "title": "Is It a Cramp or a Blood Clot?",
+        "thumbnail_text": "DON'T WAIT",
+        "thumbnail_highlight": "WAIT"
+      },
+      {
+        "title": "Blood Clots After Surgery: How to Stay Safe",
+        "thumbnail_text": "MOVE YOUR LEGS",
+        "thumbnail_highlight": "MOVE"
+      },
+      {
+        "title": "Blood Clot Myths That Put You at Risk",
+        "thumbnail_text": "ONLY FLYING?",
+        "thumbnail_highlight": "FLYING?"
+      }
+    ],
+    "chosen": {
+      "title": "Blood Clot Signs: Don't Ignore a Swollen Leg",
+      "thumbnail_text": "JUST A CRAMP?",
+      "thumbnail_highlight": "CRAMP?"
+    },
+    "publish_at": "2026-10-27T11:02:36Z"
   },
-  "publish_at": "2026-10-27T11:02:36Z"
- },
- {
-  "date": "2026-10-28T09:58:52",
-  "topic": "Urinary tract infections (UTIs): symptoms and when to see a doctor",
-  "requested_topic": "Urinary tract infections (UTIs): symptoms and when to see a doctor",
-  "title": "UTI Symptoms: When to See a Doctor",
-  "style": "Top Questions",
-  "script_file": "021-uti-questions.yaml",
-  "series": "Infections Explained",
-  "episode": 1,
-  "awaiting_approval": false,
-  "youtube_id": "Ww74ahobgq8",
-  "short_youtube_id": "5Rs-OsLzFP8",
-  "short2_youtube_id": "jKCQQJaeKlQ",
-  "preview": "previews/Ww74ahobgq8.mp4",
-  "pin_question": "Have you ever had a UTI? What was the first sign that told you something was wrong?",
-  "packages": [
-   {
+  {
+    "date": "2026-10-28T09:58:52",
+    "topic": "Urinary tract infections (UTIs): symptoms and when to see a doctor",
+    "requested_topic": "Urinary tract infections (UTIs): symptoms and when to see a doctor",
     "title": "UTI Symptoms: When to See a Doctor",
-    "thumbnail_text": "BURNING?",
-    "thumbnail_highlight": "BURNING?"
-   },
-   {
-    "title": "UTI or Kidney Infection? Know the Signs",
-    "thumbnail_text": "DON'T WAIT",
-    "thumbnail_highlight": "WAIT"
-   },
-   {
-    "title": "UTI Myths: Cranberry Juice and More",
-    "thumbnail_text": "CURES IT?",
-    "thumbnail_highlight": "CURES"
-   },
-   {
-    "title": "The UTI Sign Older Adults Show Instead",
-    "thumbnail_text": "SUDDEN CONFUSION?",
-    "thumbnail_highlight": "CONFUSION?"
-   },
-   {
-    "title": "Burning When You Pee? What It Means",
-    "thumbnail_text": "KNOW THE SIGNS",
-    "thumbnail_highlight": "SIGNS"
-   }
-  ],
-  "chosen": {
-   "title": "UTI Symptoms: When to See a Doctor",
-   "thumbnail_text": "BURNING?",
-   "thumbnail_highlight": "BURNING?"
+    "style": "Top Questions",
+    "script_file": "021-uti-questions.yaml",
+    "series": "Infections Explained",
+    "episode": 1,
+    "awaiting_approval": false,
+    "youtube_id": "Ww74ahobgq8",
+    "short_youtube_id": "5Rs-OsLzFP8",
+    "short2_youtube_id": "jKCQQJaeKlQ",
+    "preview": "previews/Ww74ahobgq8.mp4",
+    "pin_question": "Have you ever had a UTI? What was the first sign that told you something was wrong?",
+    "packages": [
+      {
+        "title": "UTI Symptoms: When to See a Doctor",
+        "thumbnail_text": "BURNING?",
+        "thumbnail_highlight": "BURNING?"
+      },
+      {
+        "title": "UTI or Kidney Infection? Know the Signs",
+        "thumbnail_text": "DON'T WAIT",
+        "thumbnail_highlight": "WAIT"
+      },
+      {
+        "title": "UTI Myths: Cranberry Juice and More",
+        "thumbnail_text": "CURES IT?",
+        "thumbnail_highlight": "CURES"
+      },
+      {
+        "title": "The UTI Sign Older Adults Show Instead",
+        "thumbnail_text": "SUDDEN CONFUSION?",
+        "thumbnail_highlight": "CONFUSION?"
+      },
+      {
+        "title": "Burning When You Pee? What It Means",
+        "thumbnail_text": "KNOW THE SIGNS",
+        "thumbnail_highlight": "SIGNS"
+      }
+    ],
+    "chosen": {
+      "title": "UTI Symptoms: When to See a Doctor",
+      "thumbnail_text": "BURNING?",
+      "thumbnail_highlight": "BURNING?"
+    },
+    "publish_at": "2026-10-28T10:55:18Z"
   },
-  "publish_at": "2026-10-28T10:55:18Z"
- },
- {
-  "date": "2026-10-29T10:39:24",
-  "topic": "Shingles and the shingles vaccine",
-  "requested_topic": "Shingles and the shingles vaccine",
-  "title": "Shingles: 5 Myths That Could Leave You in Pain",
-  "style": "Myth vs Fact",
-  "script_file": "033-shingles-vaccine-long.yaml",
-  "series": "Infections Explained",
-  "episode": 2,
-  "awaiting_approval": false,
-  "youtube_id": "8U3VR4SZVD0",
-  "short_youtube_id": "l8cuy4LId5A",
-  "short2_youtube_id": "MEm_YBy0gTc",
-  "preview": "previews/8U3VR4SZVD0.mp4",
-  "pin_question": "Have you or someone in your family had shingles? What helped most with the pain?",
-  "packages": [
-   {
+  {
+    "date": "2026-10-29T10:39:24",
+    "topic": "Shingles and the shingles vaccine",
+    "requested_topic": "Shingles and the shingles vaccine",
     "title": "Shingles: 5 Myths That Could Leave You in Pain",
-    "thumbnail_text": "ONLY IF OLD?",
-    "thumbnail_highlight": "OLD?"
-   },
-   {
-    "title": "Had Chickenpox? Your Shingles Risk Explained",
-    "thumbnail_text": "1 IN 3",
-    "thumbnail_highlight": "3"
-   },
-   {
-    "title": "Shingles Vaccine: Who Needs Both Doses",
-    "thumbnail_text": "AGE 50?",
-    "thumbnail_highlight": "50?"
-   },
-   {
-    "title": "The Shingles Pain That Can Last for Years",
-    "thumbnail_text": "DON'T WAIT",
-    "thumbnail_highlight": "WAIT"
-   },
-   {
-    "title": "Can You Get Shingles Twice?",
-    "thumbnail_text": "IT COMES BACK",
-    "thumbnail_highlight": "BACK"
-   }
-  ],
-  "chosen": {
-   "title": "Shingles: 5 Myths That Could Leave You in Pain",
-   "thumbnail_text": "ONLY IF OLD?",
-   "thumbnail_highlight": "OLD?"
+    "style": "Myth vs Fact",
+    "script_file": "033-shingles-vaccine-long.yaml",
+    "series": "Infections Explained",
+    "episode": 2,
+    "awaiting_approval": false,
+    "youtube_id": "8U3VR4SZVD0",
+    "short_youtube_id": "l8cuy4LId5A",
+    "short2_youtube_id": "MEm_YBy0gTc",
+    "preview": "previews/8U3VR4SZVD0.mp4",
+    "pin_question": "Have you or someone in your family had shingles? What helped most with the pain?",
+    "packages": [
+      {
+        "title": "Shingles: 5 Myths That Could Leave You in Pain",
+        "thumbnail_text": "ONLY IF OLD?",
+        "thumbnail_highlight": "OLD?"
+      },
+      {
+        "title": "Had Chickenpox? Your Shingles Risk Explained",
+        "thumbnail_text": "1 IN 3",
+        "thumbnail_highlight": "3"
+      },
+      {
+        "title": "Shingles Vaccine: Who Needs Both Doses",
+        "thumbnail_text": "AGE 50?",
+        "thumbnail_highlight": "50?"
+      },
+      {
+        "title": "The Shingles Pain That Can Last for Years",
+        "thumbnail_text": "DON'T WAIT",
+        "thumbnail_highlight": "WAIT"
+      },
+      {
+        "title": "Can You Get Shingles Twice?",
+        "thumbnail_text": "IT COMES BACK",
+        "thumbnail_highlight": "BACK"
+      }
+    ],
+    "chosen": {
+      "title": "Shingles: 5 Myths That Could Leave You in Pain",
+      "thumbnail_text": "ONLY IF OLD?",
+      "thumbnail_highlight": "OLD?"
+    },
+    "publish_at": "2026-10-29T10:55:17Z"
   },
-  "publish_at": "2026-10-29T10:55:17Z"
- },
- {
-  "date": "2026-10-30T10:23:08",
-  "topic": "Stopping germs at home: handwashing, cleaning and when to stay home",
-  "requested_topic": "Stopping germs at home: handwashing, cleaning and when to stay home",
-  "title": "You're Probably Washing Your Hands Wrong",
-  "style": "Explainer",
-  "script_file": "034-stop-germs-at-home.yaml",
-  "series": "Infections Explained",
-  "episode": 3,
-  "awaiting_approval": false,
-  "youtube_id": "TmDZYGIkwtk",
-  "short_youtube_id": "YxgSM0a7-c0",
-  "short2_youtube_id": "KWbXKxmGx5o",
-  "pin_question": "How long do you usually wash your hands? Did the 20-second rule surprise you?",
-  "packages": [
-   {
+  {
+    "date": "2026-10-30T10:23:08",
+    "topic": "Stopping germs at home: handwashing, cleaning and when to stay home",
+    "requested_topic": "Stopping germs at home: handwashing, cleaning and when to stay home",
     "title": "You're Probably Washing Your Hands Wrong",
-    "thumbnail_text": "20 SECONDS?",
-    "thumbnail_highlight": "SECONDS?"
-   },
-   {
-    "title": "Hot Water and Antibacterial Soap: 2 Myths",
-    "thumbnail_text": "SKIP IT?",
-    "thumbnail_highlight": "SKIP"
-   },
-   {
-    "title": "When Hand Sanitizer Doesn't Work",
-    "thumbnail_text": "STOMACH BUG?",
-    "thumbnail_highlight": "BUG?"
-   },
-   {
-    "title": "How to Stop Germs Spreading at Home",
-    "thumbnail_text": "1 IN 3",
-    "thumbnail_highlight": "3"
-   },
-   {
-    "title": "The Handwashing Mistake Most People Make",
-    "thumbnail_text": "TOO FAST?",
-    "thumbnail_highlight": "FAST?"
-   }
-  ],
-  "chosen": {
-   "title": "You're Probably Washing Your Hands Wrong",
-   "thumbnail_text": "20 SECONDS?",
-   "thumbnail_highlight": "SECONDS?"
+    "style": "Explainer",
+    "script_file": "034-stop-germs-at-home.yaml",
+    "series": "Infections Explained",
+    "episode": 3,
+    "awaiting_approval": false,
+    "youtube_id": "TmDZYGIkwtk",
+    "short_youtube_id": "YxgSM0a7-c0",
+    "short2_youtube_id": "KWbXKxmGx5o",
+    "pin_question": "How long do you usually wash your hands? Did the 20-second rule surprise you?",
+    "packages": [
+      {
+        "title": "You're Probably Washing Your Hands Wrong",
+        "thumbnail_text": "20 SECONDS?",
+        "thumbnail_highlight": "SECONDS?"
+      },
+      {
+        "title": "Hot Water and Antibacterial Soap: 2 Myths",
+        "thumbnail_text": "SKIP IT?",
+        "thumbnail_highlight": "SKIP"
+      },
+      {
+        "title": "When Hand Sanitizer Doesn't Work",
+        "thumbnail_text": "STOMACH BUG?",
+        "thumbnail_highlight": "BUG?"
+      },
+      {
+        "title": "How to Stop Germs Spreading at Home",
+        "thumbnail_text": "1 IN 3",
+        "thumbnail_highlight": "3"
+      },
+      {
+        "title": "The Handwashing Mistake Most People Make",
+        "thumbnail_text": "TOO FAST?",
+        "thumbnail_highlight": "FAST?"
+      }
+    ],
+    "chosen": {
+      "title": "You're Probably Washing Your Hands Wrong",
+      "thumbnail_text": "20 SECONDS?",
+      "thumbnail_highlight": "SECONDS?"
+    },
+    "replaced_ids": [
+      "hPkAOHsuMfA"
+    ],
+    "publish_at": "2026-10-30T16:00:00Z"
   },
-  "replaced_ids": [
-   "hPkAOHsuMfA"
-  ],
-  "publish_at": "2026-10-30T16:00:00Z"
- },
- {
-  "date": "2026-10-31T09:09:28",
-  "topic": "HPV vaccine: myths vs facts about cancer prevention",
-  "requested_topic": "HPV vaccine: myths vs facts about cancer prevention",
-  "title": "HPV Vaccine: 7 Myths Parents Get Wrong",
-  "style": "Myth vs Fact",
-  "script_file": "053-hpv-vaccine-myths.yaml",
-  "series": "Infections Explained",
-  "episode": 4,
-  "awaiting_approval": false,
-  "youtube_id": "7zoyfg3xtkA",
-  "short_youtube_id": "H3iWGakCA8U",
-  "short2_youtube_id": "L-LpJLgUQII",
-  "preview": "previews/7zoyfg3xtkA.mp4",
-  "pin_question": "Did you know the HPV vaccine is recommended for boys too? What question do you still have about it?",
-  "packages": [
-   {
+  {
+    "date": "2026-10-31T09:09:28",
+    "topic": "HPV vaccine: myths vs facts about cancer prevention",
+    "requested_topic": "HPV vaccine: myths vs facts about cancer prevention",
     "title": "HPV Vaccine: 7 Myths Parents Get Wrong",
-    "thumbnail_text": "PREVENTS CANCER?",
-    "thumbnail_highlight": "CANCER?"
-   },
-   {
-    "title": "Is the HPV Vaccine Safe for Kids?",
-    "thumbnail_text": "START AT 11",
-    "thumbnail_highlight": "11"
-   },
-   {
-    "title": "Do Boys Need the HPV Vaccine?",
-    "thumbnail_text": "NOT JUST GIRLS",
-    "thumbnail_highlight": "GIRLS"
-   },
-   {
-    "title": "HPV Causes 37,000 US Cancers a Year",
-    "thumbnail_text": "WHY SO YOUNG?",
-    "thumbnail_highlight": "YOUNG?"
-   },
-   {
-    "title": "HPV Vaccine Myths Parents Still Believe",
-    "thumbnail_text": "TOO YOUNG?",
-    "thumbnail_highlight": "YOUNG?"
-   }
-  ],
-  "chosen": {
-   "title": "HPV Vaccine: 7 Myths Parents Get Wrong",
-   "thumbnail_text": "PREVENTS CANCER?",
-   "thumbnail_highlight": "CANCER?"
+    "style": "Myth vs Fact",
+    "script_file": "053-hpv-vaccine-myths.yaml",
+    "series": "Infections Explained",
+    "episode": 4,
+    "awaiting_approval": false,
+    "youtube_id": "7zoyfg3xtkA",
+    "short_youtube_id": "H3iWGakCA8U",
+    "short2_youtube_id": "L-LpJLgUQII",
+    "preview": "previews/7zoyfg3xtkA.mp4",
+    "pin_question": "Did you know the HPV vaccine is recommended for boys too? What question do you still have about it?",
+    "packages": [
+      {
+        "title": "HPV Vaccine: 7 Myths Parents Get Wrong",
+        "thumbnail_text": "PREVENTS CANCER?",
+        "thumbnail_highlight": "CANCER?"
+      },
+      {
+        "title": "Is the HPV Vaccine Safe for Kids?",
+        "thumbnail_text": "START AT 11",
+        "thumbnail_highlight": "11"
+      },
+      {
+        "title": "Do Boys Need the HPV Vaccine?",
+        "thumbnail_text": "NOT JUST GIRLS",
+        "thumbnail_highlight": "GIRLS"
+      },
+      {
+        "title": "HPV Causes 37,000 US Cancers a Year",
+        "thumbnail_text": "WHY SO YOUNG?",
+        "thumbnail_highlight": "YOUNG?"
+      },
+      {
+        "title": "HPV Vaccine Myths Parents Still Believe",
+        "thumbnail_text": "TOO YOUNG?",
+        "thumbnail_highlight": "YOUNG?"
+      }
+    ],
+    "chosen": {
+      "title": "HPV Vaccine: 7 Myths Parents Get Wrong",
+      "thumbnail_text": "PREVENTS CANCER?",
+      "thumbnail_highlight": "CANCER?"
+    },
+    "publish_at": "2026-10-31T16:00:00Z"
   },
-  "publish_at": "2026-10-31T16:00:00Z"
- },
- {
-  "date": "2026-11-01T10:42:46",
-  "topic": "Pneumonia: symptoms, treatment and vaccines that prevent it",
-  "requested_topic": "Pneumonia: symptoms, treatment and vaccines that prevent it",
-  "title": "Pneumonia Signs Most People Miss",
-  "style": "Top Questions",
-  "script_file": "054-pneumonia-questions.yaml",
-  "series": "Infections Explained",
-  "episode": 5,
-  "awaiting_approval": false,
-  "youtube_id": "I9ZAW7lmnXA",
-  "short_youtube_id": "DBJyrfIpzFo",
-  "short2_youtube_id": "R1zoxWxOCNk",
-  "pin_question": "Has anyone in your family had pneumonia? What was the first sign you noticed?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-01T10:42:46",
+    "topic": "Pneumonia: symptoms, treatment and vaccines that prevent it",
+    "requested_topic": "Pneumonia: symptoms, treatment and vaccines that prevent it",
     "title": "Pneumonia Signs Most People Miss",
-    "thumbnail_text": "JUST A COUGH?",
-    "thumbnail_highlight": "COUGH?"
-   },
-   {
-    "title": "Is Pneumonia Contagious?",
-    "thumbnail_text": "IT CAN SPREAD",
-    "thumbnail_highlight": "SPREAD"
-   },
-   {
-    "title": "Does Pneumonia Always Need Antibiotics?",
-    "thumbnail_text": "ONLY BACTERIA",
-    "thumbnail_highlight": "BACTERIA"
-   },
-   {
-    "title": "Pneumonia in Older Adults: Hidden Signs",
-    "thumbnail_text": "NO FEVER?",
-    "thumbnail_highlight": "FEVER?"
-   },
-   {
-    "title": "When a Cold Turns Into Pneumonia",
-    "thumbnail_text": "GET CHECKED",
-    "thumbnail_highlight": "CHECKED"
-   }
-  ],
-  "chosen": {
-   "title": "Pneumonia Signs Most People Miss",
-   "thumbnail_text": "JUST A COUGH?",
-   "thumbnail_highlight": "COUGH?"
+    "style": "Top Questions",
+    "script_file": "054-pneumonia-questions.yaml",
+    "series": "Infections Explained",
+    "episode": 5,
+    "awaiting_approval": false,
+    "youtube_id": "I9ZAW7lmnXA",
+    "short_youtube_id": "DBJyrfIpzFo",
+    "short2_youtube_id": "R1zoxWxOCNk",
+    "pin_question": "Has anyone in your family had pneumonia? What was the first sign you noticed?",
+    "packages": [
+      {
+        "title": "Pneumonia Signs Most People Miss",
+        "thumbnail_text": "JUST A COUGH?",
+        "thumbnail_highlight": "COUGH?"
+      },
+      {
+        "title": "Is Pneumonia Contagious?",
+        "thumbnail_text": "IT CAN SPREAD",
+        "thumbnail_highlight": "SPREAD"
+      },
+      {
+        "title": "Does Pneumonia Always Need Antibiotics?",
+        "thumbnail_text": "ONLY BACTERIA",
+        "thumbnail_highlight": "BACTERIA"
+      },
+      {
+        "title": "Pneumonia in Older Adults: Hidden Signs",
+        "thumbnail_text": "NO FEVER?",
+        "thumbnail_highlight": "FEVER?"
+      },
+      {
+        "title": "When a Cold Turns Into Pneumonia",
+        "thumbnail_text": "GET CHECKED",
+        "thumbnail_highlight": "CHECKED"
+      }
+    ],
+    "chosen": {
+      "title": "Pneumonia Signs Most People Miss",
+      "thumbnail_text": "JUST A COUGH?",
+      "thumbnail_highlight": "COUGH?"
+    },
+    "replaced_ids": [
+      "3d0eEWWITg4"
+    ],
+    "publish_at": "2026-11-01T19:20:30Z",
+    "published_by_hand": true
   },
-  "replaced_ids": [
-   "3d0eEWWITg4"
-  ],
-  "publish_at": "2026-11-01T19:20:30Z",
-  "published_by_hand": true
- },
- {
-  "date": "2026-11-02T07:03:04",
-  "topic": "Ebola outbreak 2026: how it spreads, symptoms and real risk",
-  "requested_topic": "Ebola outbreak 2026: how it spreads, symptoms and real risk",
-  "title": "Ebola 2026: How It Really Spreads",
-  "style": "Top Questions",
-  "script_file": "081-ebola-2026-what-to-know.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "3y85NO90t2k",
-  "short_youtube_id": "OkkgwuZC8RA",
-  "short2_youtube_id": "A9wz6sWn17M",
-  "short3_youtube_id": "ogwFVlUCZe8",
-  "preview": "previews/3y85NO90t2k.mp4",
-  "pin_question": "Had you heard that Ebola spreads through the air before watching this? What worried you most about the news?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-02T07:03:04",
+    "topic": "Ebola outbreak 2026: how it spreads, symptoms and real risk",
+    "requested_topic": "Ebola outbreak 2026: how it spreads, symptoms and real risk",
     "title": "Ebola 2026: How It Really Spreads",
-    "thumbnail_text": "IN THE AIR?",
-    "thumbnail_highlight": "AIR?"
-   },
-   {
-    "title": "Can Ebola Spread Through the Air?",
-    "thumbnail_text": "MYTH OR FACT",
-    "thumbnail_highlight": "FACT"
-   },
-   {
-    "title": "Ebola Outbreak 2026: Should You Worry?",
-    "thumbnail_text": "VERY LOW RISK",
-    "thumbnail_highlight": "LOW"
-   },
-   {
-    "title": "Ebola Risk Explained for Travelers",
-    "thumbnail_text": "FEVER AFTER TRIP?",
-    "thumbnail_highlight": "TRIP?"
-   },
-   {
-    "title": "Ebola Symptoms: The First Signs to Know",
-    "thumbnail_text": "NOT AIRBORNE",
-    "thumbnail_highlight": "AIRBORNE"
-   }
-  ],
-  "chosen": {
-   "title": "Ebola 2026: How It Really Spreads",
-   "thumbnail_text": "IN THE AIR?",
-   "thumbnail_highlight": "AIR?"
+    "style": "Top Questions",
+    "script_file": "081-ebola-2026-what-to-know.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "3y85NO90t2k",
+    "short_youtube_id": "OkkgwuZC8RA",
+    "short2_youtube_id": "A9wz6sWn17M",
+    "short3_youtube_id": "ogwFVlUCZe8",
+    "preview": "previews/3y85NO90t2k.mp4",
+    "pin_question": "Had you heard that Ebola spreads through the air before watching this? What worried you most about the news?",
+    "packages": [
+      {
+        "title": "Ebola 2026: How It Really Spreads",
+        "thumbnail_text": "IN THE AIR?",
+        "thumbnail_highlight": "AIR?"
+      },
+      {
+        "title": "Can Ebola Spread Through the Air?",
+        "thumbnail_text": "MYTH OR FACT",
+        "thumbnail_highlight": "FACT"
+      },
+      {
+        "title": "Ebola Outbreak 2026: Should You Worry?",
+        "thumbnail_text": "VERY LOW RISK",
+        "thumbnail_highlight": "LOW"
+      },
+      {
+        "title": "Ebola Risk Explained for Travelers",
+        "thumbnail_text": "FEVER AFTER TRIP?",
+        "thumbnail_highlight": "TRIP?"
+      },
+      {
+        "title": "Ebola Symptoms: The First Signs to Know",
+        "thumbnail_text": "NOT AIRBORNE",
+        "thumbnail_highlight": "AIRBORNE"
+      }
+    ],
+    "chosen": {
+      "title": "Ebola 2026: How It Really Spreads",
+      "thumbnail_text": "IN THE AIR?",
+      "thumbnail_highlight": "AIR?"
+    },
+    "publish_at": "2026-11-02T16:00:00Z",
+    "social_keywords": "Ebola 2026 · how Ebola spreads · is Ebola airborne · Ebola symptoms · Ebola outbreak news",
+    "social_hashtags": [
+      "Ebola",
+      "EbolaOutbreak",
+      "HealthNews",
+      "PublicHealth",
+      "HealthTips"
+    ]
   },
-  "publish_at": "2026-11-02T16:00:00Z",
-  "social_keywords": "Ebola 2026 · how Ebola spreads · is Ebola airborne · Ebola symptoms · Ebola outbreak news",
-  "social_hashtags": [
-   "Ebola",
-   "EbolaOutbreak",
-   "HealthNews",
-   "PublicHealth",
-   "HealthTips"
-  ]
- },
- {
-  "date": "2026-11-03T08:55:07",
-  "topic": "Flu, COVID or a cold: how to tell this season (2026)",
-  "requested_topic": "Flu, COVID or a cold: how to tell this season (2026)",
-  "title": "How to Tell Flu, COVID and a Cold Apart",
-  "style": "Top Questions",
-  "script_file": "082-flu-covid-cold-2026.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "i3Vnq2Ie-XE",
-  "short_youtube_id": "90_4YWiia8Q",
-  "short2_youtube_id": "tIYp_7Nboy4",
-  "short3_youtube_id": "DNTPkA_ARoU",
-  "preview": "previews/i3Vnq2Ie-XE.mp4",
-  "pin_question": "Have you or someone at home been sick this season? Was it more like a cold, the flu or COVID?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-03T08:55:07",
+    "topic": "Flu, COVID or a cold: how to tell this season (2026)",
+    "requested_topic": "Flu, COVID or a cold: how to tell this season (2026)",
     "title": "How to Tell Flu, COVID and a Cold Apart",
-    "thumbnail_text": "WHICH ONE?",
-    "thumbnail_highlight": "ONE?"
-   },
-   {
-    "title": "Flu, COVID or Cold? How to Tell",
-    "thumbnail_text": "TEST TO KNOW",
-    "thumbnail_highlight": "TEST"
-   },
-   {
-    "title": "Is It Too Late for a Flu Shot?",
-    "thumbnail_text": "STILL WORTH IT",
-    "thumbnail_highlight": "WORTH"
-   },
-   {
-    "title": "Flu vs COVID vs Cold: The Key Differences",
-    "thumbnail_text": "FEVER OR CHILLS?",
-    "thumbnail_highlight": "CHILLS?"
-   },
-   {
-    "title": "Flu Season 2026: What to Know Now",
-    "thumbnail_text": "CALL EARLY?",
-    "thumbnail_highlight": "EARLY?"
-   }
-  ],
-  "chosen": {
-   "title": "How to Tell Flu, COVID and a Cold Apart",
-   "thumbnail_text": "WHICH ONE?",
-   "thumbnail_highlight": "ONE?"
+    "style": "Top Questions",
+    "script_file": "082-flu-covid-cold-2026.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "i3Vnq2Ie-XE",
+    "short_youtube_id": "90_4YWiia8Q",
+    "short2_youtube_id": "tIYp_7Nboy4",
+    "short3_youtube_id": "DNTPkA_ARoU",
+    "preview": "previews/i3Vnq2Ie-XE.mp4",
+    "pin_question": "Have you or someone at home been sick this season? Was it more like a cold, the flu or COVID?",
+    "packages": [
+      {
+        "title": "How to Tell Flu, COVID and a Cold Apart",
+        "thumbnail_text": "WHICH ONE?",
+        "thumbnail_highlight": "ONE?"
+      },
+      {
+        "title": "Flu, COVID or Cold? How to Tell",
+        "thumbnail_text": "TEST TO KNOW",
+        "thumbnail_highlight": "TEST"
+      },
+      {
+        "title": "Is It Too Late for a Flu Shot?",
+        "thumbnail_text": "STILL WORTH IT",
+        "thumbnail_highlight": "WORTH"
+      },
+      {
+        "title": "Flu vs COVID vs Cold: The Key Differences",
+        "thumbnail_text": "FEVER OR CHILLS?",
+        "thumbnail_highlight": "CHILLS?"
+      },
+      {
+        "title": "Flu Season 2026: What to Know Now",
+        "thumbnail_text": "CALL EARLY?",
+        "thumbnail_highlight": "EARLY?"
+      }
+    ],
+    "chosen": {
+      "title": "How to Tell Flu, COVID and a Cold Apart",
+      "thumbnail_text": "WHICH ONE?",
+      "thumbnail_highlight": "ONE?"
+    },
+    "social_keywords": "flu vs COVID vs cold · flu symptoms · flu season 2026 · is it too late for a flu shot",
+    "social_hashtags": [
+      "FluSeason",
+      "FluVsCovid",
+      "FluShot",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-03T16:00:00Z"
   },
-  "social_keywords": "flu vs COVID vs cold · flu symptoms · flu season 2026 · is it too late for a flu shot",
-  "social_hashtags": [
-   "FluSeason",
-   "FluVsCovid",
-   "FluShot",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-03T16:00:00Z"
- },
- {
-  "date": "2026-11-04T08:47:47",
-  "topic": "Joint myths: cracking knuckles, popping knees and running",
-  "requested_topic": "Joint myths: cracking knuckles, popping knees and running",
-  "title": "Does Cracking Your Knuckles Cause Arthritis?",
-  "style": "Myth vs Fact",
-  "script_file": "076-body-myths-joints.yaml",
-  "series": "Body Myths",
-  "episode": 1,
-  "awaiting_approval": false,
-  "youtube_id": "qEEprwCcx8M",
-  "short_youtube_id": "jXEwXiZXy7k",
-  "short2_youtube_id": "mROzGgCfsrA",
-  "replaced_ids": [
-   "yHkqJV5_Di0"
-  ],
-  "held_short3_youtube_id": "qno-WZb3OlE",
-  "pin_question": "Are you a knuckle cracker, or does someone in your family do it all day? What joint myth did you grow up hearing?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-04T08:47:47",
+    "topic": "Joint myths: cracking knuckles, popping knees and running",
+    "requested_topic": "Joint myths: cracking knuckles, popping knees and running",
     "title": "Does Cracking Your Knuckles Cause Arthritis?",
-    "thumbnail_text": "IT'S JUST GAS",
-    "thumbnail_highlight": "GAS"
-   },
-   {
-    "title": "Knuckle Cracking: What That Pop Really Is",
-    "thumbnail_text": "ARTHRITIS?",
-    "thumbnail_highlight": "ARTHRITIS?"
-   },
-   {
-    "title": "Why Do My Knees Pop on the Stairs?",
-    "thumbnail_text": "USUALLY NORMAL",
-    "thumbnail_highlight": "NORMAL"
-   },
-   {
-    "title": "10 Joint Myths You Probably Still Believe",
-    "thumbnail_text": "TRUE OR FALSE?",
-    "thumbnail_highlight": "FALSE?"
-   },
-   {
-    "title": "Is Running Bad for Your Knees?",
-    "thumbnail_text": "THE TRUTH",
-    "thumbnail_highlight": "TRUTH"
-   }
-  ],
-  "chosen": {
-   "title": "Does Cracking Your Knuckles Cause Arthritis?",
-   "thumbnail_text": "IT'S JUST GAS",
-   "thumbnail_highlight": "GAS"
+    "style": "Myth vs Fact",
+    "script_file": "076-body-myths-joints.yaml",
+    "series": "Body Myths",
+    "episode": 1,
+    "awaiting_approval": false,
+    "youtube_id": "qEEprwCcx8M",
+    "short_youtube_id": "jXEwXiZXy7k",
+    "short2_youtube_id": "mROzGgCfsrA",
+    "replaced_ids": [
+      "yHkqJV5_Di0"
+    ],
+    "held_short3_youtube_id": "qno-WZb3OlE",
+    "pin_question": "Are you a knuckle cracker, or does someone in your family do it all day? What joint myth did you grow up hearing?",
+    "packages": [
+      {
+        "title": "Does Cracking Your Knuckles Cause Arthritis?",
+        "thumbnail_text": "IT'S JUST GAS",
+        "thumbnail_highlight": "GAS"
+      },
+      {
+        "title": "Knuckle Cracking: What That Pop Really Is",
+        "thumbnail_text": "ARTHRITIS?",
+        "thumbnail_highlight": "ARTHRITIS?"
+      },
+      {
+        "title": "Why Do My Knees Pop on the Stairs?",
+        "thumbnail_text": "USUALLY NORMAL",
+        "thumbnail_highlight": "NORMAL"
+      },
+      {
+        "title": "10 Joint Myths You Probably Still Believe",
+        "thumbnail_text": "TRUE OR FALSE?",
+        "thumbnail_highlight": "FALSE?"
+      },
+      {
+        "title": "Is Running Bad for Your Knees?",
+        "thumbnail_text": "THE TRUTH",
+        "thumbnail_highlight": "TRUTH"
+      }
+    ],
+    "chosen": {
+      "title": "Does Cracking Your Knuckles Cause Arthritis?",
+      "thumbnail_text": "IT'S JUST GAS",
+      "thumbnail_highlight": "GAS"
+    },
+    "social_keywords": "cracking knuckles · does knuckle cracking cause arthritis · knee popping · joint pain myths",
+    "social_hashtags": [
+      "KnuckleCracking",
+      "JointHealth",
+      "Arthritis",
+      "HealthMyths",
+      "HealthTips"
+    ],
+    "publish_at": "2026-11-04T16:00:00Z"
   },
-  "social_keywords": "cracking knuckles · does knuckle cracking cause arthritis · knee popping · joint pain myths",
-  "social_hashtags": [
-   "KnuckleCracking",
-   "JointHealth",
-   "Arthritis",
-   "HealthMyths",
-   "HealthTips"
-  ],
-  "publish_at": "2026-11-04T16:00:00Z"
- },
- {
-  "date": "2026-11-05T09:15:31",
-  "topic": "Water myths: 8 glasses a day, coffee and thirst",
-  "requested_topic": "Water myths: 8 glasses a day, coffee and thirst",
-  "title": "Do You Really Need 8 Glasses of Water a Day?",
-  "style": "Myth vs Fact",
-  "script_file": "077-body-myths-water.yaml",
-  "series": "Body Myths",
-  "episode": 2,
-  "awaiting_approval": false,
-  "youtube_id": "Hm_iZPr6trE",
-  "short_youtube_id": "q6ljGMaeVhc",
-  "short2_youtube_id": "BTZ0aboXuy4",
-  "short3_youtube_id": "CzRTNHkXHHk",
-  "replaced_ids": [
-   "irCbJ4usuys",
-   "WvgAYFUoKK0"
-  ],
-  "pin_question": "How much water do you usually drink in a day, and do you count your tea or coffee?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-05T09:15:31",
+    "topic": "Water myths: 8 glasses a day, coffee and thirst",
+    "requested_topic": "Water myths: 8 glasses a day, coffee and thirst",
     "title": "Do You Really Need 8 Glasses of Water a Day?",
-    "thumbnail_text": "IT DEPENDS",
-    "thumbnail_highlight": "DEPENDS"
-   },
-   {
-    "title": "Water Myths: Coffee, Thirst and 8 Glasses",
-    "thumbnail_text": "TOO MUCH?",
-    "thumbnail_highlight": "MUCH?"
-   },
-   {
-    "title": "Does Coffee Dehydrate You?",
-    "thumbnail_text": "STILL COUNTS",
-    "thumbnail_highlight": "COUNTS"
-   },
-   {
-    "title": "Can You Drink Too Much Water?",
-    "thumbnail_text": "IT HAPPENS",
-    "thumbnail_highlight": "HAPPENS"
-   },
-   {
-    "title": "10 Water Myths Most People Believe",
-    "thumbnail_text": "TRUE OR FALSE?",
-    "thumbnail_highlight": "FALSE?"
-   }
-  ],
-  "chosen": {
-   "title": "Do You Really Need 8 Glasses of Water a Day?",
-   "thumbnail_text": "IT DEPENDS",
-   "thumbnail_highlight": "DEPENDS"
+    "style": "Myth vs Fact",
+    "script_file": "077-body-myths-water.yaml",
+    "series": "Body Myths",
+    "episode": 2,
+    "awaiting_approval": false,
+    "youtube_id": "Hm_iZPr6trE",
+    "short_youtube_id": "q6ljGMaeVhc",
+    "short2_youtube_id": "BTZ0aboXuy4",
+    "short3_youtube_id": "CzRTNHkXHHk",
+    "replaced_ids": [
+      "irCbJ4usuys",
+      "WvgAYFUoKK0"
+    ],
+    "pin_question": "How much water do you usually drink in a day, and do you count your tea or coffee?",
+    "packages": [
+      {
+        "title": "Do You Really Need 8 Glasses of Water a Day?",
+        "thumbnail_text": "IT DEPENDS",
+        "thumbnail_highlight": "DEPENDS"
+      },
+      {
+        "title": "Water Myths: Coffee, Thirst and 8 Glasses",
+        "thumbnail_text": "TOO MUCH?",
+        "thumbnail_highlight": "MUCH?"
+      },
+      {
+        "title": "Does Coffee Dehydrate You?",
+        "thumbnail_text": "STILL COUNTS",
+        "thumbnail_highlight": "COUNTS"
+      },
+      {
+        "title": "Can You Drink Too Much Water?",
+        "thumbnail_text": "IT HAPPENS",
+        "thumbnail_highlight": "HAPPENS"
+      },
+      {
+        "title": "10 Water Myths Most People Believe",
+        "thumbnail_text": "TRUE OR FALSE?",
+        "thumbnail_highlight": "FALSE?"
+      }
+    ],
+    "chosen": {
+      "title": "Do You Really Need 8 Glasses of Water a Day?",
+      "thumbnail_text": "IT DEPENDS",
+      "thumbnail_highlight": "DEPENDS"
+    },
+    "social_keywords": "how much water to drink a day · 8 glasses of water · does coffee dehydrate you · signs of dehydration",
+    "social_hashtags": [
+      "Hydration",
+      "WaterMyths",
+      "DrinkWater",
+      "HealthMyths",
+      "HealthTips"
+    ],
+    "publish_at": "2026-11-05T16:00:00Z"
   },
-  "social_keywords": "how much water to drink a day · 8 glasses of water · does coffee dehydrate you · signs of dehydration",
-  "social_hashtags": [
-   "Hydration",
-   "WaterMyths",
-   "DrinkWater",
-   "HealthMyths",
-   "HealthTips"
-  ],
-  "publish_at": "2026-11-05T16:00:00Z"
- },
- {
-  "date": "2026-11-06T12:32:56",
-  "topic": "Eye myths: reading in the dark, screens and carrots",
-  "requested_topic": "Eye myths: reading in the dark, screens and carrots",
-  "title": "Does Reading in the Dark Ruin Your Eyes?",
-  "style": "Myth vs Fact",
-  "script_file": "078-body-myths-eyes.yaml",
-  "series": "Body Myths",
-  "episode": 3,
-  "awaiting_approval": false,
-  "youtube_id": "41PSa3dadbw",
-  "short_youtube_id": "8NaLPu_qwIc",
-  "short2_youtube_id": "esFVdhVYaJ8",
-  "short3_youtube_id": "z9n2OP6WgA4",
-  "preview": "previews/41PSa3dadbw.mp4",
-  "pin_question": "Which eye myth did you grow up hearing the most? Reading in the dark, sitting close to the TV, or carrots?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-06T12:32:56",
+    "topic": "Eye myths: reading in the dark, screens and carrots",
+    "requested_topic": "Eye myths: reading in the dark, screens and carrots",
     "title": "Does Reading in the Dark Ruin Your Eyes?",
-    "thumbnail_text": "JUST STRAIN",
-    "thumbnail_highlight": "STRAIN"
-   },
-   {
-    "title": "Eye Myths You Probably Still Believe",
-    "thumbnail_text": "TRUE OR FALSE?",
-    "thumbnail_highlight": "FALSE?"
-   },
-   {
-    "title": "Do Screens Damage Your Eyes?",
-    "thumbnail_text": "BLUE LIGHT",
-    "thumbnail_highlight": "LIGHT"
-   },
-   {
-    "title": "Do Carrots Really Improve Your Eyesight?",
-    "thumbnail_text": "VITAMIN A",
-    "thumbnail_highlight": "VITAMIN"
-   },
-   {
-    "title": "Does Sitting Close to the TV Hurt Your Eyes?",
-    "thumbnail_text": "NO DAMAGE",
-    "thumbnail_highlight": "DAMAGE"
-   }
-  ],
-  "chosen": {
-   "title": "Does Reading in the Dark Ruin Your Eyes?",
-   "thumbnail_text": "JUST STRAIN",
-   "thumbnail_highlight": "STRAIN"
+    "style": "Myth vs Fact",
+    "script_file": "078-body-myths-eyes.yaml",
+    "series": "Body Myths",
+    "episode": 3,
+    "awaiting_approval": false,
+    "youtube_id": "41PSa3dadbw",
+    "short_youtube_id": "8NaLPu_qwIc",
+    "short2_youtube_id": "esFVdhVYaJ8",
+    "short3_youtube_id": "z9n2OP6WgA4",
+    "preview": "previews/41PSa3dadbw.mp4",
+    "pin_question": "Which eye myth did you grow up hearing the most? Reading in the dark, sitting close to the TV, or carrots?",
+    "packages": [
+      {
+        "title": "Does Reading in the Dark Ruin Your Eyes?",
+        "thumbnail_text": "JUST STRAIN",
+        "thumbnail_highlight": "STRAIN"
+      },
+      {
+        "title": "Eye Myths You Probably Still Believe",
+        "thumbnail_text": "TRUE OR FALSE?",
+        "thumbnail_highlight": "FALSE?"
+      },
+      {
+        "title": "Do Screens Damage Your Eyes?",
+        "thumbnail_text": "BLUE LIGHT",
+        "thumbnail_highlight": "LIGHT"
+      },
+      {
+        "title": "Do Carrots Really Improve Your Eyesight?",
+        "thumbnail_text": "VITAMIN A",
+        "thumbnail_highlight": "VITAMIN"
+      },
+      {
+        "title": "Does Sitting Close to the TV Hurt Your Eyes?",
+        "thumbnail_text": "NO DAMAGE",
+        "thumbnail_highlight": "DAMAGE"
+      }
+    ],
+    "chosen": {
+      "title": "Does Reading in the Dark Ruin Your Eyes?",
+      "thumbnail_text": "JUST STRAIN",
+      "thumbnail_highlight": "STRAIN"
+    },
+    "social_keywords": "reading in the dark · do screens damage your eyes · blue light glasses · carrots and eyesight · eye myths",
+    "social_hashtags": [
+      "EyeHealth",
+      "EyeMyths",
+      "BlueLight",
+      "HealthMyths",
+      "HealthTips"
+    ],
+    "publish_at": "2026-11-06T16:00:00Z",
+    "went_public_unchecked": true
   },
-  "social_keywords": "reading in the dark · do screens damage your eyes · blue light glasses · carrots and eyesight · eye myths",
-  "social_hashtags": [
-   "EyeHealth",
-   "EyeMyths",
-   "BlueLight",
-   "HealthMyths",
-   "HealthTips"
-  ],
-  "publish_at": "2026-11-06T16:00:00Z",
-  "went_public_unchecked": true
- },
- {
-  "date": "2026-11-07T12:23:20",
-  "topic": "Skin and sun myths: cloudy days, base tans and acne",
-  "requested_topic": "Skin and sun myths: cloudy days, base tans and acne",
-  "title": "Do You Need Sunscreen on a Cloudy Day?",
-  "style": "Myth vs Fact",
-  "script_file": "079-body-myths-skin-sun.yaml",
-  "series": "Body Myths",
-  "episode": 4,
-  "awaiting_approval": false,
-  "youtube_id": "oCFMl4v8z8w",
-  "short_youtube_id": "PCS5wvDhFno",
-  "short2_youtube_id": "upFyPC0H14c",
-  "short3_youtube_id": "AsszlZVDAVM",
-  "publish_at": "2026-11-08T08:20:00Z",
-  "went_public_unchecked": true,
-  "replaced_ids": [
-   "guJ9H1hBSJQ (deleted by owner)",
-   "i4CveA90e7g"
-  ],
-  "pin_question": "Which sun myth did you believe? Cloudy days are safe, a base tan protects you, or last year's sunscreen is fine?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-07T12:23:20",
+    "topic": "Skin and sun myths: cloudy days, base tans and acne",
+    "requested_topic": "Skin and sun myths: cloudy days, base tans and acne",
     "title": "Do You Need Sunscreen on a Cloudy Day?",
-    "thumbnail_text": "UV GETS THROUGH",
-    "thumbnail_highlight": "UV"
-   },
-   {
-    "title": "Does a Base Tan Protect Your Skin?",
-    "thumbnail_text": "STILL DAMAGE",
-    "thumbnail_highlight": "DAMAGE"
-   },
-   {
-    "title": "Skin and Sun Myths Dermatologists Hear",
-    "thumbnail_text": "TRUE OR FALSE?",
-    "thumbnail_highlight": "FALSE?"
-   }
-  ],
-  "chosen": {
-   "title": "Do You Need Sunscreen on a Cloudy Day?",
-   "thumbnail_text": "UV GETS THROUGH",
-   "thumbnail_highlight": "UV"
+    "style": "Myth vs Fact",
+    "script_file": "079-body-myths-skin-sun.yaml",
+    "series": "Body Myths",
+    "episode": 4,
+    "awaiting_approval": false,
+    "youtube_id": "oCFMl4v8z8w",
+    "short_youtube_id": "PCS5wvDhFno",
+    "short2_youtube_id": "upFyPC0H14c",
+    "short3_youtube_id": "AsszlZVDAVM",
+    "publish_at": "2026-11-08T08:20:00Z",
+    "went_public_unchecked": true,
+    "replaced_ids": [
+      "guJ9H1hBSJQ (deleted by owner)",
+      "i4CveA90e7g"
+    ],
+    "pin_question": "Which sun myth did you believe? Cloudy days are safe, a base tan protects you, or last year's sunscreen is fine?",
+    "packages": [
+      {
+        "title": "Do You Need Sunscreen on a Cloudy Day?",
+        "thumbnail_text": "UV GETS THROUGH",
+        "thumbnail_highlight": "UV"
+      },
+      {
+        "title": "Does a Base Tan Protect Your Skin?",
+        "thumbnail_text": "STILL DAMAGE",
+        "thumbnail_highlight": "DAMAGE"
+      },
+      {
+        "title": "Skin and Sun Myths Dermatologists Hear",
+        "thumbnail_text": "TRUE OR FALSE?",
+        "thumbnail_highlight": "FALSE?"
+      }
+    ],
+    "chosen": {
+      "title": "Do You Need Sunscreen on a Cloudy Day?",
+      "thumbnail_text": "UV GETS THROUGH",
+      "thumbnail_highlight": "UV"
+    },
+    "social_keywords": "sunscreen on cloudy days · base tan myth · tanning beds · does sunscreen expire · skin cancer signs",
+    "social_hashtags": [
+      "Sunscreen",
+      "SkinCare",
+      "SkinHealth",
+      "HealthMyths",
+      "HealthTips"
+    ],
+    "owner_kept_short2": "Nov 10: owner chose to keep it public; do not flag again"
   },
-  "social_keywords": "sunscreen on cloudy days · base tan myth · tanning beds · does sunscreen expire · skin cancer signs",
-  "social_hashtags": [
-   "Sunscreen",
-   "SkinCare",
-   "SkinHealth",
-   "HealthMyths",
-   "HealthTips"
-  ],
-  "owner_kept_short2": "Nov 10: owner chose to keep it public; do not flag again"
- },
- {
-  "date": "2026-11-07T12:23:20",
-  "topic": "Skin and sun myths: cloudy days, base tans and acne",
-  "requested_topic": "Skin and sun myths: cloudy days, base tans and acne",
-  "title": "Do You Need Sunscreen on a Cloudy Day?",
-  "style": "Myth vs Fact",
-  "script_file": "079-body-myths-skin-sun.yaml",
-  "series": "Body Myths",
-  "episode": 4,
-  "awaiting_approval": false,
-  "youtube_id": "i4CveA90e7g",
-  "short_youtube_id": "PCS5wvDhFno",
-  "short2_youtube_id": "upFyPC0H14c",
-  "short3_youtube_id": "AsszlZVDAVM",
-  "preview": "previews/i4CveA90e7g.mp4",
-  "publish_at": "2026-11-07T16:00:00Z",
-  "went_public_unchecked": true,
-  "owner_kept_short2": "Nov 10: owner chose to keep it public; do not flag again"
- },
- {
-  "date": "2026-11-08T09:34:22",
-  "topic": "Cold myths: cold weather, wet hair, vitamin C and antibiotics",
-  "requested_topic": "Cold myths: cold weather, wet hair, vitamin C and antibiotics",
-  "title": "Does Cold Weather Give You a Cold?",
-  "style": "Myth vs Fact",
-  "script_file": "080-body-myths-colds.yaml",
-  "series": "Body Myths",
-  "episode": 5,
-  "awaiting_approval": false,
-  "youtube_id": "szIou_GtYnc",
-  "short_youtube_id": "67QKd9nADVw",
-  "short2_youtube_id": "cu4iKU4UEQg",
-  "short3_youtube_id": "o4bK2Q6Wnc8",
-  "replaced_ids": [
-   "iLljy8EU-pM"
-  ],
-  "pin_question": "Who told you to put on a coat or you would catch a cold? Which cold myth did you grow up with?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-07T12:23:20",
+    "topic": "Skin and sun myths: cloudy days, base tans and acne",
+    "requested_topic": "Skin and sun myths: cloudy days, base tans and acne",
+    "title": "Do You Need Sunscreen on a Cloudy Day?",
+    "style": "Myth vs Fact",
+    "script_file": "079-body-myths-skin-sun.yaml",
+    "series": "Body Myths",
+    "episode": 4,
+    "awaiting_approval": false,
+    "youtube_id": "i4CveA90e7g",
+    "short_youtube_id": "PCS5wvDhFno",
+    "short2_youtube_id": "upFyPC0H14c",
+    "short3_youtube_id": "AsszlZVDAVM",
+    "preview": "previews/i4CveA90e7g.mp4",
+    "publish_at": "2026-11-07T16:00:00Z",
+    "went_public_unchecked": true,
+    "owner_kept_short2": "Nov 10: owner chose to keep it public; do not flag again"
+  },
+  {
+    "date": "2026-11-08T09:34:22",
+    "topic": "Cold myths: cold weather, wet hair, vitamin C and antibiotics",
+    "requested_topic": "Cold myths: cold weather, wet hair, vitamin C and antibiotics",
     "title": "Does Cold Weather Give You a Cold?",
-    "thumbnail_text": "IT'S A VIRUS",
-    "thumbnail_highlight": "VIRUS"
-   },
-   {
-    "title": "Do Antibiotics Help a Cold?",
-    "thumbnail_text": "WASTED PILLS",
-    "thumbnail_highlight": "WASTED"
-   },
-   {
-    "title": "Cold Myths Your Family Still Believes",
-    "thumbnail_text": "WET HAIR?",
-    "thumbnail_highlight": "HAIR?"
-   }
-  ],
-  "chosen": {
-   "title": "Does Cold Weather Give You a Cold?",
-   "thumbnail_text": "IT'S A VIRUS",
-   "thumbnail_highlight": "VIRUS"
+    "style": "Myth vs Fact",
+    "script_file": "080-body-myths-colds.yaml",
+    "series": "Body Myths",
+    "episode": 5,
+    "awaiting_approval": false,
+    "youtube_id": "szIou_GtYnc",
+    "short_youtube_id": "67QKd9nADVw",
+    "short2_youtube_id": "cu4iKU4UEQg",
+    "short3_youtube_id": "o4bK2Q6Wnc8",
+    "replaced_ids": [
+      "iLljy8EU-pM"
+    ],
+    "pin_question": "Who told you to put on a coat or you would catch a cold? Which cold myth did you grow up with?",
+    "packages": [
+      {
+        "title": "Does Cold Weather Give You a Cold?",
+        "thumbnail_text": "IT'S A VIRUS",
+        "thumbnail_highlight": "VIRUS"
+      },
+      {
+        "title": "Do Antibiotics Help a Cold?",
+        "thumbnail_text": "WASTED PILLS",
+        "thumbnail_highlight": "WASTED"
+      },
+      {
+        "title": "Cold Myths Your Family Still Believes",
+        "thumbnail_text": "WET HAIR?",
+        "thumbnail_highlight": "HAIR?"
+      }
+    ],
+    "chosen": {
+      "title": "Does Cold Weather Give You a Cold?",
+      "thumbnail_text": "IT'S A VIRUS",
+      "thumbnail_highlight": "VIRUS"
+    },
+    "social_keywords": "does cold weather cause colds · wet hair myth · vitamin C for colds · antibiotics for a cold · cold or flu",
+    "social_hashtags": [
+      "CommonCold",
+      "ColdAndFlu",
+      "HealthMyths",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-08T16:00:00Z"
   },
-  "social_keywords": "does cold weather cause colds · wet hair myth · vitamin C for colds · antibiotics for a cold · cold or flu",
-  "social_hashtags": [
-   "CommonCold",
-   "ColdAndFlu",
-   "HealthMyths",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-08T16:00:00Z"
- },
- {
-  "date": "2026-11-09T09:43:22",
-  "topic": "Iron deficiency anemia: signs, causes and what helps",
-  "requested_topic": "Iron deficiency anemia: signs, causes and what helps",
-  "title": "Always Tired? Signs of Low Iron You Shouldn't Ignore",
-  "style": "Explainer",
-  "script_file": "027-iron-deficiency-anemia.yaml",
-  "series": "Healthy Habits",
-  "episode": 1,
-  "awaiting_approval": false,
-  "youtube_id": "Y76Da40x2so",
-  "short_youtube_id": "BvRV8dI9XR0",
-  "short2_youtube_id": "7IuLzeEE1OQ",
-  "short3_youtube_id": "9smVdZiPNgw",
-  "replaced_ids": [
-   "rZVxKypwS-Y"
-  ],
-  "pin_question": "Have you ever been told your iron was low? What was the first sign you noticed?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-09T09:43:22",
+    "topic": "Iron deficiency anemia: signs, causes and what helps",
+    "requested_topic": "Iron deficiency anemia: signs, causes and what helps",
     "title": "Always Tired? Signs of Low Iron You Shouldn't Ignore",
-    "thumbnail_text": "CRAVING ICE?",
-    "thumbnail_highlight": "ICE?"
-   },
-   {
-    "title": "Low Iron Symptoms Most People Miss",
-    "thumbnail_text": "ALWAYS TIRED?",
-    "thumbnail_highlight": "TIRED?"
-   },
-   {
-    "title": "Why Do I Crave Ice? It Could Be Low Iron",
-    "thumbnail_text": "NOT NORMAL",
-    "thumbnail_highlight": "NORMAL"
-   },
-   {
-    "title": "Iron Deficiency Anemia: Signs and Causes",
-    "thumbnail_text": "PALE AND TIRED?",
-    "thumbnail_highlight": "PALE"
-   },
-   {
-    "title": "Should You Take Iron Pills Without a Test?",
-    "thumbnail_text": "TEST FIRST",
-    "thumbnail_highlight": "TEST"
-   }
-  ],
-  "chosen": {
-   "title": "Always Tired? Signs of Low Iron You Shouldn't Ignore",
-   "thumbnail_text": "CRAVING ICE?",
-   "thumbnail_highlight": "ICE?"
+    "style": "Explainer",
+    "script_file": "027-iron-deficiency-anemia.yaml",
+    "series": "Healthy Habits",
+    "episode": 1,
+    "awaiting_approval": false,
+    "youtube_id": "Y76Da40x2so",
+    "short_youtube_id": "BvRV8dI9XR0",
+    "short2_youtube_id": "7IuLzeEE1OQ",
+    "short3_youtube_id": "9smVdZiPNgw",
+    "replaced_ids": [
+      "rZVxKypwS-Y"
+    ],
+    "pin_question": "Have you ever been told your iron was low? What was the first sign you noticed?",
+    "packages": [
+      {
+        "title": "Always Tired? Signs of Low Iron You Shouldn't Ignore",
+        "thumbnail_text": "CRAVING ICE?",
+        "thumbnail_highlight": "ICE?"
+      },
+      {
+        "title": "Low Iron Symptoms Most People Miss",
+        "thumbnail_text": "ALWAYS TIRED?",
+        "thumbnail_highlight": "TIRED?"
+      },
+      {
+        "title": "Why Do I Crave Ice? It Could Be Low Iron",
+        "thumbnail_text": "NOT NORMAL",
+        "thumbnail_highlight": "NORMAL"
+      },
+      {
+        "title": "Iron Deficiency Anemia: Signs and Causes",
+        "thumbnail_text": "PALE AND TIRED?",
+        "thumbnail_highlight": "PALE"
+      },
+      {
+        "title": "Should You Take Iron Pills Without a Test?",
+        "thumbnail_text": "TEST FIRST",
+        "thumbnail_highlight": "TEST"
+      }
+    ],
+    "chosen": {
+      "title": "Always Tired? Signs of Low Iron You Shouldn't Ignore",
+      "thumbnail_text": "CRAVING ICE?",
+      "thumbnail_highlight": "ICE?"
+    },
+    "social_keywords": "low iron symptoms · always tired · craving ice · iron deficiency anemia · iron pills",
+    "social_hashtags": [
+      "Anemia",
+      "IronDeficiency",
+      "AlwaysTired",
+      "WomensHealth",
+      "HealthTips"
+    ],
+    "publish_at": "2026-11-09T16:00:00Z"
   },
-  "social_keywords": "low iron symptoms · always tired · craving ice · iron deficiency anemia · iron pills",
-  "social_hashtags": [
-   "Anemia",
-   "IronDeficiency",
-   "AlwaysTired",
-   "WomensHealth",
-   "HealthTips"
-  ],
-  "publish_at": "2026-11-09T16:00:00Z"
- },
- {
-  "date": "2026-11-10T09:20:44",
-  "topic": "Measles: myths vs facts and the MMR vaccine",
-  "requested_topic": "Measles: myths vs facts and the MMR vaccine",
-  "title": "Measles 2026: Why It's Back and What to Know",
-  "style": "Myth vs Fact",
-  "script_file": "065-measles-myths.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "QXcgG4JNqU0",
-  "short_youtube_id": "29-46pnLEH8",
-  "short2_youtube_id": "5tTOj1g2-No",
-  "preview": "previews/QXcgG4JNqU0.mp4",
-  "pin_question": "Do you know if you've had both doses of the MMR vaccine? Where would you even find your vaccine records?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-10T09:20:44",
+    "topic": "Measles: myths vs facts and the MMR vaccine",
+    "requested_topic": "Measles: myths vs facts and the MMR vaccine",
     "title": "Measles 2026: Why It's Back and What to Know",
-    "thumbnail_text": "5,000+ CASES",
-    "thumbnail_highlight": "5,000+"
-   },
-   {
-    "title": "Measles Is Back: 5 Myths That Put Kids at Risk",
-    "thumbnail_text": "ARE YOU SAFE?",
-    "thumbnail_highlight": "SAFE?"
-   },
-   {
-    "title": "Measles Symptoms: The Rash and Warning Signs",
-    "thumbnail_text": "CALL FIRST",
-    "thumbnail_highlight": "FIRST"
-   },
-   {
-    "title": "Is Measles Dangerous for Adults Too?",
-    "thumbnail_text": "NOT JUST KIDS",
-    "thumbnail_highlight": "KIDS"
-   },
-   {
-    "title": "Does the MMR Vaccine Cause Autism?",
-    "thumbnail_text": "NO LINK",
-    "thumbnail_highlight": "LINK"
-   }
-  ],
-  "chosen": {
-   "title": "Measles 2026: Why It's Back and What to Know",
-   "thumbnail_text": "5,000+ CASES",
-   "thumbnail_highlight": "5,000+"
+    "style": "Myth vs Fact",
+    "script_file": "065-measles-myths.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "QXcgG4JNqU0",
+    "short_youtube_id": "29-46pnLEH8",
+    "short2_youtube_id": "5tTOj1g2-No",
+    "preview": "previews/QXcgG4JNqU0.mp4",
+    "pin_question": "Do you know if you've had both doses of the MMR vaccine? Where would you even find your vaccine records?",
+    "packages": [
+      {
+        "title": "Measles 2026: Why It's Back and What to Know",
+        "thumbnail_text": "5,000+ CASES",
+        "thumbnail_highlight": "5,000+"
+      },
+      {
+        "title": "Measles Is Back: 5 Myths That Put Kids at Risk",
+        "thumbnail_text": "ARE YOU SAFE?",
+        "thumbnail_highlight": "SAFE?"
+      },
+      {
+        "title": "Measles Symptoms: The Rash and Warning Signs",
+        "thumbnail_text": "CALL FIRST",
+        "thumbnail_highlight": "FIRST"
+      },
+      {
+        "title": "Is Measles Dangerous for Adults Too?",
+        "thumbnail_text": "NOT JUST KIDS",
+        "thumbnail_highlight": "KIDS"
+      },
+      {
+        "title": "Does the MMR Vaccine Cause Autism?",
+        "thumbnail_text": "NO LINK",
+        "thumbnail_highlight": "LINK"
+      }
+    ],
+    "chosen": {
+      "title": "Measles 2026: Why It's Back and What to Know",
+      "thumbnail_text": "5,000+ CASES",
+      "thumbnail_highlight": "5,000+"
+    },
+    "social_keywords": "measles 2026 · measles symptoms · measles rash · MMR vaccine facts · measles outbreak",
+    "social_hashtags": [
+      "Measles",
+      "MeaslesOutbreak",
+      "MMR",
+      "HealthNews",
+      "HealthTips"
+    ],
+    "publish_at": "2026-11-10T16:00:00Z",
+    "deleted_short3_youtube_id": "VaU00YoHJA4"
   },
-  "social_keywords": "measles 2026 · measles symptoms · measles rash · MMR vaccine facts · measles outbreak",
-  "social_hashtags": [
-   "Measles",
-   "MeaslesOutbreak",
-   "MMR",
-   "HealthNews",
-   "HealthTips"
-  ],
-  "publish_at": "2026-11-10T16:00:00Z",
-  "deleted_short3_youtube_id": "VaU00YoHJA4"
- },
- {
-  "date": "2026-11-11T09:22:59",
-  "topic": "RSV: symptoms, risks and new ways to protect babies and older adults",
-  "requested_topic": "RSV: symptoms, risks and new ways to protect babies and older adults",
-  "title": "RSV in Babies: Breathing Signs and When to Call 911",
-  "style": "Top Questions",
-  "script_file": "067-rsv-questions.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "s6YbiShgJFY",
-  "preview": "previews/s6YbiShgJFY.mp4",
-  "held_short_youtube_id": "dpqXzsVnBBk",
-  "held_short2_youtube_id": "QoVS056OTwY",
-  "held_short3_youtube_id": "w-lTRPdQ-CY",
-  "held_reason": "Shorts/Reels show a clip labelled \"Flu in the Airway / Flu viruses\" on RSV - owner decides",
-  "pin_question": "Parents and grandparents: has RSV ever hit your family? What was the first sign you noticed?",
-  "packages": [
-   {
-    "title": "RSV Symptoms in Babies: When to Worry",
-    "thumbnail_text": "BLUE LIPS?",
-    "thumbnail_highlight": "BLUE"
-   },
-   {
-    "title": "What Is RSV? Warning Signs in Babies and Adults",
-    "thumbnail_text": "BABIES AT RISK",
-    "thumbnail_highlight": "BABIES"
-   },
-   {
-    "title": "RSV: Not Just a Cold for Babies and Older Adults",
-    "thumbnail_text": "WATCH THE RIBS",
-    "thumbnail_highlight": "RIBS"
-   },
-   {
-    "title": "RSV Season 2026: How to Protect Your Baby",
-    "thumbnail_text": "NEW SHOT?",
-    "thumbnail_highlight": "SHOT?"
-   },
-   {
-    "title": "Is RSV Dangerous for Older Adults?",
-    "thumbnail_text": "OVER 75",
-    "thumbnail_highlight": "75"
-   }
-  ],
-  "chosen": {
-   "title": "RSV Symptoms in Babies: When to Worry",
-   "thumbnail_text": "BLUE LIPS?",
-   "thumbnail_highlight": "BLUE"
+  {
+    "date": "2026-11-11T09:22:59",
+    "topic": "RSV: symptoms, risks and new ways to protect babies and older adults",
+    "requested_topic": "RSV: symptoms, risks and new ways to protect babies and older adults",
+    "title": "RSV in Babies: Breathing Signs and When to Call 911",
+    "style": "Top Questions",
+    "script_file": "067-rsv-questions.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "s6YbiShgJFY",
+    "preview": "previews/s6YbiShgJFY.mp4",
+    "held_short_youtube_id": "dpqXzsVnBBk",
+    "held_short2_youtube_id": "QoVS056OTwY",
+    "held_short3_youtube_id": "w-lTRPdQ-CY",
+    "held_reason": "Shorts/Reels show a clip labelled \"Flu in the Airway / Flu viruses\" on RSV - owner decides",
+    "pin_question": "Parents and grandparents: has RSV ever hit your family? What was the first sign you noticed?",
+    "packages": [
+      {
+        "title": "RSV Symptoms in Babies: When to Worry",
+        "thumbnail_text": "BLUE LIPS?",
+        "thumbnail_highlight": "BLUE"
+      },
+      {
+        "title": "What Is RSV? Warning Signs in Babies and Adults",
+        "thumbnail_text": "BABIES AT RISK",
+        "thumbnail_highlight": "BABIES"
+      },
+      {
+        "title": "RSV: Not Just a Cold for Babies and Older Adults",
+        "thumbnail_text": "WATCH THE RIBS",
+        "thumbnail_highlight": "RIBS"
+      },
+      {
+        "title": "RSV Season 2026: How to Protect Your Baby",
+        "thumbnail_text": "NEW SHOT?",
+        "thumbnail_highlight": "SHOT?"
+      },
+      {
+        "title": "Is RSV Dangerous for Older Adults?",
+        "thumbnail_text": "OVER 75",
+        "thumbnail_highlight": "75"
+      }
+    ],
+    "chosen": {
+      "title": "RSV Symptoms in Babies: When to Worry",
+      "thumbnail_text": "BLUE LIPS?",
+      "thumbnail_highlight": "BLUE"
+    },
+    "social_keywords": "RSV symptoms in babies · what is RSV · RSV vaccine · baby breathing problems · RSV season",
+    "social_hashtags": [
+      "RSV",
+      "BabyHealth",
+      "Parenting",
+      "HealthNews",
+      "HealthTips"
+    ],
+    "publish_at": "2026-11-11T16:00:00Z",
+    "short_youtube_id": "OiHz9XnBawU",
+    "shorts_remade": "2026-11-15T08:20:13Z",
+    "short2_youtube_id": "PBewMujNZbo",
+    "remade_short_pages": [
+      "The Baby Shot Is a Vaccine",
+      "You Need It Every Year"
+    ],
+    "short3_youtube_id": "0QZTAly7ufU"
   },
-  "social_keywords": "RSV symptoms in babies · what is RSV · RSV vaccine · baby breathing problems · RSV season",
-  "social_hashtags": [
-   "RSV",
-   "BabyHealth",
-   "Parenting",
-   "HealthNews",
-   "HealthTips"
-  ],
-  "publish_at": "2026-11-11T16:00:00Z",
-  "short_youtube_id": "OiHz9XnBawU",
-  "shorts_remade": "2026-11-15T08:20:13Z",
-  "short2_youtube_id": "PBewMujNZbo",
-  "remade_short_pages": [
-   "The Baby Shot Is a Vaccine",
-   "You Need It Every Year"
-  ],
-  "short3_youtube_id": "0QZTAly7ufU"
- },
- {
-  "date": "2026-11-12T09:39:20",
-  "topic": "Anxiety disorders: signs, types and treatments that work",
-  "requested_topic": "Anxiety disorders: signs, types and treatments that work",
-  "title": "Normal Worry or Anxiety Disorder? How to Tell",
-  "style": "Explainer",
-  "script_file": "046-anxiety-explained.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "iiWlBArTW3k",
-  "short2_youtube_id": "SzCTpGI0cYc",
-  "short3_youtube_id": "NYqAqpKJylE",
-  "preview": "previews/iiWlBArTW3k.mp4",
-  "pin_question": "Have you ever had a racing heart or a wave of worry come out of nowhere? What helped you calm down?",
-  "packages": [
-   {
-    "title": "Anxiety Symptoms: Signs You Shouldn't Ignore",
-    "thumbnail_text": "NOT WEAKNESS",
-    "thumbnail_highlight": "WEAKNESS"
-   },
-   {
-    "title": "Panic Attack or Heart Attack? How to Tell",
-    "thumbnail_text": "CALL 911?",
-    "thumbnail_highlight": "911?"
-   },
-   {
-    "title": "Why Avoiding Your Fears Makes Anxiety Worse",
-    "thumbnail_text": "THE TRAP",
-    "thumbnail_highlight": "TRAP"
-   },
-   {
-    "title": "Is It Anxiety or Something More?",
-    "thumbnail_text": "NORMAL WORRY?",
-    "thumbnail_highlight": "NORMAL"
-   },
-   {
-    "title": "Anxiety: When Worry Takes Over (and What Helps)",
-    "thumbnail_text": "FACE IT",
-    "thumbnail_highlight": "FACE"
-   }
-  ],
-  "chosen": {
-   "title": "Anxiety Symptoms: Signs You Shouldn't Ignore",
-   "thumbnail_text": "NOT WEAKNESS",
-   "thumbnail_highlight": "WEAKNESS"
+  {
+    "date": "2026-11-12T09:39:20",
+    "topic": "Anxiety disorders: signs, types and treatments that work",
+    "requested_topic": "Anxiety disorders: signs, types and treatments that work",
+    "title": "Normal Worry or Anxiety Disorder? How to Tell",
+    "style": "Explainer",
+    "script_file": "046-anxiety-explained.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "iiWlBArTW3k",
+    "short2_youtube_id": "SzCTpGI0cYc",
+    "short3_youtube_id": "NYqAqpKJylE",
+    "preview": "previews/iiWlBArTW3k.mp4",
+    "pin_question": "Have you ever had a racing heart or a wave of worry come out of nowhere? What helped you calm down?",
+    "packages": [
+      {
+        "title": "Anxiety Symptoms: Signs You Shouldn't Ignore",
+        "thumbnail_text": "NOT WEAKNESS",
+        "thumbnail_highlight": "WEAKNESS"
+      },
+      {
+        "title": "Panic Attack or Heart Attack? How to Tell",
+        "thumbnail_text": "CALL 911?",
+        "thumbnail_highlight": "911?"
+      },
+      {
+        "title": "Why Avoiding Your Fears Makes Anxiety Worse",
+        "thumbnail_text": "THE TRAP",
+        "thumbnail_highlight": "TRAP"
+      },
+      {
+        "title": "Is It Anxiety or Something More?",
+        "thumbnail_text": "NORMAL WORRY?",
+        "thumbnail_highlight": "NORMAL"
+      },
+      {
+        "title": "Anxiety: When Worry Takes Over (and What Helps)",
+        "thumbnail_text": "FACE IT",
+        "thumbnail_highlight": "FACE"
+      }
+    ],
+    "chosen": {
+      "title": "Anxiety Symptoms: Signs You Shouldn't Ignore",
+      "thumbnail_text": "NOT WEAKNESS",
+      "thumbnail_highlight": "WEAKNESS"
+    },
+    "social_keywords": "anxiety symptoms · panic attack vs heart attack · signs of anxiety · anxiety help · 988",
+    "social_hashtags": [
+      "Anxiety",
+      "MentalHealth",
+      "PanicAttack",
+      "AnxietyRelief",
+      "HealthTips"
+    ],
+    "publish_at": "2026-11-12T16:00:00Z",
+    "deleted_short_youtube_id": "FYvc8CKMAuY",
+    "short_youtube_id": "4Qc93XJm50s",
+    "remade_short_pages": [],
+    "shorts_remade": "2026-11-14T08:22:40Z"
   },
-  "social_keywords": "anxiety symptoms · panic attack vs heart attack · signs of anxiety · anxiety help · 988",
-  "social_hashtags": [
-   "Anxiety",
-   "MentalHealth",
-   "PanicAttack",
-   "AnxietyRelief",
-   "HealthTips"
-  ],
-  "publish_at": "2026-11-12T16:00:00Z",
-  "deleted_short_youtube_id": "FYvc8CKMAuY",
-  "short_youtube_id": "4Qc93XJm50s",
-  "remade_short_pages": [],
-  "shorts_remade": "2026-11-14T08:22:40Z"
- },
- {
-  "date": "2026-11-13T09:49:40",
-  "topic": "Acid reflux and GERD: causes, warning signs and treatment",
-  "requested_topic": "Acid reflux and GERD: causes, warning signs and treatment",
-  "title": "Heartburn or Heart Attack? When to Call 911",
-  "style": "Top Questions",
-  "script_file": "041-acid-reflux-questions.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "WcDj4m69ctI",
-  "short_youtube_id": "Kw89cuMK6nA",
-  "short2_youtube_id": "s6NOjj8RoDA",
-  "short3_youtube_id": "L0ezFB-4X_M",
-  "preview": "previews/WcDj4m69ctI.mp4",
-  "pin_question": "How often do you get heartburn, and what is the first thing you reach for? Antacids, milk, or something else?",
-  "packages": [
-   {
+  {
+    "date": "2026-11-13T09:49:40",
+    "topic": "Acid reflux and GERD: causes, warning signs and treatment",
+    "requested_topic": "Acid reflux and GERD: causes, warning signs and treatment",
     "title": "Heartburn or Heart Attack? When to Call 911",
-    "thumbnail_text": "TWICE A WEEK?",
-    "thumbnail_highlight": "TWICE"
-   },
-   {
-    "title": "Heartburn Every Week? It May Be GERD",
-    "thumbnail_text": "NOT NORMAL",
-    "thumbnail_highlight": "NORMAL"
-   },
-   {
-    "title": "Why a Glass of Milk Won't Fix Heartburn",
-    "thumbnail_text": "BRIEF RELIEF",
-    "thumbnail_highlight": "BRIEF"
-   },
-   {
-    "title": "Acid Reflux Symptoms: When to See a Doctor",
-    "thumbnail_text": "RED FLAGS",
-    "thumbnail_highlight": "FLAGS"
-   },
-   {
-    "title": "Acid Reflux or GERD? What You Need to Know",
-    "thumbnail_text": "NIGHTLY BURN?",
-    "thumbnail_highlight": "BURN?"
-   }
-  ],
-  "chosen": {
-   "title": "Heartburn or Heart Attack? When to Call 911",
-   "thumbnail_text": "TWICE A WEEK?",
-   "thumbnail_highlight": "TWICE"
+    "style": "Top Questions",
+    "script_file": "041-acid-reflux-questions.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "WcDj4m69ctI",
+    "short_youtube_id": "Kw89cuMK6nA",
+    "short2_youtube_id": "s6NOjj8RoDA",
+    "short3_youtube_id": "L0ezFB-4X_M",
+    "preview": "previews/WcDj4m69ctI.mp4",
+    "pin_question": "How often do you get heartburn, and what is the first thing you reach for? Antacids, milk, or something else?",
+    "packages": [
+      {
+        "title": "Heartburn or Heart Attack? When to Call 911",
+        "thumbnail_text": "TWICE A WEEK?",
+        "thumbnail_highlight": "TWICE"
+      },
+      {
+        "title": "Heartburn Every Week? It May Be GERD",
+        "thumbnail_text": "NOT NORMAL",
+        "thumbnail_highlight": "NORMAL"
+      },
+      {
+        "title": "Why a Glass of Milk Won't Fix Heartburn",
+        "thumbnail_text": "BRIEF RELIEF",
+        "thumbnail_highlight": "BRIEF"
+      },
+      {
+        "title": "Acid Reflux Symptoms: When to See a Doctor",
+        "thumbnail_text": "RED FLAGS",
+        "thumbnail_highlight": "FLAGS"
+      },
+      {
+        "title": "Acid Reflux or GERD? What You Need to Know",
+        "thumbnail_text": "NIGHTLY BURN?",
+        "thumbnail_highlight": "BURN?"
+      }
+    ],
+    "chosen": {
+      "title": "Heartburn or Heart Attack? When to Call 911",
+      "thumbnail_text": "TWICE A WEEK?",
+      "thumbnail_highlight": "TWICE"
+    },
+    "social_keywords": "heartburn or heart attack · acid reflux symptoms · GERD · does milk help heartburn · are PPIs safe",
+    "social_hashtags": [
+      "Heartburn",
+      "AcidReflux",
+      "GERD",
+      "DigestiveHealth",
+      "HealthTips"
+    ],
+    "publish_at": "2026-11-13T16:00:00Z"
   },
-  "social_keywords": "heartburn or heart attack · acid reflux symptoms · GERD · does milk help heartburn · are PPIs safe",
-  "social_hashtags": [
-   "Heartburn",
-   "AcidReflux",
-   "GERD",
-   "DigestiveHealth",
-   "HealthTips"
-  ],
-  "publish_at": "2026-11-13T16:00:00Z"
- },
- {
-  "date": "2026-11-14T11:03:57",
-  "topic": "Thyroid problems: underactive vs overactive thyroid",
-  "requested_topic": "Thyroid problems: underactive vs overactive thyroid",
-  "title": "Tired, Cold, Gaining Weight? Could It Be Your Thyroid?",
-  "style": "Top Questions",
-  "script_file": "026-thyroid-questions.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "kozoU8yA-M8",
-  "short_youtube_id": "lrtYLhglAC4",
-  "short3_youtube_id": "0yLpsqNW0ms",
-  "replaced_ids": [
-   "rBzWcYi6Quw",
-   "IXr54EcC-cg",
-   "Tt9G82jphHM",
-   "LVJZN58m328"
-  ],
-  "held_short2_youtube_id": "C8IyOaBWi6Y",
-  "publish_at": "2026-11-15T16:00:00Z",
-  "remade_short_pages": [
-   "Thyroid Explains All Weight Gain"
-  ],
-  "shorts_remade": "2026-11-17T09:47:56Z",
-  "held_short2b_youtube_id": "YcRELQKETQg",
-  "short2_youtube_id": "GS_0wLHBqjU"
- },
- {
-  "date": "2026-11-16T08:25:13",
-  "topic": "Why you wake up tired: sleep apnea",
-  "requested_topic": "Why you wake up tired: sleep apnea",
-  "title": "Sleeping 8 Hours But Still Tired? Sleep Apnea Signs",
-  "style": "Explainer",
-  "script_file": "084-tired-after-8-hours-sleep-apnea.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "uMsAGx54hOs",
-  "short_youtube_id": "Vu2UABz5UiQ",
-  "short2_youtube_id": "JKh2snHOwt0",
-  "short3_youtube_id": "tFcfuXFqcxI",
-  "preview": "previews/uMsAGx54hOs.mp4",
-  "pin_question": "Do you wake up tired even after a full night of sleep? What do you think is behind it: stress, snoring, or something else? Tell us below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-14T11:03:57",
+    "topic": "Thyroid problems: underactive vs overactive thyroid",
+    "requested_topic": "Thyroid problems: underactive vs overactive thyroid",
+    "title": "Tired, Cold, Gaining Weight? Could It Be Your Thyroid?",
+    "style": "Top Questions",
+    "script_file": "026-thyroid-questions.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "kozoU8yA-M8",
+    "short_youtube_id": "lrtYLhglAC4",
+    "short3_youtube_id": "0yLpsqNW0ms",
+    "replaced_ids": [
+      "rBzWcYi6Quw",
+      "IXr54EcC-cg",
+      "Tt9G82jphHM",
+      "LVJZN58m328"
+    ],
+    "held_short2_youtube_id": "C8IyOaBWi6Y",
+    "publish_at": "2026-11-15T16:00:00Z",
+    "remade_short_pages": [
+      "Thyroid Explains All Weight Gain"
+    ],
+    "shorts_remade": "2026-11-17T09:47:56Z",
+    "held_short2b_youtube_id": "YcRELQKETQg",
+    "short2_youtube_id": "GS_0wLHBqjU"
+  },
+  {
+    "date": "2026-11-16T08:25:13",
+    "topic": "Why you wake up tired: sleep apnea",
+    "requested_topic": "Why you wake up tired: sleep apnea",
     "title": "Sleeping 8 Hours But Still Tired? Sleep Apnea Signs",
-    "thumbnail_text": "BREATHING STOPS?",
-    "thumbnail_highlight": "STOPS?"
-   },
-   {
-    "title": "Why Am I Always Tired? Sleep Apnea May Be Why",
-    "thumbnail_text": "NIGHT CLUE",
-    "thumbnail_highlight": "CLUE"
-   },
-   {
-    "title": "Loud Snoring? What It May Mean for Your Heart",
-    "thumbnail_text": "NOT HARMLESS",
-    "thumbnail_highlight": "HARMLESS"
-   },
-   {
-    "title": "Sleep Apnea Symptoms in Men and Women",
-    "thumbnail_text": "OFTEN MISSED",
-    "thumbnail_highlight": "MISSED"
-   },
-   {
-    "title": "Can Sleep Apnea Make You Fall Asleep Driving?",
-    "thumbnail_text": "PULL OVER",
-    "thumbnail_highlight": "OVER"
-   }
-  ],
-  "chosen": {
-   "title": "Sleeping 8 Hours But Still Tired? Sleep Apnea Signs",
-   "thumbnail_text": "BREATHING STOPS?",
-   "thumbnail_highlight": "STOPS?"
+    "style": "Explainer",
+    "script_file": "084-tired-after-8-hours-sleep-apnea.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "uMsAGx54hOs",
+    "short_youtube_id": "Vu2UABz5UiQ",
+    "short2_youtube_id": "JKh2snHOwt0",
+    "short3_youtube_id": "tFcfuXFqcxI",
+    "preview": "previews/uMsAGx54hOs.mp4",
+    "pin_question": "Do you wake up tired even after a full night of sleep? What do you think is behind it: stress, snoring, or something else? Tell us below.",
+    "packages": [
+      {
+        "title": "Sleeping 8 Hours But Still Tired? Sleep Apnea Signs",
+        "thumbnail_text": "BREATHING STOPS?",
+        "thumbnail_highlight": "STOPS?"
+      },
+      {
+        "title": "Why Am I Always Tired? Sleep Apnea May Be Why",
+        "thumbnail_text": "NIGHT CLUE",
+        "thumbnail_highlight": "CLUE"
+      },
+      {
+        "title": "Loud Snoring? What It May Mean for Your Heart",
+        "thumbnail_text": "NOT HARMLESS",
+        "thumbnail_highlight": "HARMLESS"
+      },
+      {
+        "title": "Sleep Apnea Symptoms in Men and Women",
+        "thumbnail_text": "OFTEN MISSED",
+        "thumbnail_highlight": "MISSED"
+      },
+      {
+        "title": "Can Sleep Apnea Make You Fall Asleep Driving?",
+        "thumbnail_text": "PULL OVER",
+        "thumbnail_highlight": "OVER"
+      }
+    ],
+    "chosen": {
+      "title": "Sleeping 8 Hours But Still Tired? Sleep Apnea Signs",
+      "thumbnail_text": "BREATHING STOPS?",
+      "thumbnail_highlight": "STOPS?"
+    },
+    "social_keywords": "sleep apnea symptoms · tired after 8 hours of sleep · loud snoring · home sleep test · CPAP",
+    "social_hashtags": [
+      "SleepApnea",
+      "Snoring",
+      "SleepHealth",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-16T16:00:00Z"
   },
-  "social_keywords": "sleep apnea symptoms · tired after 8 hours of sleep · loud snoring · home sleep test · CPAP",
-  "social_hashtags": [
-   "SleepApnea",
-   "Snoring",
-   "SleepHealth",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-16T16:00:00Z"
- },
- {
-  "date": "2026-11-17T08:47:17",
-  "topic": "Flu in children 2026: emergency signs, treatment and the flu shot",
-  "requested_topic": "Flu in children 2026: emergency signs, treatment and the flu shot",
-  "title": "Flu in Children 2026: Signs That Mean Go to the ER",
-  "style": "Top Questions",
-  "script_file": "085-flu-in-children-2026.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "Mo9H_OF0pug",
-  "short_youtube_id": "si2Ryr0S2ac",
-  "short2_youtube_id": "0-8QgqDjWcA",
-  "short3_youtube_id": "f4phdkD8F6o",
-  "preview": "previews/Mo9H_OF0pug.mp4",
-  "pin_question": "Has your child had the flu this season? What was the first sign you noticed? Share below so other parents can see.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-17T08:47:17",
+    "topic": "Flu in children 2026: emergency signs, treatment and the flu shot",
+    "requested_topic": "Flu in children 2026: emergency signs, treatment and the flu shot",
     "title": "Flu in Children 2026: Signs That Mean Go to the ER",
-    "thumbnail_text": "NOT A COLD",
-    "thumbnail_highlight": "COLD"
-   },
-   {
-    "title": "Child Has the Flu? When to Go to the ER",
-    "thumbnail_text": "BLUE LIPS?",
-    "thumbnail_highlight": "LIPS?"
-   },
-   {
-    "title": "Is Flu Just a Bad Cold in Kids? What Parents Need to Know",
-    "thumbnail_text": "VERY SICK",
-    "thumbnail_highlight": "SICK"
-   },
-   {
-    "title": "Flu Warning Signs in Kids Every Parent Should Know",
-    "thumbnail_text": "ACT FAST",
-    "thumbnail_highlight": "FAST"
-   },
-   {
-    "title": "Is It Too Late for a Child's Flu Shot?",
-    "thumbnail_text": "TWO WEEKS",
-    "thumbnail_highlight": "WEEKS"
-   }
-  ],
-  "chosen": {
-   "title": "Flu in Children 2026: Signs That Mean Go to the ER",
-   "thumbnail_text": "NOT A COLD",
-   "thumbnail_highlight": "COLD"
+    "style": "Top Questions",
+    "script_file": "085-flu-in-children-2026.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "Mo9H_OF0pug",
+    "short_youtube_id": "si2Ryr0S2ac",
+    "short2_youtube_id": "0-8QgqDjWcA",
+    "short3_youtube_id": "f4phdkD8F6o",
+    "preview": "previews/Mo9H_OF0pug.mp4",
+    "pin_question": "Has your child had the flu this season? What was the first sign you noticed? Share below so other parents can see.",
+    "packages": [
+      {
+        "title": "Flu in Children 2026: Signs That Mean Go to the ER",
+        "thumbnail_text": "NOT A COLD",
+        "thumbnail_highlight": "COLD"
+      },
+      {
+        "title": "Child Has the Flu? When to Go to the ER",
+        "thumbnail_text": "BLUE LIPS?",
+        "thumbnail_highlight": "LIPS?"
+      },
+      {
+        "title": "Is Flu Just a Bad Cold in Kids? What Parents Need to Know",
+        "thumbnail_text": "VERY SICK",
+        "thumbnail_highlight": "SICK"
+      },
+      {
+        "title": "Flu Warning Signs in Kids Every Parent Should Know",
+        "thumbnail_text": "ACT FAST",
+        "thumbnail_highlight": "FAST"
+      },
+      {
+        "title": "Is It Too Late for a Child's Flu Shot?",
+        "thumbnail_text": "TWO WEEKS",
+        "thumbnail_highlight": "WEEKS"
+      }
+    ],
+    "chosen": {
+      "title": "Flu in Children 2026: Signs That Mean Go to the ER",
+      "thumbnail_text": "NOT A COLD",
+      "thumbnail_highlight": "COLD"
+    },
+    "social_keywords": "flu in children · flu symptoms in kids · when to go to the ER for flu · flu shot for kids · baby fever",
+    "social_hashtags": [
+      "Flu",
+      "ChildrensHealth",
+      "FluSeason",
+      "ParentingTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-17T16:00:00Z"
   },
-  "social_keywords": "flu in children · flu symptoms in kids · when to go to the ER for flu · flu shot for kids · baby fever",
-  "social_hashtags": [
-   "Flu",
-   "ChildrensHealth",
-   "FluSeason",
-   "ParentingTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-17T16:00:00Z"
- },
- {
-  "date": "2026-11-18T09:51:06",
-  "topic": "Low blood sugar (hypoglycemia): warning signs and the rule of 15",
-  "requested_topic": "Low blood sugar (hypoglycemia): warning signs and the rule of 15",
-  "title": "Low Blood Sugar Warning Signs (and the Rule of 15)",
-  "style": "Warning Signs",
-  "script_file": "049-low-blood-sugar-signs.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "avF8QGKJL1o",
-  "short_youtube_id": "K31ccIULUKU",
-  "short2_youtube_id": "pn4GMQSBKac",
-  "short3_youtube_id": "KOA8z9fM2Ks",
-  "preview": "previews/avF8QGKJL1o.mp4",
-  "pin_question": "Have you or someone you love ever had a low blood sugar scare? What did it feel like first? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-18T09:51:06",
+    "topic": "Low blood sugar (hypoglycemia): warning signs and the rule of 15",
+    "requested_topic": "Low blood sugar (hypoglycemia): warning signs and the rule of 15",
     "title": "Low Blood Sugar Warning Signs (and the Rule of 15)",
-    "thumbnail_text": "SHAKY? SWEATY?",
-    "thumbnail_highlight": "SHAKY?"
-   },
-   {
-    "title": "Why Do I Feel Shaky and Sweaty? Low Blood Sugar",
-    "thumbnail_text": "QUICK FIX",
-    "thumbnail_highlight": "QUICK"
-   },
-   {
-    "title": "Only Insulin Users Get Lows? What Most People Miss",
-    "thumbnail_text": "THINK AGAIN",
-    "thumbnail_highlight": "AGAIN"
-   },
-   {
-    "title": "Hypoglycemia Symptoms: When to Call 911",
-    "thumbnail_text": "SEIZURE?",
-    "thumbnail_highlight": "SEIZURE?"
-   },
-   {
-    "title": "What to Do for Low Blood Sugar in 15 Minutes",
-    "thumbnail_text": "EAT FAST",
-    "thumbnail_highlight": "FAST"
-   }
-  ],
-  "chosen": {
-   "title": "Low Blood Sugar Warning Signs (and the Rule of 15)",
-   "thumbnail_text": "SHAKY? SWEATY?",
-   "thumbnail_highlight": "SHAKY?"
+    "style": "Warning Signs",
+    "script_file": "049-low-blood-sugar-signs.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "avF8QGKJL1o",
+    "short_youtube_id": "K31ccIULUKU",
+    "short2_youtube_id": "pn4GMQSBKac",
+    "short3_youtube_id": "KOA8z9fM2Ks",
+    "preview": "previews/avF8QGKJL1o.mp4",
+    "pin_question": "Have you or someone you love ever had a low blood sugar scare? What did it feel like first? Share below.",
+    "packages": [
+      {
+        "title": "Low Blood Sugar Warning Signs (and the Rule of 15)",
+        "thumbnail_text": "SHAKY? SWEATY?",
+        "thumbnail_highlight": "SHAKY?"
+      },
+      {
+        "title": "Why Do I Feel Shaky and Sweaty? Low Blood Sugar",
+        "thumbnail_text": "QUICK FIX",
+        "thumbnail_highlight": "QUICK"
+      },
+      {
+        "title": "Only Insulin Users Get Lows? What Most People Miss",
+        "thumbnail_text": "THINK AGAIN",
+        "thumbnail_highlight": "AGAIN"
+      },
+      {
+        "title": "Hypoglycemia Symptoms: When to Call 911",
+        "thumbnail_text": "SEIZURE?",
+        "thumbnail_highlight": "SEIZURE?"
+      },
+      {
+        "title": "What to Do for Low Blood Sugar in 15 Minutes",
+        "thumbnail_text": "EAT FAST",
+        "thumbnail_highlight": "FAST"
+      }
+    ],
+    "chosen": {
+      "title": "Low Blood Sugar Warning Signs (and the Rule of 15)",
+      "thumbnail_text": "SHAKY? SWEATY?",
+      "thumbnail_highlight": "SHAKY?"
+    },
+    "social_keywords": "low blood sugar symptoms · rule of 15 · hypoglycemia · glucagon · low blood sugar at night",
+    "social_hashtags": [
+      "LowBloodSugar",
+      "Hypoglycemia",
+      "Diabetes",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-18T16:00:00Z"
   },
-  "social_keywords": "low blood sugar symptoms · rule of 15 · hypoglycemia · glucagon · low blood sugar at night",
-  "social_hashtags": [
-   "LowBloodSugar",
-   "Hypoglycemia",
-   "Diabetes",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-18T16:00:00Z"
- },
- {
-  "date": "2026-11-19T12:06:12",
-  "topic": "Diabetes symptoms: early warning signs, tests and what to do",
-  "requested_topic": "Diabetes symptoms: early warning signs, tests and what to do",
-  "title": "Diabetes Symptoms: Early Signs Most People Miss",
-  "style": "Warning Signs",
-  "script_file": "083-diabetes-symptoms.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "n_s3uyypu2g",
-  "short2_youtube_id": "lYcQiAWimk0",
-  "short3_youtube_id": "h48AYF0_GFY",
-  "preview": "previews/n_s3uyypu2g.mp4",
-  "held_short1_youtube_id": "pCPKUfokmoo",
-  "pin_question": "Did you or someone you know find out about diabetes by surprise? What was the first sign you noticed? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-19T12:06:12",
+    "topic": "Diabetes symptoms: early warning signs, tests and what to do",
+    "requested_topic": "Diabetes symptoms: early warning signs, tests and what to do",
     "title": "Diabetes Symptoms: Early Signs Most People Miss",
-    "thumbnail_text": "1 IN 5",
-    "thumbnail_highlight": "5"
-   },
-   {
-    "title": "Do You Have Diabetes? Signs You Shouldn't Ignore",
-    "thumbnail_text": "THIRSTY?",
-    "thumbnail_highlight": "THIRSTY?"
-   },
-   {
-    "title": "Peeing a Lot and Always Tired? Diabetes Signs",
-    "thumbnail_text": "CHECK A1C",
-    "thumbnail_highlight": "A1C"
-   },
-   {
-    "title": "Can Prediabetes Be Reversed? What to Know",
-    "thumbnail_text": "NOT LOCKED IN",
-    "thumbnail_highlight": "LOCKED"
-   },
-   {
-    "title": "Who Should Get Tested for Diabetes?",
-    "thumbnail_text": "35 TO 70",
-    "thumbnail_highlight": "70"
-   }
-  ],
-  "chosen": {
-   "title": "Diabetes Symptoms: Early Signs Most People Miss",
-   "thumbnail_text": "1 IN 5",
-   "thumbnail_highlight": "5"
+    "style": "Warning Signs",
+    "script_file": "083-diabetes-symptoms.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "n_s3uyypu2g",
+    "short2_youtube_id": "lYcQiAWimk0",
+    "short3_youtube_id": "h48AYF0_GFY",
+    "preview": "previews/n_s3uyypu2g.mp4",
+    "held_short1_youtube_id": "pCPKUfokmoo",
+    "pin_question": "Did you or someone you know find out about diabetes by surprise? What was the first sign you noticed? Share below.",
+    "packages": [
+      {
+        "title": "Diabetes Symptoms: Early Signs Most People Miss",
+        "thumbnail_text": "1 IN 5",
+        "thumbnail_highlight": "5"
+      },
+      {
+        "title": "Do You Have Diabetes? Signs You Shouldn't Ignore",
+        "thumbnail_text": "THIRSTY?",
+        "thumbnail_highlight": "THIRSTY?"
+      },
+      {
+        "title": "Peeing a Lot and Always Tired? Diabetes Signs",
+        "thumbnail_text": "CHECK A1C",
+        "thumbnail_highlight": "A1C"
+      },
+      {
+        "title": "Can Prediabetes Be Reversed? What to Know",
+        "thumbnail_text": "NOT LOCKED IN",
+        "thumbnail_highlight": "LOCKED"
+      },
+      {
+        "title": "Who Should Get Tested for Diabetes?",
+        "thumbnail_text": "35 TO 70",
+        "thumbnail_highlight": "70"
+      }
+    ],
+    "chosen": {
+      "title": "Diabetes Symptoms: Early Signs Most People Miss",
+      "thumbnail_text": "1 IN 5",
+      "thumbnail_highlight": "5"
+    },
+    "social_keywords": "diabetes symptoms · early signs of diabetes · prediabetes · A1C test · DKA warning signs",
+    "social_hashtags": [
+      "Diabetes",
+      "DiabetesSymptoms",
+      "Prediabetes",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-19T16:00:00Z",
+    "short_youtube_id": "1GwB-Chf5UU",
+    "remade_short_pages": [],
+    "shorts_remade": "2026-11-20T07:38:07Z"
   },
-  "social_keywords": "diabetes symptoms · early signs of diabetes · prediabetes · A1C test · DKA warning signs",
-  "social_hashtags": [
-   "Diabetes",
-   "DiabetesSymptoms",
-   "Prediabetes",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-19T16:00:00Z",
-  "short_youtube_id": "1GwB-Chf5UU",
-  "remade_short_pages": [],
-  "shorts_remade": "2026-11-20T07:38:07Z"
- },
- {
-  "date": "2026-11-20T09:33:04",
-  "topic": "Low back pain: causes, what helps, and red flags",
-  "requested_topic": "Low back pain: causes, what helps, and red flags",
-  "title": "Back Pain: What Actually Helps (and When It's Serious)",
-  "style": "Explainer",
-  "script_file": "042-back-pain-explained.yaml",
-  "planned_publish_at": "2026-11-20T16:00:00Z",
-  "awaiting_approval": false,
-  "youtube_id": "Robmj0e-vjg",
-  "short2_youtube_id": "ujxj_eHWnvY",
-  "short3_youtube_id": "FRXkiW0BGYI",
-  "held_short1_youtube_id": "14ckUq3N0Y0",
-  "replaced_ids": [
-   "1bbn9rm-j8A"
-  ],
-  "publish_at": "2026-11-20T18:39:36Z",
-  "pin_question": "Has back pain ever stopped you from doing something you love? What helped you most: moving, heat, or something else? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-20T09:33:04",
+    "topic": "Low back pain: causes, what helps, and red flags",
+    "requested_topic": "Low back pain: causes, what helps, and red flags",
     "title": "Back Pain: What Actually Helps (and When It's Serious)",
-    "thumbnail_text": "RED FLAGS",
-    "thumbnail_highlight": "FLAGS"
-   },
-   {
-    "title": "Lower Back Pain: Should You Rest or Stay Active?",
-    "thumbnail_text": "BED REST?",
-    "thumbnail_highlight": "BED"
-   },
-   {
-    "title": "Do You Need an X-Ray or MRI for Back Pain?",
-    "thumbnail_text": "NOT ALWAYS",
-    "thumbnail_highlight": "NOT"
-   },
-   {
-    "title": "Sciatica or Back Pain? Signs You Shouldn't Ignore",
-    "thumbnail_text": "LEG SIGNS",
-    "thumbnail_highlight": "LEG"
-   },
-   {
-    "title": "How to Lift Without Hurting Your Back",
-    "thumbnail_text": "BEND KNEES",
-    "thumbnail_highlight": "BEND"
-   }
-  ],
-  "chosen": {
-   "title": "Back Pain: What Actually Helps (and When It's Serious)",
-   "thumbnail_text": "RED FLAGS",
-   "thumbnail_highlight": "FLAGS"
+    "style": "Explainer",
+    "script_file": "042-back-pain-explained.yaml",
+    "planned_publish_at": "2026-11-20T16:00:00Z",
+    "awaiting_approval": false,
+    "youtube_id": "Robmj0e-vjg",
+    "short2_youtube_id": "ujxj_eHWnvY",
+    "short3_youtube_id": "FRXkiW0BGYI",
+    "held_short1_youtube_id": "14ckUq3N0Y0",
+    "replaced_ids": [
+      "1bbn9rm-j8A"
+    ],
+    "publish_at": "2026-11-20T18:39:36Z",
+    "pin_question": "Has back pain ever stopped you from doing something you love? What helped you most: moving, heat, or something else? Share below.",
+    "packages": [
+      {
+        "title": "Back Pain: What Actually Helps (and When It's Serious)",
+        "thumbnail_text": "RED FLAGS",
+        "thumbnail_highlight": "FLAGS"
+      },
+      {
+        "title": "Lower Back Pain: Should You Rest or Stay Active?",
+        "thumbnail_text": "BED REST?",
+        "thumbnail_highlight": "BED"
+      },
+      {
+        "title": "Do You Need an X-Ray or MRI for Back Pain?",
+        "thumbnail_text": "NOT ALWAYS",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "Sciatica or Back Pain? Signs You Shouldn't Ignore",
+        "thumbnail_text": "LEG SIGNS",
+        "thumbnail_highlight": "LEG"
+      },
+      {
+        "title": "How to Lift Without Hurting Your Back",
+        "thumbnail_text": "BEND KNEES",
+        "thumbnail_highlight": "BEND"
+      }
+    ],
+    "chosen": {
+      "title": "Back Pain: What Actually Helps (and When It's Serious)",
+      "thumbnail_text": "RED FLAGS",
+      "thumbnail_highlight": "FLAGS"
+    },
+    "social_keywords": "back pain relief · lower back pain · sciatica · MRI for back pain · back pain red flags",
+    "social_hashtags": [
+      "BackPain",
+      "LowerBackPain",
+      "Sciatica",
+      "HealthTips",
+      "HealthEducation"
+    ]
   },
-  "social_keywords": "back pain relief · lower back pain · sciatica · MRI for back pain · back pain red flags",
-  "social_hashtags": [
-   "BackPain",
-   "LowerBackPain",
-   "Sciatica",
-   "HealthTips",
-   "HealthEducation"
-  ]
- },
- {
-  "date": "2026-11-21T05:37:57",
-  "topic": "Migraine: symptoms, triggers and treatment",
-  "requested_topic": "Migraine: symptoms, triggers and treatment",
-  "title": "Migraine: Why It's More Than a Headache (and What Helps)",
-  "style": "Top Questions",
-  "script_file": "045-migraine-questions.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "6F_vs-w5vJk",
-  "preview": "previews/6F_vs-w5vJk.mp4",
-  "held_short1_youtube_id": "I_iePdxhPb0",
-  "publish_at": "2026-11-21T16:00:00Z",
-  "pin_question": "What is the migraine trigger you have noticed most: stress, sleep, food, or something else? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-21T05:37:57",
+    "topic": "Migraine: symptoms, triggers and treatment",
+    "requested_topic": "Migraine: symptoms, triggers and treatment",
     "title": "Migraine: Why It's More Than a Headache (and What Helps)",
-    "thumbnail_text": "SEEING ZIGZAGS?",
-    "thumbnail_highlight": "ZIGZAGS?"
-   },
-   {
-    "title": "Migraine Symptoms: Is It More Than a Headache?",
-    "thumbnail_text": "NOT NORMAL",
-    "thumbnail_highlight": "NOT"
-   },
-   {
-    "title": "Taking Pain Pills Too Often? Rebound Headache Explained",
-    "thumbnail_text": "PILL TRAP",
-    "thumbnail_highlight": "PILL"
-   },
-   {
-    "title": "Migraine Triggers: Foods and Habits to Track",
-    "thumbnail_text": "KEEP A DIARY",
-    "thumbnail_highlight": "DIARY"
-   },
-   {
-    "title": "Migraine Aura: Signs, Birth Control and Stroke Risk",
-    "thumbnail_text": "KNOW THE RISK",
-    "thumbnail_highlight": "RISK"
-   }
-  ],
-  "chosen": {
-   "title": "Migraine: Why It's More Than a Headache (and What Helps)",
-   "thumbnail_text": "SEEING ZIGZAGS?",
-   "thumbnail_highlight": "ZIGZAGS?"
+    "style": "Top Questions",
+    "script_file": "045-migraine-questions.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "6F_vs-w5vJk",
+    "preview": "previews/6F_vs-w5vJk.mp4",
+    "held_short1_youtube_id": "I_iePdxhPb0",
+    "publish_at": "2026-11-21T16:00:00Z",
+    "pin_question": "What is the migraine trigger you have noticed most: stress, sleep, food, or something else? Share below.",
+    "packages": [
+      {
+        "title": "Migraine: Why It's More Than a Headache (and What Helps)",
+        "thumbnail_text": "SEEING ZIGZAGS?",
+        "thumbnail_highlight": "ZIGZAGS?"
+      },
+      {
+        "title": "Migraine Symptoms: Is It More Than a Headache?",
+        "thumbnail_text": "NOT NORMAL",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "Taking Pain Pills Too Often? Rebound Headache Explained",
+        "thumbnail_text": "PILL TRAP",
+        "thumbnail_highlight": "PILL"
+      },
+      {
+        "title": "Migraine Triggers: Foods and Habits to Track",
+        "thumbnail_text": "KEEP A DIARY",
+        "thumbnail_highlight": "DIARY"
+      },
+      {
+        "title": "Migraine Aura: Signs, Birth Control and Stroke Risk",
+        "thumbnail_text": "KNOW THE RISK",
+        "thumbnail_highlight": "RISK"
+      }
+    ],
+    "chosen": {
+      "title": "Migraine: Why It's More Than a Headache (and What Helps)",
+      "thumbnail_text": "SEEING ZIGZAGS?",
+      "thumbnail_highlight": "ZIGZAGS?"
+    },
+    "social_keywords": "migraine symptoms · migraine aura · migraine triggers · rebound headache · migraine vs headache",
+    "social_hashtags": [
+      "Migraine",
+      "Headache",
+      "MigraineRelief",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "short3_youtube_id": "k6J9uFISmeo",
+    "remade_short_pages": [
+      "It Is Just a Headache",
+      "Nothing Can Be Done"
+    ],
+    "shorts_remade": "2026-11-21T08:26:17Z",
+    "held_short2_youtube_id": "T7ueXAfmvNc"
   },
-  "social_keywords": "migraine symptoms · migraine aura · migraine triggers · rebound headache · migraine vs headache",
-  "social_hashtags": [
-   "Migraine",
-   "Headache",
-   "MigraineRelief",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "short3_youtube_id": "k6J9uFISmeo",
-  "remade_short_pages": [
-   "It Is Just a Headache",
-   "Nothing Can Be Done"
-  ],
-  "shorts_remade": "2026-11-21T08:26:17Z",
-  "held_short2_youtube_id": "T7ueXAfmvNc"
- },
- {
-  "date": "2026-11-22T09:04:42",
-  "topic": "Constipation: causes, relief and when to worry",
-  "requested_topic": "Constipation: causes, relief and when to worry",
-  "title": "Constipated? What Actually Works (and When to Worry)",
-  "style": "Top Questions",
-  "script_file": "070-constipation-questions.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "ryzO95V92rI",
-  "short2_youtube_id": "PEMSfgzab4A",
-  "short3_youtube_id": "EfeovUnX_7E",
-  "replaced_ids": [
-   "qmDI97ZdHi0"
-  ],
-  "held_short1_youtube_id": "D5YLkEwaek0",
-  "publish_at": "2026-11-22T16:00:00Z",
-  "pin_question": "What has helped your constipation the most: more fiber, water, walking, or something else? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-22T09:04:42",
+    "topic": "Constipation: causes, relief and when to worry",
+    "requested_topic": "Constipation: causes, relief and when to worry",
     "title": "Constipated? What Actually Works (and When to Worry)",
-    "thumbnail_text": "TWO KIWIS?",
-    "thumbnail_highlight": "KIWIS?"
-   },
-   {
-    "title": "Constipation: Are Laxatives Addictive or Safe?",
-    "thumbnail_text": "THE TRUTH",
-    "thumbnail_highlight": "TRUTH"
-   },
-   {
-    "title": "How Much Fiber Do You Need for Constipation?",
-    "thumbnail_text": "25 TO 34",
-    "thumbnail_highlight": "34"
-   },
-   {
-    "title": "Constipation Red Flags: When to See a Doctor",
-    "thumbnail_text": "NOT NORMAL",
-    "thumbnail_highlight": "NOT"
-   },
-   {
-    "title": "Do Colon Cleanses Really Work?",
-    "thumbnail_text": "DETOX MYTH",
-    "thumbnail_highlight": "DETOX"
-   }
-  ],
-  "chosen": {
-   "title": "Constipated? What Actually Works (and When to Worry)",
-   "thumbnail_text": "TWO KIWIS?",
-   "thumbnail_highlight": "KIWIS?"
+    "style": "Top Questions",
+    "script_file": "070-constipation-questions.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "ryzO95V92rI",
+    "short2_youtube_id": "PEMSfgzab4A",
+    "short3_youtube_id": "EfeovUnX_7E",
+    "replaced_ids": [
+      "qmDI97ZdHi0"
+    ],
+    "held_short1_youtube_id": "D5YLkEwaek0",
+    "publish_at": "2026-11-22T16:00:00Z",
+    "pin_question": "What has helped your constipation the most: more fiber, water, walking, or something else? Share below.",
+    "packages": [
+      {
+        "title": "Constipated? What Actually Works (and When to Worry)",
+        "thumbnail_text": "TWO KIWIS?",
+        "thumbnail_highlight": "KIWIS?"
+      },
+      {
+        "title": "Constipation: Are Laxatives Addictive or Safe?",
+        "thumbnail_text": "THE TRUTH",
+        "thumbnail_highlight": "TRUTH"
+      },
+      {
+        "title": "How Much Fiber Do You Need for Constipation?",
+        "thumbnail_text": "25 TO 34",
+        "thumbnail_highlight": "34"
+      },
+      {
+        "title": "Constipation Red Flags: When to See a Doctor",
+        "thumbnail_text": "NOT NORMAL",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "Do Colon Cleanses Really Work?",
+        "thumbnail_text": "DETOX MYTH",
+        "thumbnail_highlight": "DETOX"
+      }
+    ],
+    "chosen": {
+      "title": "Constipated? What Actually Works (and When to Worry)",
+      "thumbnail_text": "TWO KIWIS?",
+      "thumbnail_highlight": "KIWIS?"
+    },
+    "social_keywords": "constipation relief · are laxatives addictive · colon cleanse myth · how much fiber · prunes and kiwi",
+    "social_hashtags": [
+      "Constipation",
+      "DigestiveHealth",
+      "Fiber",
+      "HealthTips",
+      "HealthEducation"
+    ]
   },
-  "social_keywords": "constipation relief · are laxatives addictive · colon cleanse myth · how much fiber · prunes and kiwi",
-  "social_hashtags": [
-   "Constipation",
-   "DigestiveHealth",
-   "Fiber",
-   "HealthTips",
-   "HealthEducation"
-  ]
- },
- {
-  "date": "2026-11-23T09:59:41",
-  "topic": "Insomnia: causes and proven ways to sleep better",
-  "requested_topic": "Insomnia: causes and proven ways to sleep better",
-  "title": "Can't Sleep? How to Fix Insomnia Without Pills",
-  "style": "Explainer",
-  "script_file": "071-insomnia-explained.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "PLA05S0l8R0",
-  "short2_youtube_id": "ko7NnOdFXlw",
-  "short3_youtube_id": "jIt8WjleHv4",
-  "replaced_ids": [
-   "mAixE8y0X1c"
-  ],
-  "held_short1_youtube_id": "e3Vm_7IfxEg",
-  "pin_question": "What is the hardest part of your night: falling asleep, waking at 3 AM, or racing thoughts? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-23T09:59:41",
+    "topic": "Insomnia: causes and proven ways to sleep better",
+    "requested_topic": "Insomnia: causes and proven ways to sleep better",
     "title": "Can't Sleep? How to Fix Insomnia Without Pills",
-    "thumbnail_text": "20 MINUTES",
-    "thumbnail_highlight": "20"
-   },
-   {
-    "title": "Does Melatonin Really Work for Insomnia?",
-    "thumbnail_text": "NOT A PILL",
-    "thumbnail_highlight": "PILL"
-   },
-   {
-    "title": "Can't Sleep at Night? Do This Instead of Lying in Bed",
-    "thumbnail_text": "GET UP",
-    "thumbnail_highlight": "UP"
-   },
-   {
-    "title": "Does Sleeping In Make Insomnia Worse?",
-    "thumbnail_text": "WEEKEND TRAP",
-    "thumbnail_highlight": "TRAP"
-   },
-   {
-    "title": "CBT-I: The First Treatment for Insomnia",
-    "thumbnail_text": "NO PILLS?",
-    "thumbnail_highlight": "PILLS?"
-   }
-  ],
-  "chosen": {
-   "title": "Can't Sleep? How to Fix Insomnia Without Pills",
-   "thumbnail_text": "20 MINUTES",
-   "thumbnail_highlight": "20"
+    "style": "Explainer",
+    "script_file": "071-insomnia-explained.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "PLA05S0l8R0",
+    "short2_youtube_id": "ko7NnOdFXlw",
+    "short3_youtube_id": "jIt8WjleHv4",
+    "replaced_ids": [
+      "mAixE8y0X1c"
+    ],
+    "held_short1_youtube_id": "e3Vm_7IfxEg",
+    "pin_question": "What is the hardest part of your night: falling asleep, waking at 3 AM, or racing thoughts? Share below.",
+    "packages": [
+      {
+        "title": "Can't Sleep? How to Fix Insomnia Without Pills",
+        "thumbnail_text": "20 MINUTES",
+        "thumbnail_highlight": "20"
+      },
+      {
+        "title": "Does Melatonin Really Work for Insomnia?",
+        "thumbnail_text": "NOT A PILL",
+        "thumbnail_highlight": "PILL"
+      },
+      {
+        "title": "Can't Sleep at Night? Do This Instead of Lying in Bed",
+        "thumbnail_text": "GET UP",
+        "thumbnail_highlight": "UP"
+      },
+      {
+        "title": "Does Sleeping In Make Insomnia Worse?",
+        "thumbnail_text": "WEEKEND TRAP",
+        "thumbnail_highlight": "TRAP"
+      },
+      {
+        "title": "CBT-I: The First Treatment for Insomnia",
+        "thumbnail_text": "NO PILLS?",
+        "thumbnail_highlight": "PILLS?"
+      }
+    ],
+    "chosen": {
+      "title": "Can't Sleep? How to Fix Insomnia Without Pills",
+      "thumbnail_text": "20 MINUTES",
+      "thumbnail_highlight": "20"
+    },
+    "social_keywords": "insomnia · can't sleep · CBT-I · melatonin myth · sleeping in on weekends",
+    "social_hashtags": [
+      "Insomnia",
+      "Sleep",
+      "SleepTips",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-24T16:00:00Z"
   },
-  "social_keywords": "insomnia · can't sleep · CBT-I · melatonin myth · sleeping in on weekends",
-  "social_hashtags": [
-   "Insomnia",
-   "Sleep",
-   "SleepTips",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-24T16:00:00Z"
- },
- {
-  "date": "2026-11-24T10:21:52",
-  "topic": "Heart failure: warning signs and daily care",
-  "requested_topic": "Heart failure: warning signs and daily care",
-  "title": "Heart Failure Warning Signs Most People Miss",
-  "style": "Warning Signs",
-  "script_file": "036-heart-failure-signs.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "-Y7QV8hOaWo",
-  "short_youtube_id": "NhFdgl3sRro",
-  "short2_youtube_id": "cDRoDt7ONO4",
-  "short3_youtube_id": "7E-aF2QzLN8",
-  "preview": "previews/-Y7QV8hOaWo.mp4",
-  "pin_question": "Do you or someone you love weigh in every morning? What helps you remember your daily habits? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-24T10:21:52",
+    "topic": "Heart failure: warning signs and daily care",
+    "requested_topic": "Heart failure: warning signs and daily care",
     "title": "Heart Failure Warning Signs Most People Miss",
-    "thumbnail_text": "WATCH YOUR SCALE",
-    "thumbnail_highlight": "SCALE"
-   },
-   {
-    "title": "Heart Failure Symptoms: What to Watch For",
-    "thumbnail_text": "5 POUNDS?",
-    "thumbnail_highlight": "5"
-   },
-   {
-    "title": "Swollen Ankles and Breathless? Heart Failure Signs",
-    "thumbnail_text": "NOT AGING",
-    "thumbnail_highlight": "AGING"
-   },
-   {
-    "title": "Does Heart Failure Mean the End?",
-    "thumbnail_text": "LIVE WELL",
-    "thumbnail_highlight": "LIVE"
-   },
-   {
-    "title": "When to Call 911 for Heart Failure Symptoms",
-    "thumbnail_text": "DON'T WAIT",
-    "thumbnail_highlight": "WAIT"
-   }
-  ],
-  "chosen": {
-   "title": "Heart Failure Warning Signs Most People Miss",
-   "thumbnail_text": "WATCH YOUR SCALE",
-   "thumbnail_highlight": "SCALE"
+    "style": "Warning Signs",
+    "script_file": "036-heart-failure-signs.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "-Y7QV8hOaWo",
+    "short_youtube_id": "NhFdgl3sRro",
+    "short2_youtube_id": "cDRoDt7ONO4",
+    "short3_youtube_id": "7E-aF2QzLN8",
+    "preview": "previews/-Y7QV8hOaWo.mp4",
+    "pin_question": "Do you or someone you love weigh in every morning? What helps you remember your daily habits? Share below.",
+    "packages": [
+      {
+        "title": "Heart Failure Warning Signs Most People Miss",
+        "thumbnail_text": "WATCH YOUR SCALE",
+        "thumbnail_highlight": "SCALE"
+      },
+      {
+        "title": "Heart Failure Symptoms: What to Watch For",
+        "thumbnail_text": "5 POUNDS?",
+        "thumbnail_highlight": "5"
+      },
+      {
+        "title": "Swollen Ankles and Breathless? Heart Failure Signs",
+        "thumbnail_text": "NOT AGING",
+        "thumbnail_highlight": "AGING"
+      },
+      {
+        "title": "Does Heart Failure Mean the End?",
+        "thumbnail_text": "LIVE WELL",
+        "thumbnail_highlight": "LIVE"
+      },
+      {
+        "title": "When to Call 911 for Heart Failure Symptoms",
+        "thumbnail_text": "DON'T WAIT",
+        "thumbnail_highlight": "WAIT"
+      }
+    ],
+    "chosen": {
+      "title": "Heart Failure Warning Signs Most People Miss",
+      "thumbnail_text": "WATCH YOUR SCALE",
+      "thumbnail_highlight": "SCALE"
+    },
+    "social_keywords": "heart failure symptoms · swollen ankles · sudden weight gain · ejection fraction · when to call 911",
+    "social_hashtags": [
+      "HeartFailure",
+      "HeartHealth",
+      "WarningSigns",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-25T16:00:00Z"
   },
-  "social_keywords": "heart failure symptoms · swollen ankles · sudden weight gain · ejection fraction · when to call 911",
-  "social_hashtags": [
-   "HeartFailure",
-   "HeartHealth",
-   "WarningSigns",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-25T16:00:00Z"
- },
- {
-  "date": "2026-11-25T08:09:14",
-  "topic": "Atrial fibrillation (AFib): symptoms, stroke risk and treatment",
-  "requested_topic": "Atrial fibrillation (AFib): symptoms, stroke risk and treatment",
-  "title": "Heart Fluttering? What You Need to Know About AFib",
-  "style": "Top Questions",
-  "script_file": "037-afib-questions.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "WfJCaMWMpMQ",
-  "short2_youtube_id": "2Ly23cElwbQ",
-  "short3_youtube_id": "RB6DV_MII4k",
-  "replaced_ids": [
-   "fNKrrsx1uLc"
-  ],
-  "held_short1_youtube_id": "fmjHIDJh6ZY",
-  "pin_question": "Has a flutter or a racing heartbeat ever made you check your pulse? What did you do next? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-25T08:09:14",
+    "topic": "Atrial fibrillation (AFib): symptoms, stroke risk and treatment",
+    "requested_topic": "Atrial fibrillation (AFib): symptoms, stroke risk and treatment",
     "title": "Heart Fluttering? What You Need to Know About AFib",
-    "thumbnail_text": "5X STROKE",
-    "thumbnail_highlight": "5X"
-   },
-   {
-    "title": "AFib Symptoms: Do You Feel Anything?",
-    "thumbnail_text": "ZERO SIGNS?",
-    "thumbnail_highlight": "SIGNS?"
-   },
-   {
-    "title": "Is Coffee Bad for AFib? What Studies Show",
-    "thumbnail_text": "MYTH?",
-    "thumbnail_highlight": "MYTH?"
-   },
-   {
-    "title": "Do You Need Blood Thinners for AFib?",
-    "thumbnail_text": "NOT ASPIRIN",
-    "thumbnail_highlight": "ASPIRIN"
-   },
-   {
-    "title": "AFib Stroke Signs: What BE FAST Means",
-    "thumbnail_text": "CALL 911",
-    "thumbnail_highlight": "911"
-   }
-  ],
-  "chosen": {
-   "title": "Heart Fluttering? What You Need to Know About AFib",
-   "thumbnail_text": "5X STROKE",
-   "thumbnail_highlight": "5X"
+    "style": "Top Questions",
+    "script_file": "037-afib-questions.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "WfJCaMWMpMQ",
+    "short2_youtube_id": "2Ly23cElwbQ",
+    "short3_youtube_id": "RB6DV_MII4k",
+    "replaced_ids": [
+      "fNKrrsx1uLc"
+    ],
+    "held_short1_youtube_id": "fmjHIDJh6ZY",
+    "pin_question": "Has a flutter or a racing heartbeat ever made you check your pulse? What did you do next? Share below.",
+    "packages": [
+      {
+        "title": "Heart Fluttering? What You Need to Know About AFib",
+        "thumbnail_text": "5X STROKE",
+        "thumbnail_highlight": "5X"
+      },
+      {
+        "title": "AFib Symptoms: Do You Feel Anything?",
+        "thumbnail_text": "ZERO SIGNS?",
+        "thumbnail_highlight": "SIGNS?"
+      },
+      {
+        "title": "Is Coffee Bad for AFib? What Studies Show",
+        "thumbnail_text": "MYTH?",
+        "thumbnail_highlight": "MYTH?"
+      },
+      {
+        "title": "Do You Need Blood Thinners for AFib?",
+        "thumbnail_text": "NOT ASPIRIN",
+        "thumbnail_highlight": "ASPIRIN"
+      },
+      {
+        "title": "AFib Stroke Signs: What BE FAST Means",
+        "thumbnail_text": "CALL 911",
+        "thumbnail_highlight": "911"
+      }
+    ],
+    "chosen": {
+      "title": "Heart Fluttering? What You Need to Know About AFib",
+      "thumbnail_text": "5X STROKE",
+      "thumbnail_highlight": "5X"
+    },
+    "social_keywords": "afib · irregular heartbeat · heart fluttering · stroke signs BE FAST · blood thinners",
+    "social_hashtags": [
+      "AFib",
+      "HeartHealth",
+      "IrregularHeartbeat",
+      "StrokePrevention",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-26T16:00:00Z"
   },
-  "social_keywords": "afib · irregular heartbeat · heart fluttering · stroke signs BE FAST · blood thinners",
-  "social_hashtags": [
-   "AFib",
-   "HeartHealth",
-   "IrregularHeartbeat",
-   "StrokePrevention",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-26T16:00:00Z"
- },
- {
-  "date": "2026-11-26T07:57:33",
-  "topic": "Food poisoning: myths vs facts",
-  "requested_topic": "Food poisoning: myths vs facts",
-  "title": "5 Food Poisoning Myths That Could Make You Sick",
-  "style": "Myth vs Fact",
-  "script_file": "028-food-poisoning-myths.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "6HIp_C-EGsI",
-  "short_youtube_id": "GqZWTsnv_YQ",
-  "short3_youtube_id": "0bXYIiVvJuM",
-  "replaced_ids": [
-   "tnJRnctKLgk"
-  ],
-  "held_short2_youtube_id": "Qmuiu-to410",
-  "pin_question": "Which kitchen habit surprised you most today: rinsing chicken, the sniff test, or leaving food out? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-26T07:57:33",
+    "topic": "Food poisoning: myths vs facts",
+    "requested_topic": "Food poisoning: myths vs facts",
     "title": "5 Food Poisoning Myths That Could Make You Sick",
-    "thumbnail_text": "STOP RINSING",
-    "thumbnail_highlight": "RINSING"
-   },
-   {
-    "title": "Can You Wash Raw Chicken? Food Safety Facts",
-    "thumbnail_text": "DON'T DO IT",
-    "thumbnail_highlight": "DON'T"
-   },
-   {
-    "title": "Is It Safe to Eat Leftovers? 2-Hour Rule",
-    "thumbnail_text": "SNIFF TEST?",
-    "thumbnail_highlight": "SNIFF"
-   },
-   {
-    "title": "Does the 5-Second Rule Work? What Science Says",
-    "thumbnail_text": "WET FOODS",
-    "thumbnail_highlight": "WET"
-   },
-   {
-    "title": "Food Poisoning: When to See a Doctor or ER",
-    "thumbnail_text": "DEHYDRATION",
-    "thumbnail_highlight": "DEHYDRATION"
-   }
-  ],
-  "chosen": {
-   "title": "5 Food Poisoning Myths That Could Make You Sick",
-   "thumbnail_text": "STOP RINSING",
-   "thumbnail_highlight": "RINSING"
+    "style": "Myth vs Fact",
+    "script_file": "028-food-poisoning-myths.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "6HIp_C-EGsI",
+    "short_youtube_id": "GqZWTsnv_YQ",
+    "short3_youtube_id": "0bXYIiVvJuM",
+    "replaced_ids": [
+      "tnJRnctKLgk"
+    ],
+    "held_short2_youtube_id": "Qmuiu-to410",
+    "pin_question": "Which kitchen habit surprised you most today: rinsing chicken, the sniff test, or leaving food out? Share below.",
+    "packages": [
+      {
+        "title": "5 Food Poisoning Myths That Could Make You Sick",
+        "thumbnail_text": "STOP RINSING",
+        "thumbnail_highlight": "RINSING"
+      },
+      {
+        "title": "Can You Wash Raw Chicken? Food Safety Facts",
+        "thumbnail_text": "DON'T DO IT",
+        "thumbnail_highlight": "DON'T"
+      },
+      {
+        "title": "Is It Safe to Eat Leftovers? 2-Hour Rule",
+        "thumbnail_text": "SNIFF TEST?",
+        "thumbnail_highlight": "SNIFF"
+      },
+      {
+        "title": "Does the 5-Second Rule Work? What Science Says",
+        "thumbnail_text": "WET FOODS",
+        "thumbnail_highlight": "WET"
+      },
+      {
+        "title": "Food Poisoning: When to See a Doctor or ER",
+        "thumbnail_text": "DEHYDRATION",
+        "thumbnail_highlight": "DEHYDRATION"
+      }
+    ],
+    "chosen": {
+      "title": "5 Food Poisoning Myths That Could Make You Sick",
+      "thumbnail_text": "STOP RINSING",
+      "thumbnail_highlight": "RINSING"
+    },
+    "social_keywords": "food poisoning · wash raw chicken · leftovers safety · 5 second rule · food safety tips",
+    "social_hashtags": [
+      "FoodSafety",
+      "FoodPoisoning",
+      "KitchenTips",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-27T16:00:00Z"
   },
-  "social_keywords": "food poisoning · wash raw chicken · leftovers safety · 5 second rule · food safety tips",
-  "social_hashtags": [
-   "FoodSafety",
-   "FoodPoisoning",
-   "KitchenTips",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-27T16:00:00Z"
- },
- {
-  "date": "2026-11-27T08:23:45",
-  "topic": "Vitamin D: myths vs facts",
-  "requested_topic": "Vitamin D: myths vs facts",
-  "title": "Vitamin D Myths: Are You Taking It for Nothing?",
-  "style": "Myth vs Fact",
-  "script_file": "018-vitamin-d-myths.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "nJmrtauHxiA",
-  "short_youtube_id": "-KmZYkowLF4",
-  "short2_youtube_id": "Yq5UvDcII1g",
-  "short3_youtube_id": "0txASoqsoNk",
-  "replaced_ids": [
-   "I-et7W7YEIs"
-  ],
-  "pin_question": "Do you take a vitamin D supplement, and what made you start? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-27T08:23:45",
+    "topic": "Vitamin D: myths vs facts",
+    "requested_topic": "Vitamin D: myths vs facts",
     "title": "Vitamin D Myths: Are You Taking It for Nothing?",
-    "thumbnail_text": "TOO MUCH?",
-    "thumbnail_highlight": "TOO"
-   },
-   {
-    "title": "Does Sun Through a Window Give You Vitamin D?",
-    "thumbnail_text": "GLASS BLOCKS",
-    "thumbnail_highlight": "GLASS"
-   },
-   {
-    "title": "Do You Need a Vitamin D Supplement?",
-    "thumbnail_text": "ASK FIRST",
-    "thumbnail_highlight": "ASK"
-   },
-   {
-    "title": "Vitamin D and Falls: What Studies Show",
-    "thumbnail_text": "TRY EXERCISE",
-    "thumbnail_highlight": "EXERCISE"
-   },
-   {
-    "title": "Can Too Much Vitamin D Hurt You?",
-    "thumbnail_text": "4,000 UNITS",
-    "thumbnail_highlight": "4,000"
-   }
-  ],
-  "chosen": {
-   "title": "Vitamin D Myths: Are You Taking It for Nothing?",
-   "thumbnail_text": "TOO MUCH?",
-   "thumbnail_highlight": "TOO"
+    "style": "Myth vs Fact",
+    "script_file": "018-vitamin-d-myths.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "nJmrtauHxiA",
+    "short_youtube_id": "-KmZYkowLF4",
+    "short2_youtube_id": "Yq5UvDcII1g",
+    "short3_youtube_id": "0txASoqsoNk",
+    "replaced_ids": [
+      "I-et7W7YEIs"
+    ],
+    "pin_question": "Do you take a vitamin D supplement, and what made you start? Share below.",
+    "packages": [
+      {
+        "title": "Vitamin D Myths: Are You Taking It for Nothing?",
+        "thumbnail_text": "TOO MUCH?",
+        "thumbnail_highlight": "TOO"
+      },
+      {
+        "title": "Does Sun Through a Window Give You Vitamin D?",
+        "thumbnail_text": "GLASS BLOCKS",
+        "thumbnail_highlight": "GLASS"
+      },
+      {
+        "title": "Do You Need a Vitamin D Supplement?",
+        "thumbnail_text": "ASK FIRST",
+        "thumbnail_highlight": "ASK"
+      },
+      {
+        "title": "Vitamin D and Falls: What Studies Show",
+        "thumbnail_text": "TRY EXERCISE",
+        "thumbnail_highlight": "EXERCISE"
+      },
+      {
+        "title": "Can Too Much Vitamin D Hurt You?",
+        "thumbnail_text": "4,000 UNITS",
+        "thumbnail_highlight": "4,000"
+      }
+    ],
+    "chosen": {
+      "title": "Vitamin D Myths: Are You Taking It for Nothing?",
+      "thumbnail_text": "TOO MUCH?",
+      "thumbnail_highlight": "TOO"
+    },
+    "social_keywords": "vitamin d · vitamin d myths · too much vitamin d · vitamin d supplement · vitamin d deficiency",
+    "social_hashtags": [
+      "VitaminD",
+      "Supplements",
+      "HealthMyths",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-11-28T16:00:00Z"
   },
-  "social_keywords": "vitamin d · vitamin d myths · too much vitamin d · vitamin d supplement · vitamin d deficiency",
-  "social_hashtags": [
-   "VitaminD",
-   "Supplements",
-   "HealthMyths",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-11-28T16:00:00Z"
- },
- {
-  "date": "2026-11-28T09:57:08",
-  "topic": "Chronic kidney disease: the silent condition and the tests that find it",
-  "requested_topic": "Chronic kidney disease: the silent condition and the tests that find it",
-  "title": "9 in 10 Don't Know They Have Kidney Disease",
-  "style": "Explainer",
-  "script_file": "022-kidney-health.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "u0c8KnAQTcA",
-  "short_youtube_id": "vSJx2JZ45NE",
-  "short2_youtube_id": "HbaT76PXKso",
-  "short3_youtube_id": "zy_xFjvaGWQ",
-  "pin_question": "Has anyone in your family ever been told to get their kidneys checked? What made them go? Share below.",
-  "packages": [
-   {
-    "title": "Kidney Disease Has No Symptoms: Which Tests Catch It?",
-    "thumbnail_text": "URINE TEST",
-    "thumbnail_highlight": "URINE"
-   },
-   {
-    "title": "Can You Have Kidney Disease and Feel Fine?",
-    "thumbnail_text": "NOT ALWAYS",
-    "thumbnail_highlight": "NOT"
-   },
-   {
+  {
+    "date": "2026-11-28T09:57:08",
+    "topic": "Chronic kidney disease: the silent condition and the tests that find it",
+    "requested_topic": "Chronic kidney disease: the silent condition and the tests that find it",
     "title": "9 in 10 Don't Know They Have Kidney Disease",
-    "thumbnail_text": "ASK FOR BOTH",
-    "thumbnail_highlight": "BOTH"
-   },
-   {
-    "title": "Kidney Disease Signs Most People Miss",
-    "thumbnail_text": "SILENT DAMAGE",
-    "thumbnail_highlight": "SILENT"
-   },
-   {
-    "title": "Do You Need a Kidney Test? Who Should Ask",
-    "thumbnail_text": "DIABETES? BP?",
-    "thumbnail_highlight": "DIABETES"
-   }
-  ],
-  "chosen": {
-   "title": "9 in 10 Don't Know They Have Kidney Disease",
-   "thumbnail_text": "ASK FOR BOTH",
-   "thumbnail_highlight": "BOTH"
+    "style": "Explainer",
+    "script_file": "022-kidney-health.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "u0c8KnAQTcA",
+    "short_youtube_id": "vSJx2JZ45NE",
+    "short2_youtube_id": "HbaT76PXKso",
+    "short3_youtube_id": "zy_xFjvaGWQ",
+    "pin_question": "Has anyone in your family ever been told to get their kidneys checked? What made them go? Share below.",
+    "packages": [
+      {
+        "title": "Kidney Disease Has No Symptoms: Which Tests Catch It?",
+        "thumbnail_text": "URINE TEST",
+        "thumbnail_highlight": "URINE"
+      },
+      {
+        "title": "Can You Have Kidney Disease and Feel Fine?",
+        "thumbnail_text": "NOT ALWAYS",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "9 in 10 Don't Know They Have Kidney Disease",
+        "thumbnail_text": "ASK FOR BOTH",
+        "thumbnail_highlight": "BOTH"
+      },
+      {
+        "title": "Kidney Disease Signs Most People Miss",
+        "thumbnail_text": "SILENT DAMAGE",
+        "thumbnail_highlight": "SILENT"
+      },
+      {
+        "title": "Do You Need a Kidney Test? Who Should Ask",
+        "thumbnail_text": "DIABETES? BP?",
+        "thumbnail_highlight": "DIABETES"
+      }
+    ],
+    "chosen": {
+      "title": "9 in 10 Don't Know They Have Kidney Disease",
+      "thumbnail_text": "ASK FOR BOTH",
+      "thumbnail_highlight": "BOTH"
+    },
+    "social_keywords": "kidney disease · kidney tests · silent kidney disease · egfr · kidney failure signs",
+    "social_hashtags": [
+      "KidneyHealth",
+      "KidneyDisease",
+      "HealthTips",
+      "DiabetesAwareness",
+      "HealthEducation"
+    ],
+    "replaced_ids": [
+      "NmW6xPcSNH8",
+      "vpykmOp2q2Q",
+      "YEePPC_0H5w"
+    ],
+    "publish_at": "2026-11-29T16:00:00Z"
   },
-  "social_keywords": "kidney disease · kidney tests · silent kidney disease · egfr · kidney failure signs",
-  "social_hashtags": [
-   "KidneyHealth",
-   "KidneyDisease",
-   "HealthTips",
-   "DiabetesAwareness",
-   "HealthEducation"
-  ],
-  "replaced_ids": [
-   "NmW6xPcSNH8",
-   "vpykmOp2q2Q",
-   "YEePPC_0H5w"
-  ],
-  "publish_at": "2026-11-29T16:00:00Z"
- },
- {
-  "date": "2026-11-29T11:42:12",
-  "topic": "Why you should keep an up-to-date medication list",
-  "requested_topic": "Why you should keep an up-to-date medication list",
-  "title": "Can You Name Every Medicine You Take?",
-  "style": "Explainer",
-  "script_file": "031-medication-list-long.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "VhcbgmCIRXE",
-  "short_youtube_id": "uOHBI08qmyo",
-  "short2_youtube_id": "CVn1DU_2sx4",
-  "short3_youtube_id": "zcGlefmArMY",
-  "pin_question": "Do you keep a list of your medicines, or does someone in your family? Where do you keep it? Share below.",
-  "packages": [
-   {
-    "title": "Medication List: What to Write and Why It Saves Lives",
-    "thumbnail_text": "WRITE IT NOW",
-    "thumbnail_highlight": "NOW"
-   },
-   {
+  {
+    "date": "2026-11-29T11:42:12",
+    "topic": "Why you should keep an up-to-date medication list",
+    "requested_topic": "Why you should keep an up-to-date medication list",
     "title": "Can You Name Every Medicine You Take?",
-    "thumbnail_text": "ER TEST",
-    "thumbnail_highlight": "ER"
-   },
-   {
-    "title": "The One List to Keep in Your Wallet",
-    "thumbnail_text": "NEED THIS?",
-    "thumbnail_highlight": "NEED"
-   },
-   {
-    "title": "Why Every Adult Needs a Medicine List",
-    "thumbnail_text": "ER ASKS FIRST",
-    "thumbnail_highlight": "FIRST"
-   },
-   {
-    "title": "Acetaminophen Twice? The Mix-Up in Cold Medicines",
-    "thumbnail_text": "LIVER RISK",
-    "thumbnail_highlight": "LIVER"
-   }
-  ],
-  "chosen": {
-   "title": "Can You Name Every Medicine You Take?",
-   "thumbnail_text": "ER TEST",
-   "thumbnail_highlight": "ER"
+    "style": "Explainer",
+    "script_file": "031-medication-list-long.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "VhcbgmCIRXE",
+    "short_youtube_id": "uOHBI08qmyo",
+    "short2_youtube_id": "CVn1DU_2sx4",
+    "short3_youtube_id": "zcGlefmArMY",
+    "pin_question": "Do you keep a list of your medicines, or does someone in your family? Where do you keep it? Share below.",
+    "packages": [
+      {
+        "title": "Medication List: What to Write and Why It Saves Lives",
+        "thumbnail_text": "WRITE IT NOW",
+        "thumbnail_highlight": "NOW"
+      },
+      {
+        "title": "Can You Name Every Medicine You Take?",
+        "thumbnail_text": "ER TEST",
+        "thumbnail_highlight": "ER"
+      },
+      {
+        "title": "The One List to Keep in Your Wallet",
+        "thumbnail_text": "NEED THIS?",
+        "thumbnail_highlight": "NEED"
+      },
+      {
+        "title": "Why Every Adult Needs a Medicine List",
+        "thumbnail_text": "ER ASKS FIRST",
+        "thumbnail_highlight": "FIRST"
+      },
+      {
+        "title": "Acetaminophen Twice? The Mix-Up in Cold Medicines",
+        "thumbnail_text": "LIVER RISK",
+        "thumbnail_highlight": "LIVER"
+      }
+    ],
+    "chosen": {
+      "title": "Can You Name Every Medicine You Take?",
+      "thumbnail_text": "ER TEST",
+      "thumbnail_highlight": "ER"
+    },
+    "social_keywords": "medication list · medicine safety · acetaminophen · prescription safety · emergency room",
+    "social_hashtags": [
+      "MedicationSafety",
+      "MedicineList",
+      "HealthTips",
+      "PatientSafety",
+      "HealthEducation"
+    ],
+    "replaced_ids": [
+      "mCs-ogZEI88"
+    ],
+    "remade_short_pages": [
+      "Doctors Already Know",
+      "Supplements Are Not Medicine"
+    ],
+    "shorts_remade": "2026-11-29T13:29:00Z",
+    "publish_at": "2026-11-30T16:00:00Z"
   },
-  "social_keywords": "medication list · medicine safety · acetaminophen · prescription safety · emergency room",
-  "social_hashtags": [
-   "MedicationSafety",
-   "MedicineList",
-   "HealthTips",
-   "PatientSafety",
-   "HealthEducation"
-  ],
-  "replaced_ids": [
-   "mCs-ogZEI88"
-  ],
-  "remade_short_pages": [
-   "Doctors Already Know",
-   "Supplements Are Not Medicine"
-  ],
-  "shorts_remade": "2026-11-29T13:29:00Z",
-  "publish_at": "2026-11-30T16:00:00Z"
- },
- {
-  "date": "2026-11-30T08:11:40",
-  "topic": "How to read an over-the-counter medicine label",
-  "requested_topic": "How to read an over-the-counter medicine label",
-  "title": "Can You Take Two Cold Medicines Together?",
-  "style": "Explainer",
-  "script_file": "072-medicine-label-reading.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "GLZb1jevUvY",
-  "short_youtube_id": "QXm-ynj7VJE",
-  "short2_youtube_id": "oh4-BgBmSZI",
-  "short3_youtube_id": "wI7Ijt9louU",
-  "preview": "previews/GLZb1jevUvY.mp4",
-  "publish_at": "2026-12-01T16:00:00Z"
- },
- {
-  "date": "2026-12-01T09:17:52",
-  "topic": "Grapefruit and other foods that interact with medicines",
-  "requested_topic": "Grapefruit and other foods that interact with medicines",
-  "title": "Can You Drink Grapefruit Juice With Your Medicine?",
-  "style": "Warning Signs",
-  "script_file": "073-grapefruit-food-drug-interactions.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "5P0ecBHdFAI",
-  "short_youtube_id": "7Hor9LAWRO8",
-  "short2_youtube_id": "DcXxzXtmQxc",
-  "short3_youtube_id": "PK5OuB4LwOo",
-  "replaced_ids": [
-   "hvXG_3BEy_4"
-  ],
-  "pin_question": "Do you drink grapefruit juice or eat grapefruit with your morning pills? Did you know about this before today? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-11-30T08:11:40",
+    "topic": "How to read an over-the-counter medicine label",
+    "requested_topic": "How to read an over-the-counter medicine label",
+    "title": "Can You Take Two Cold Medicines Together?",
+    "style": "Explainer",
+    "script_file": "072-medicine-label-reading.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "GLZb1jevUvY",
+    "short_youtube_id": "QXm-ynj7VJE",
+    "short2_youtube_id": "oh4-BgBmSZI",
+    "short3_youtube_id": "wI7Ijt9louU",
+    "preview": "previews/GLZb1jevUvY.mp4",
+    "publish_at": "2026-12-01T16:00:00Z"
+  },
+  {
+    "date": "2026-12-01T09:17:52",
+    "topic": "Grapefruit and other foods that interact with medicines",
+    "requested_topic": "Grapefruit and other foods that interact with medicines",
     "title": "Can You Drink Grapefruit Juice With Your Medicine?",
-    "thumbnail_text": "HOURS APART?",
-    "thumbnail_highlight": "HOURS"
-   },
-   {
-    "title": "Grapefruit and Medicine: What You Need to Know",
-    "thumbnail_text": "ASK FIRST",
-    "thumbnail_highlight": "FIRST"
-   },
-   {
-    "title": "Which Foods Clash With Your Medicine?",
-    "thumbnail_text": "GRAPEFRUIT?",
-    "thumbnail_highlight": "GRAPEFRUIT"
-   },
-   {
-    "title": "Is Grapefruit Safe With Statins?",
-    "thumbnail_text": "NOT ALWAYS",
-    "thumbnail_highlight": "ALWAYS"
-   },
-   {
-    "title": "The Breakfast Fruit That Can Clash With Your Medicine",
-    "thumbnail_text": "ONE GLASS",
-    "thumbnail_highlight": "GLASS"
-   }
-  ],
-  "chosen": {
-   "title": "Can You Drink Grapefruit Juice With Your Medicine?",
-   "thumbnail_text": "HOURS APART?",
-   "thumbnail_highlight": "HOURS"
+    "style": "Warning Signs",
+    "script_file": "073-grapefruit-food-drug-interactions.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "5P0ecBHdFAI",
+    "short_youtube_id": "7Hor9LAWRO8",
+    "short2_youtube_id": "DcXxzXtmQxc",
+    "short3_youtube_id": "PK5OuB4LwOo",
+    "replaced_ids": [
+      "hvXG_3BEy_4"
+    ],
+    "pin_question": "Do you drink grapefruit juice or eat grapefruit with your morning pills? Did you know about this before today? Share below.",
+    "packages": [
+      {
+        "title": "Can You Drink Grapefruit Juice With Your Medicine?",
+        "thumbnail_text": "HOURS APART?",
+        "thumbnail_highlight": "HOURS"
+      },
+      {
+        "title": "Grapefruit and Medicine: What You Need to Know",
+        "thumbnail_text": "ASK FIRST",
+        "thumbnail_highlight": "FIRST"
+      },
+      {
+        "title": "Which Foods Clash With Your Medicine?",
+        "thumbnail_text": "GRAPEFRUIT?",
+        "thumbnail_highlight": "GRAPEFRUIT"
+      },
+      {
+        "title": "Is Grapefruit Safe With Statins?",
+        "thumbnail_text": "NOT ALWAYS",
+        "thumbnail_highlight": "ALWAYS"
+      },
+      {
+        "title": "The Breakfast Fruit That Can Clash With Your Medicine",
+        "thumbnail_text": "ONE GLASS",
+        "thumbnail_highlight": "GLASS"
+      }
+    ],
+    "chosen": {
+      "title": "Can You Drink Grapefruit Juice With Your Medicine?",
+      "thumbnail_text": "HOURS APART?",
+      "thumbnail_highlight": "HOURS"
+    },
+    "social_keywords": "grapefruit and medicine · drug interactions · statins · warfarin · medication safety",
+    "social_hashtags": [
+      "MedicationSafety",
+      "DrugInteractions",
+      "Grapefruit",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-12-02T16:00:00Z"
   },
-  "social_keywords": "grapefruit and medicine · drug interactions · statins · warfarin · medication safety",
-  "social_hashtags": [
-   "MedicationSafety",
-   "DrugInteractions",
-   "Grapefruit",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-12-02T16:00:00Z"
- },
- {
-  "date": "2026-12-02T11:32:09",
-  "topic": "Storing and disposing of medicines safely: myths vs facts",
-  "requested_topic": "Storing and disposing of medicines safely: myths vs facts",
-  "title": "Where Should You Store Your Medicines?",
-  "style": "Myth vs Fact",
-  "script_file": "075-medicine-storage-disposal.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "JWQ34YYhz_Q",
-  "short_youtube_id": "GDgSQN7Grz8",
-  "short2_youtube_id": "A2LtLNBiBP0",
-  "short3_youtube_id": "L8D8EboRnEM",
-  "preview": "previews/JWQ34YYhz_Q.mp4",
-  "pin_question": "Where do you keep your medicines at home right now, and would you change it after this video? Share below.",
-  "packages": [
-   {
-    "title": "Is Your Bathroom the Wrong Place for Pills?",
-    "thumbnail_text": "HEAT DAMAGE",
-    "thumbnail_highlight": "HEAT"
-   },
-   {
+  {
+    "date": "2026-12-02T11:32:09",
+    "topic": "Storing and disposing of medicines safely: myths vs facts",
+    "requested_topic": "Storing and disposing of medicines safely: myths vs facts",
     "title": "Where Should You Store Your Medicines?",
-    "thumbnail_text": "NOT HERE",
-    "thumbnail_highlight": "NOT"
-   },
-   {
-    "title": "How to Throw Away Old Medicines Safely",
-    "thumbnail_text": "NO FLUSHING",
-    "thumbnail_highlight": "FLUSHING"
-   },
-   {
-    "title": "Are Child-Resistant Caps Really Child-Proof?",
-    "thumbnail_text": "NOT QUITE",
-    "thumbnail_highlight": "QUITE"
-   },
-   {
-    "title": "Your Medicine Cabinet Is the Wrong Place for Pills",
-    "thumbnail_text": "MOVE THEM",
-    "thumbnail_highlight": "MOVE"
-   }
-  ],
-  "chosen": {
-   "title": "Where Should You Store Your Medicines?",
-   "thumbnail_text": "NOT HERE",
-   "thumbnail_highlight": "NOT"
+    "style": "Myth vs Fact",
+    "script_file": "075-medicine-storage-disposal.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "JWQ34YYhz_Q",
+    "short_youtube_id": "GDgSQN7Grz8",
+    "short2_youtube_id": "A2LtLNBiBP0",
+    "short3_youtube_id": "L8D8EboRnEM",
+    "preview": "previews/JWQ34YYhz_Q.mp4",
+    "pin_question": "Where do you keep your medicines at home right now, and would you change it after this video? Share below.",
+    "packages": [
+      {
+        "title": "Is Your Bathroom the Wrong Place for Pills?",
+        "thumbnail_text": "HEAT DAMAGE",
+        "thumbnail_highlight": "HEAT"
+      },
+      {
+        "title": "Where Should You Store Your Medicines?",
+        "thumbnail_text": "NOT HERE",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "How to Throw Away Old Medicines Safely",
+        "thumbnail_text": "NO FLUSHING",
+        "thumbnail_highlight": "FLUSHING"
+      },
+      {
+        "title": "Are Child-Resistant Caps Really Child-Proof?",
+        "thumbnail_text": "NOT QUITE",
+        "thumbnail_highlight": "QUITE"
+      },
+      {
+        "title": "Your Medicine Cabinet Is the Wrong Place for Pills",
+        "thumbnail_text": "MOVE THEM",
+        "thumbnail_highlight": "MOVE"
+      }
+    ],
+    "chosen": {
+      "title": "Where Should You Store Your Medicines?",
+      "thumbnail_text": "NOT HERE",
+      "thumbnail_highlight": "NOT"
+    },
+    "social_keywords": "store medicine safely · medicine cabinet · expired medicine · dispose of medicine · child safety",
+    "social_hashtags": [
+      "MedicationSafety",
+      "MedicineCabinet",
+      "SafeDisposal",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-12-03T16:00:00Z"
   },
-  "social_keywords": "store medicine safely · medicine cabinet · expired medicine · dispose of medicine · child safety",
-  "social_hashtags": [
-   "MedicationSafety",
-   "MedicineCabinet",
-   "SafeDisposal",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-12-03T16:00:00Z"
- },
- {
-  "date": "2026-12-03T04:34:59",
-  "topic": "Sunscreen and skin cancer: myths vs facts",
-  "requested_topic": "Sunscreen and skin cancer: myths vs facts",
-  "title": "Do You Need Sunscreen on a Cloudy Day?",
-  "style": "Myth vs Fact",
-  "script_file": "035-sunscreen-skin-cancer-myths.yaml",
-  "series": "Healthy Habits",
-  "episode": 2,
-  "awaiting_approval": false,
-  "youtube_id": "cwDjFgqoWKM",
-  "replaced_ids": [
-   "cx2ENIMFfL8",
-   "WmfuXA-I8zo",
-   "hTENQQ5F-9k"
-  ],
-  "short_youtube_id": "usxiYzf7yzI",
-  "shorts_remade": "2026-12-03T14:50:34Z",
-  "held_short2_youtube_id": "lIHz_RUVmbc",
-  "short3_youtube_id": "Xx55cVnBG_c",
-  "remade_short_pages": [
-   "A Little Sunscreen Is Enough",
-   "Once a Day Is Enough"
-  ],
-  "pin_question": "What is the one sunscreen mistake you think you used to make before today? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-12-03T04:34:59",
+    "topic": "Sunscreen and skin cancer: myths vs facts",
+    "requested_topic": "Sunscreen and skin cancer: myths vs facts",
     "title": "Do You Need Sunscreen on a Cloudy Day?",
-    "thumbnail_text": "UV GETS THROUGH",
-    "thumbnail_highlight": "UV"
-   },
-   {
-    "title": "7 Sunscreen Myths That Raise Your Skin Cancer Risk",
-    "thumbnail_text": "WRONG ABOUT SPF?",
-    "thumbnail_highlight": "WRONG"
-   },
-   {
-    "title": "Can Darker Skin Get Skin Cancer?",
-    "thumbnail_text": "YES IT CAN",
-    "thumbnail_highlight": "YES"
-   },
-   {
-    "title": "How Often Should You Reapply Sunscreen?",
-    "thumbnail_text": "EVERY 2 HOURS",
-    "thumbnail_highlight": "HOURS"
-   },
-   {
-    "title": "Sunscreen Myths That Put Your Skin at Risk",
-    "thumbnail_text": "ABCDE CHECK",
-    "thumbnail_highlight": "ABCDE"
-   }
-  ],
-  "chosen": {
-   "title": "Do You Need Sunscreen on a Cloudy Day?",
-   "thumbnail_text": "UV GETS THROUGH",
-   "thumbnail_highlight": "UV"
+    "style": "Myth vs Fact",
+    "script_file": "035-sunscreen-skin-cancer-myths.yaml",
+    "series": "Healthy Habits",
+    "episode": 2,
+    "awaiting_approval": false,
+    "youtube_id": "cwDjFgqoWKM",
+    "replaced_ids": [
+      "cx2ENIMFfL8",
+      "WmfuXA-I8zo",
+      "hTENQQ5F-9k"
+    ],
+    "short_youtube_id": "usxiYzf7yzI",
+    "shorts_remade": "2026-12-03T14:50:34Z",
+    "held_short2_youtube_id": "lIHz_RUVmbc",
+    "short3_youtube_id": "Xx55cVnBG_c",
+    "remade_short_pages": [
+      "A Little Sunscreen Is Enough",
+      "Once a Day Is Enough"
+    ],
+    "pin_question": "What is the one sunscreen mistake you think you used to make before today? Share below.",
+    "packages": [
+      {
+        "title": "Do You Need Sunscreen on a Cloudy Day?",
+        "thumbnail_text": "UV GETS THROUGH",
+        "thumbnail_highlight": "UV"
+      },
+      {
+        "title": "7 Sunscreen Myths That Raise Your Skin Cancer Risk",
+        "thumbnail_text": "WRONG ABOUT SPF?",
+        "thumbnail_highlight": "WRONG"
+      },
+      {
+        "title": "Can Darker Skin Get Skin Cancer?",
+        "thumbnail_text": "YES IT CAN",
+        "thumbnail_highlight": "YES"
+      },
+      {
+        "title": "How Often Should You Reapply Sunscreen?",
+        "thumbnail_text": "EVERY 2 HOURS",
+        "thumbnail_highlight": "HOURS"
+      },
+      {
+        "title": "Sunscreen Myths That Put Your Skin at Risk",
+        "thumbnail_text": "ABCDE CHECK",
+        "thumbnail_highlight": "ABCDE"
+      }
+    ],
+    "chosen": {
+      "title": "Do You Need Sunscreen on a Cloudy Day?",
+      "thumbnail_text": "UV GETS THROUGH",
+      "thumbnail_highlight": "UV"
+    },
+    "social_keywords": "sunscreen myths · skin cancer · cloudy day sunscreen · reapply sunscreen · melanoma",
+    "social_hashtags": [
+      "Sunscreen",
+      "SkinCancerAwareness",
+      "SunSafety",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-12-04T16:00:00Z"
   },
-  "social_keywords": "sunscreen myths · skin cancer · cloudy day sunscreen · reapply sunscreen · melanoma",
-  "social_hashtags": [
-   "Sunscreen",
-   "SkinCancerAwareness",
-   "SunSafety",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-12-04T16:00:00Z"
- },
- {
-  "date": "2026-12-04T07:47:27",
-  "topic": "COPD: symptoms, causes and how to breathe easier",
-  "requested_topic": "COPD: symptoms, causes and how to breathe easier",
-  "title": "Is a Daily Cough Normal for Smokers?",
-  "style": "Explainer",
-  "script_file": "038-copd-explained.yaml",
-  "awaiting_approval": false,
-  "youtube_id": "FRYmj5hvbhI",
-  "short_youtube_id": "M6aFhewVy2I",
-  "replaced_ids": [
-   "k76ozM3D0hI"
-  ],
-  "held_short2_youtube_id": "9n7io5N_Wwo",
-  "held_short3_youtube_id": "AXlB3cfvXJ8",
-  "short2_youtube_id": "McWwawBSWfs",
-  "short3_youtube_id": "V0hZrIBbA9c",
-  "remade_short_pages": [
-   "Just a Smoker's Cough",
-   "Too Late to Quit"
-  ],
-  "shorts_remade": "2026-12-05T09:47:16Z",
-  "pin_question": "Has anyone in your family had a cough that would not go away for weeks? What finally got it checked? Share below.",
-  "packages": [
-   {
+  {
+    "date": "2026-12-04T07:47:27",
+    "topic": "COPD: symptoms, causes and how to breathe easier",
+    "requested_topic": "COPD: symptoms, causes and how to breathe easier",
     "title": "Is a Daily Cough Normal for Smokers?",
-    "thumbnail_text": "EARLY COPD?",
-    "thumbnail_highlight": "EARLY"
-   },
-   {
-    "title": "COPD: Early Signs You Shouldn't Ignore",
-    "thumbnail_text": "CHECK YOUR LUNGS",
-    "thumbnail_highlight": "LUNGS"
-   },
-   {
-    "title": "Can You Have COPD and Not Know It?",
-    "thumbnail_text": "MILLIONS UNAWARE",
-    "thumbnail_highlight": "MILLIONS"
-   },
-   {
-    "title": "Is Quitting Smoking Worth It With COPD?",
-    "thumbnail_text": "NEVER TOO LATE",
-    "thumbnail_highlight": "NEVER"
-   },
-   {
-    "title": "Smoker's Cough or COPD? Signs You Shouldn't Ignore",
-    "thumbnail_text": "BREATHING TEST",
-    "thumbnail_highlight": "TEST"
-   }
-  ],
-  "chosen": {
-   "title": "Is a Daily Cough Normal for Smokers?",
-   "thumbnail_text": "EARLY COPD?",
-   "thumbnail_highlight": "EARLY"
+    "style": "Explainer",
+    "script_file": "038-copd-explained.yaml",
+    "awaiting_approval": false,
+    "youtube_id": "FRYmj5hvbhI",
+    "short_youtube_id": "M6aFhewVy2I",
+    "replaced_ids": [
+      "k76ozM3D0hI"
+    ],
+    "held_short2_youtube_id": "9n7io5N_Wwo",
+    "held_short3_youtube_id": "AXlB3cfvXJ8",
+    "short2_youtube_id": "McWwawBSWfs",
+    "short3_youtube_id": "V0hZrIBbA9c",
+    "remade_short_pages": [
+      "Just a Smoker's Cough",
+      "Too Late to Quit"
+    ],
+    "shorts_remade": "2026-12-05T09:47:16Z",
+    "pin_question": "Has anyone in your family had a cough that would not go away for weeks? What finally got it checked? Share below.",
+    "packages": [
+      {
+        "title": "Is a Daily Cough Normal for Smokers?",
+        "thumbnail_text": "EARLY COPD?",
+        "thumbnail_highlight": "EARLY"
+      },
+      {
+        "title": "COPD: Early Signs You Shouldn't Ignore",
+        "thumbnail_text": "CHECK YOUR LUNGS",
+        "thumbnail_highlight": "LUNGS"
+      },
+      {
+        "title": "Can You Have COPD and Not Know It?",
+        "thumbnail_text": "MILLIONS UNAWARE",
+        "thumbnail_highlight": "MILLIONS"
+      },
+      {
+        "title": "Is Quitting Smoking Worth It With COPD?",
+        "thumbnail_text": "NEVER TOO LATE",
+        "thumbnail_highlight": "NEVER"
+      },
+      {
+        "title": "Smoker's Cough or COPD? Signs You Shouldn't Ignore",
+        "thumbnail_text": "BREATHING TEST",
+        "thumbnail_highlight": "TEST"
+      }
+    ],
+    "chosen": {
+      "title": "Is a Daily Cough Normal for Smokers?",
+      "thumbnail_text": "EARLY COPD?",
+      "thumbnail_highlight": "EARLY"
+    },
+    "social_keywords": "COPD · smoker's cough · emphysema · chronic bronchitis · breathing test",
+    "social_hashtags": [
+      "COPD",
+      "LungHealth",
+      "SmokersCough",
+      "HealthTips",
+      "HealthEducation"
+    ],
+    "publish_at": "2026-12-05T16:00:00Z"
   },
-  "social_keywords": "COPD · smoker's cough · emphysema · chronic bronchitis · breathing test",
-  "social_hashtags": [
-   "COPD",
-   "LungHealth",
-   "SmokersCough",
-   "HealthTips",
-   "HealthEducation"
-  ],
-  "publish_at": "2026-12-05T16:00:00Z"
- },
- {
-  "date": "2026-12-05T16:01:44",
-  "topic": "Gout: myths vs facts",
-  "requested_topic": "Gout: myths vs facts",
-  "title": "Gout Myths: Why Your Big Toe Is on Fire",
-  "style": "Myth vs Fact",
-  "script_file": "039-gout-myths.yaml",
-  "series": "Healthy Habits",
-  "episode": 3,
-  "planned_publish_at": "2026-12-06T16:00:00Z",
-  "awaiting_approval": true,
-  "youtube_id": "2BiNINE0SXc",
-  "short_youtube_id": "Ek_x3GglBNk",
-  "short3_youtube_id": "3KdBjeQfQSY",
-  "preview": "previews/2BiNINE0SXc.mp4",
-  "held_short2_youtube_id": "41G_gM-6rSo"
- }
+  {
+    "date": "2026-12-05T16:01:44",
+    "topic": "Gout: myths vs facts",
+    "requested_topic": "Gout: myths vs facts",
+    "title": "Gout Myths: Why Your Big Toe Is on Fire",
+    "style": "Myth vs Fact",
+    "script_file": "039-gout-myths.yaml",
+    "series": "Healthy Habits",
+    "episode": 3,
+    "planned_publish_at": "2026-12-06T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "2BiNINE0SXc",
+    "short_youtube_id": "Ek_x3GglBNk",
+    "short3_youtube_id": "3KdBjeQfQSY",
+    "preview": "previews/2BiNINE0SXc.mp4",
+    "held_short2_youtube_id": "41G_gM-6rSo"
+  }
 ]
