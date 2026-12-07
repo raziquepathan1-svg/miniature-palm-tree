@@ -151,7 +151,7 @@ plan:
     - layout: "myth_fact"
       heading: "Beer Flushes Out Stones"
       points: ["Drinking beer helps stones pass", "Alcohol dehydrates you"]
-      footage_query: "beer glass bar"
+      footage_query: "pitcher of water on kitchen counter"
       narration: >-
         Myth: drinking beer helps flush out kidney stones. Fact: beer makes you urinate more, but alcohol also dehydrates you,
         and beer contains purines that can raise uric acid, a stone ingredient. Water is the best drink for passing and
