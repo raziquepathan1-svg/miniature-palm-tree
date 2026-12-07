@@ -2813,7 +2813,7 @@
     "date": "2026-12-06T15:10:08",
     "topic": "Kidney stones: warning signs, when to go to the ER, and prevention",
     "requested_topic": "Kidney stones: warning signs, when to go to the ER, and prevention",
-    "title": "Kidney Stone Warning Signs: When It's an Emergency",
+    "title": "How Do You Know It's a Kidney Stone?",
     "style": "Warning Signs",
     "script_file": "040-kidney-stones-signs.yaml",
     "series": "Healthy Habits",
@@ -2831,6 +2831,47 @@
     "remade_short_pages": [
       "Beer Flushes Out Stones"
     ],
-    "shorts_remade": "2026-12-07T09:33:08Z"
+    "shorts_remade": "2026-12-07T09:33:08Z",
+    "pin_question": "Has anyone in your family had a kidney stone? What was the first sign they noticed? Share below.",
+    "packages": [
+      {
+        "title": "How Do You Know It's a Kidney Stone?",
+        "thumbnail_text": "FEVER MEANS ER",
+        "thumbnail_highlight": "FEVER"
+      },
+      {
+        "title": "Kidney Stone Pain: When Is It an Emergency?",
+        "thumbnail_text": "RED FLAGS",
+        "thumbnail_highlight": "RED"
+      },
+      {
+        "title": "Side Pain or Kidney Stone? What to Know",
+        "thumbnail_text": "NOT A MUSCLE",
+        "thumbnail_highlight": "MUSCLE"
+      },
+      {
+        "title": "Does Beer Really Flush Out Kidney Stones?",
+        "thumbnail_text": "WATER WINS",
+        "thumbnail_highlight": "WATER"
+      },
+      {
+        "title": "Kidney Stone Warning Signs You Shouldn't Ignore",
+        "thumbnail_text": "CHECK YOUR URINE",
+        "thumbnail_highlight": "URINE"
+      }
+    ],
+    "chosen": {
+      "title": "How Do You Know It's a Kidney Stone?",
+      "thumbnail_text": "FEVER MEANS ER",
+      "thumbnail_highlight": "FEVER"
+    },
+    "social_keywords": "kidney stones · side pain · blood in urine · kidney stone symptoms",
+    "social_hashtags": [
+      "KidneyStones",
+      "KidneyHealth",
+      "FlankPain",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
