@@ -2818,8 +2818,7 @@
     "script_file": "040-kidney-stones-signs.yaml",
     "series": "Healthy Habits",
     "episode": 4,
-    "planned_publish_at": "2026-12-07T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "x4ac31pxcDM",
     "short_youtube_id": "YMbUF2K3BME",
     "short2_youtube_id": "t3L8A2zHnEU",
@@ -2872,6 +2871,7 @@
       "FlankPain",
       "HealthTips",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-07T16:00:00Z"
   }
 ]
