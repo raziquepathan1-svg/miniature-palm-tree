@@ -2985,5 +2985,68 @@
       "HealthEducation"
     ],
     "done": true
+  },
+  {
+    "youtube_id": "x4ac31pxcDM",
+    "title": "How Do You Know It's a Kidney Stone?",
+    "description_top": "How do you know it's a kidney stone? Severe pain in the side or back that comes in waves, pink or brown urine, and pain when you pee are common signs, and fever with pain means go to the ER.\nKidney stone symptoms, who is at risk, other conditions that look similar, beer and calcium myths, and when to call 911, based on CDC, NIDDK and Mayo Clinic guidance.",
+    "pin_question": "Has anyone in your family had a kidney stone? What was the first sign they noticed? Share below.",
+    "packages": [
+      {
+        "title": "How Do You Know It's a Kidney Stone?",
+        "thumbnail_text": "FEVER MEANS ER",
+        "thumbnail_highlight": "FEVER"
+      },
+      {
+        "title": "Kidney Stone Pain: When Is It an Emergency?",
+        "thumbnail_text": "RED FLAGS",
+        "thumbnail_highlight": "RED"
+      },
+      {
+        "title": "Side Pain or Kidney Stone? What to Know",
+        "thumbnail_text": "NOT A MUSCLE",
+        "thumbnail_highlight": "MUSCLE"
+      },
+      {
+        "title": "Does Beer Really Flush Out Kidney Stones?",
+        "thumbnail_text": "WATER WINS",
+        "thumbnail_highlight": "WATER"
+      },
+      {
+        "title": "Kidney Stone Warning Signs You Shouldn't Ignore",
+        "thumbnail_text": "CHECK YOUR URINE",
+        "thumbnail_highlight": "URINE"
+      }
+    ],
+    "chosen": {
+      "title": "How Do You Know It's a Kidney Stone?",
+      "thumbnail_text": "FEVER MEANS ER",
+      "thumbnail_highlight": "FEVER"
+    },
+    "tags": [
+      "kidney stones",
+      "kidney stone symptoms",
+      "kidney stone pain",
+      "signs of kidney stones",
+      "kidney stone vs back pain",
+      "kidney stone emergency",
+      "fever and kidney stone",
+      "does beer flush kidney stones",
+      "calcium and kidney stones",
+      "kidney stone causes",
+      "blood in urine",
+      "flank pain",
+      "how to pass a kidney stone",
+      "kidney stone prevention",
+      "health education"
+    ],
+    "social_keywords": "kidney stones · side pain · blood in urine · kidney stone symptoms",
+    "social_hashtags": [
+      "KidneyStones",
+      "KidneyHealth",
+      "FlankPain",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
