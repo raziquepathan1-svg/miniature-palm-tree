@@ -1,33 +1,33 @@
 FACEBOOK PAGE
   Health Support Studio: followers=0 likes=0
   date        plays   reach   reactions  comments  shares  caption
+  2026-12-07     n/a     n/a        n/a       n/a     n/a  "Gout isn't just about diet. Here is what"
+  2026-12-06     n/a     n/a        n/a       n/a     n/a  "A cough that never goes away isn't norma"
+  2026-12-05     n/a     n/a        n/a       n/a     n/a  'Most people use only half the sunscreen '
+  2026-12-03     n/a     n/a        n/a       n/a     n/a  'Where do you keep your medicines? The ba'
+  2026-12-02     n/a     n/a        n/a       n/a     n/a  'Do you drink grapefruit juice with your '
+  2026-12-02     n/a     n/a        n/a       n/a     n/a  'Natural Means Safe? Most people get this'
+  2026-12-01     n/a     n/a        n/a       n/a     n/a  'Could you name every medicine you take i'
+  2026-12-01     n/a     n/a        n/a       n/a     n/a  'Supplements Are Not Medicine? Most peopl'
   2026-11-30     n/a     n/a        n/a       n/a     n/a  "Most people with kidney disease don't kn"
   2026-11-29     n/a     n/a        n/a       n/a     n/a  'Chronic kidney disease: Dialysis Is Inev'
   2026-11-29     n/a     n/a        n/a       n/a     n/a  'Sitting by a sunny window all day? Here '
   2026-11-28     n/a     n/a        n/a       n/a     n/a  'Vitamin D: Everyone Needs a Test? Most p'
-  2026-11-28     n/a     n/a        n/a       n/a     n/a  'Do you rinse raw chicken before cooking?'
-  2026-11-26     n/a     n/a        n/a       n/a     n/a  'Heart Failure Means the End? Most people'
-  2026-11-25     n/a     n/a        n/a       n/a     n/a  'Insomnia: Catch Up on Weekends? Most peo'
-  2026-11-22     n/a     n/a        n/a       n/a     n/a  'Constipation: Laxatives Are Always Addic'
-  2026-11-20     n/a     n/a        n/a       n/a     n/a  'Low back pain: You Need an X-Ray or MRI?'
-  2026-11-19     n/a     n/a        n/a       n/a     n/a  'Think you would know if you had diabetes'
-  2026-11-19     n/a     n/a        n/a       n/a     n/a  'Shaky and sweaty with diabetes? Here is '
-  2026-11-18     n/a     n/a        n/a       n/a     n/a  'Low blood sugar: Only Insulin Users Get '
 INSTAGRAM
-  @healthsupportstudio1: followers=12 posts=57
+  @healthsupportstudio1: followers=13 posts=62
   date        views   reach   likes  comments  shares  caption
+  2026-12-07     n/a     n/a      1         0     n/a  "Gout isn't just about diet. Here is what"
+  2026-12-05     n/a     n/a      2         0     n/a  'Most people use only half the sunscreen '
+  2026-12-03     n/a     n/a      1         0     n/a  'Where do you keep your medicines? The ba'
+  2026-12-02     n/a     n/a      0         0     n/a  'Do you drink grapefruit juice with your '
+  2026-12-01     n/a     n/a      0         0     n/a  'Supplements Are Not Medicine? Most peopl'
   2026-11-30     n/a     n/a      2         0     n/a  "Most people with kidney disease don't kn"
-  2026-11-29     n/a     n/a      1         0     n/a  'Chronic kidney disease: Dialysis Is Inev'
+  2026-11-29     n/a     n/a      2         0     n/a  'Chronic kidney disease: Dialysis Is Inev'
   2026-11-28     n/a     n/a      0         0     n/a  'Vitamin D: Everyone Needs a Test? Most p'
   2026-11-26     n/a     n/a      1         0     n/a  'Heart Failure Means the End? Most people'
   2026-11-25     n/a     n/a      0         0     n/a  'Insomnia: Catch Up on Weekends? Most peo'
   2026-11-22     n/a     n/a      0         0     n/a  'Constipation: Laxatives Are Always Addic'
   2026-11-20     n/a     n/a      1         0     n/a  'Low back pain: You Need an X-Ray or MRI?'
-  2026-11-19     n/a     n/a      2         0     n/a  'Think you would know if you had diabetes'
-  2026-11-19     n/a     n/a      0         0     n/a  'Shaky and sweaty with diabetes? Here is '
-  2026-11-18     n/a     n/a      1         0     n/a  'Low blood sugar: Only Insulin Users Get '
-  2026-11-17     n/a     n/a      2         1     n/a  'Does the Flu Shot Cause Flu? Most people'
-  2026-11-17     n/a     n/a      1         1     n/a  'Waking up exhausted? It may be sleep apn'
 NOT AVAILABLE FROM META (first error per metric)
   blue_reels_play_count: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
   post_impressions_unique: (#100) The value must be a valid insights metric
