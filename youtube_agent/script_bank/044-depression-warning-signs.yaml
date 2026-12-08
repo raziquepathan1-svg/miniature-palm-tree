@@ -266,7 +266,7 @@ plan:
     - layout: "outro"
       heading: "Remember"
       points: ["It is not weakness", "Help works", "Call or text 988"]
-      footage_query: "family hugging"
+      footage_query: "family walking in park"
       narration: >-
         Remember: depression is not weakness, treatment works, and you can call or text nine eight eight any time. Share this
         with someone who might need to hear it today. This video is for education only, not medical advice. Like and subscribe
@@ -293,6 +293,6 @@ plan:
     - layout: "outro"
       heading: "Full Video"
       points: ["On YouTube"]
-      footage_query: "family hugging"
+      footage_query: "family walking in park"
       narration: >-
         Learn all the signs in our full video, on the Health Support Studio YouTube channel.
