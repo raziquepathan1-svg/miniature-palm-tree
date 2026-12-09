@@ -2878,7 +2878,7 @@
     "date": "2026-12-07T17:14:59",
     "topic": "Depression: warning signs and how to get help",
     "requested_topic": "Depression: warning signs and how to get help",
-    "title": "Signs of Depression Most People Miss",
+    "title": "Is It Depression or Just a Bad Week?",
     "style": "Warning Signs",
     "script_file": "044-depression-warning-signs.yaml",
     "series": "Healthy Habits",
@@ -2894,6 +2894,47 @@
     "held_short1_youtube_id": "Zt4MaA5CgpI",
     "short_youtube_id": "ASD8zMKwTr4",
     "remade_short_pages": [],
-    "shorts_remade": "2026-12-08T09:17:42Z"
+    "shorts_remade": "2026-12-08T09:17:42Z",
+    "pin_question": "What helped you or someone you know take the first step toward talking about how they felt? Share below.",
+    "packages": [
+      {
+        "title": "Is It Depression or Just a Bad Week?",
+        "thumbnail_text": "2 WEEKS",
+        "thumbnail_highlight": "2"
+      },
+      {
+        "title": "Signs of Depression Most People Miss",
+        "thumbnail_text": "NOT JUST SAD",
+        "thumbnail_highlight": "SAD"
+      },
+      {
+        "title": "How Do You Know If You're Depressed?",
+        "thumbnail_text": "CHECK THESE 6",
+        "thumbnail_highlight": "6"
+      },
+      {
+        "title": "Depression Is Not a Choice: Know the Signs",
+        "thumbnail_text": "YOU'RE NOT ALONE",
+        "thumbnail_highlight": "ALONE"
+      },
+      {
+        "title": "Can You Tell When Someone Is Depressed?",
+        "thumbnail_text": "WATCH FOR THIS",
+        "thumbnail_highlight": "WATCH"
+      }
+    ],
+    "chosen": {
+      "title": "Is It Depression or Just a Bad Week?",
+      "thumbnail_text": "2 WEEKS",
+      "thumbnail_highlight": "2"
+    },
+    "social_keywords": "depression · signs of depression · low mood · mental health · 988",
+    "social_hashtags": [
+      "Depression",
+      "MentalHealth",
+      "988Lifeline",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
