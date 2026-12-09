@@ -2936,5 +2936,22 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-09T16:00:00Z"
+  },
+  {
+    "date": "2026-12-09T14:53:14",
+    "topic": "Lyme disease and ticks: warning signs and prevention",
+    "requested_topic": "Lyme disease and ticks: warning signs and prevention",
+    "title": "Lyme Disease Warning Signs (and How to Remove a Tick)",
+    "style": "Warning Signs",
+    "script_file": "066-lyme-disease-ticks.yaml",
+    "series": "Infections Explained",
+    "episode": 1,
+    "planned_publish_at": "2026-12-10T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "LSEwaT2ry6g",
+    "short_youtube_id": "rDX3gNkIs3Y",
+    "short2_youtube_id": "Ypwyr00wz-c",
+    "short3_youtube_id": "doY35VSALkw",
+    "preview": "previews/LSEwaT2ry6g.mp4"
   }
 ]
