@@ -1336,7 +1336,8 @@
     "text": "NOT JUST SAD",
     "highlight": "SAD",
     "style": "Explainer",
-    "photo_query": "sad man sitting window"
+    "photo_query": "sad man sitting window",
+    "done": true
   },
   {
     "youtube_id": "ASD8zMKwTr4",
@@ -1346,7 +1347,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/clock.png",
     "vertical": true,
     "variant": 0,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "K7DibYvBHLU",
@@ -1356,7 +1358,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/pills.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "9cWW5tteAdE",
@@ -1366,6 +1369,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/phone_call.png",
     "vertical": true,
     "variant": 2,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
