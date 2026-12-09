@@ -1330,5 +1330,42 @@
     "variant": 2,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "R6y3EdZva78",
+    "text": "NOT JUST SAD",
+    "highlight": "SAD",
+    "style": "Explainer",
+    "photo_query": "sad man sitting window"
+  },
+  {
+    "youtube_id": "ASD8zMKwTr4",
+    "text": "TWO WEEKS?",
+    "highlight": "TWO",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/clock.png",
+    "vertical": true,
+    "variant": 0,
+    "scene": true
+  },
+  {
+    "youtube_id": "K7DibYvBHLU",
+    "text": "IT GETS BETTER",
+    "highlight": "BETTER",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/pills.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "9cWW5tteAdE",
+    "text": "JUST ASK",
+    "highlight": "ASK",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/phone_call.png",
+    "vertical": true,
+    "variant": 2,
+    "scene": true
   }
 ]
