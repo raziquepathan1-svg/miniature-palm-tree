@@ -50,7 +50,7 @@ plan:
     - layout: "bullets"
       heading: "How Long Before It Spreads?"
       points: ["Usually 36 to 48 hours", "Quick removal lowers risk", "Check every day", "Ticks hide in warm spots"]
-      footage_query: "person checking skin"
+      footage_query: "clock timer close up"
       narration: >-
         Here is good news. In most cases, a tick must be attached for thirty six to forty eight hours or more before it can
         spread Lyme disease. That means finding and removing ticks quickly, with daily tick checks, can greatly lower your
@@ -83,7 +83,7 @@ plan:
     - layout: "myth_fact"
       heading: "No Rash Means No Lyme"
       points: ["You always get a bull's eye rash", "Many people have no rash"]
-      footage_query: "woman scratching arm"
+      footage_query: "tick on leaf"
       narration: >-
         Myth: if you do not have a bull's eye rash, you do not have Lyme disease. Fact: about one in four people with Lyme
         disease never notice a rash, and most rashes are not shaped like a bull's eye. Some appear in hidden places, like the
@@ -210,7 +210,7 @@ plan:
     - layout: "bullets"
       heading: "Do Tick Checks"
       points: ["Check your whole body", "Use a mirror", "Check children and pets", "Check gear and clothes"]
-      footage_query: "person checking skin"
+      footage_query: "tick on leaf"
       narration: >-
         After coming indoors from tick areas, check your whole body, using a hand held or full length mirror. Look under the
         arms, in and around the ears, inside the belly button, behind the knees, between the legs, around the waist, and in
