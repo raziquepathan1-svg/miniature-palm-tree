@@ -1377,7 +1377,8 @@
     "text": "CHECK DAILY",
     "highlight": "DAILY",
     "style": "Explainer",
-    "photo_query": "tick leaf macro"
+    "photo_query": "tick leaf macro",
+    "done": true
   },
   {
     "youtube_id": "rDX3gNkIs3Y",
@@ -1387,7 +1388,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/germ.png",
     "vertical": true,
     "variant": 0,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "E-SOk7F3fY0",
@@ -1397,7 +1399,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/clock.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "61UiAPVIaGY",
@@ -1407,6 +1410,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/thermometer.png",
     "vertical": true,
     "variant": 2,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
