@@ -2941,7 +2941,7 @@
     "date": "2026-12-09T14:53:14",
     "topic": "Lyme disease and ticks: warning signs and prevention",
     "requested_topic": "Lyme disease and ticks: warning signs and prevention",
-    "title": "Lyme Disease Warning Signs (and How to Remove a Tick)",
+    "title": "Tick Bite: When Should You Worry?",
     "style": "Warning Signs",
     "script_file": "066-lyme-disease-ticks.yaml",
     "series": "Infections Explained",
@@ -2962,6 +2962,47 @@
     ],
     "held_short2_youtube_id": "Ypwyr00wz-c",
     "short2_youtube_id": "E-SOk7F3fY0",
-    "short3_youtube_id": "61UiAPVIaGY"
+    "short3_youtube_id": "61UiAPVIaGY",
+    "pin_question": "Have you ever found a tick on yourself, your kids or a pet? What did you do first? Share below.",
+    "packages": [
+      {
+        "title": "Tick Bite: When Should You Worry?",
+        "thumbnail_text": "CHECK DAILY",
+        "thumbnail_highlight": "DAILY"
+      },
+      {
+        "title": "Can You Have Lyme Disease Without a Rash?",
+        "thumbnail_text": "ONE IN FOUR",
+        "thumbnail_highlight": "FOUR"
+      },
+      {
+        "title": "How Do You Remove a Tick the Right Way?",
+        "thumbnail_text": "NOT A MATCH",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "Lyme Disease: Early Signs After a Tick Bite",
+        "thumbnail_text": "NO BULL'S-EYE?",
+        "thumbnail_highlight": "BULL'S-EYE?"
+      },
+      {
+        "title": "Found a Tick? What to Do Right Away",
+        "thumbnail_text": "TWEEZERS ONLY",
+        "thumbnail_highlight": "TWEEZERS"
+      }
+    ],
+    "chosen": {
+      "title": "Tick Bite: When Should You Worry?",
+      "thumbnail_text": "CHECK DAILY",
+      "thumbnail_highlight": "DAILY"
+    },
+    "social_keywords": "Lyme disease · tick bite · remove a tick · bull's-eye rash · tick prevention",
+    "social_hashtags": [
+      "LymeDisease",
+      "TickBite",
+      "TickSeason",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
