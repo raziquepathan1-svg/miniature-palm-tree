@@ -3123,5 +3123,68 @@
     "youtube_id": "9cWW5tteAdE",
     "title": "Is It Okay to Talk About Depression? #Shorts",
     "done": true
+  },
+  {
+    "youtube_id": "LSEwaT2ry6g",
+    "title": "Tick Bite: When Should You Worry?",
+    "description_top": "Tick bite: when should you worry? Most ticks need to stay attached for 36 to 48 hours to spread Lyme disease, so check your skin daily and remove a tick fast with fine-tipped tweezers.\nLyme disease early signs (rash, fever, chills, headache), why many people have no bull's-eye rash, how to remove a tick the right way, and when to see a doctor, based on CDC and NIH guidance.",
+    "pin_question": "Have you ever found a tick on yourself, your kids or a pet? What did you do first? Share below.",
+    "packages": [
+      {
+        "title": "Tick Bite: When Should You Worry?",
+        "thumbnail_text": "CHECK DAILY",
+        "thumbnail_highlight": "DAILY"
+      },
+      {
+        "title": "Can You Have Lyme Disease Without a Rash?",
+        "thumbnail_text": "ONE IN FOUR",
+        "thumbnail_highlight": "FOUR"
+      },
+      {
+        "title": "How Do You Remove a Tick the Right Way?",
+        "thumbnail_text": "NOT A MATCH",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "Lyme Disease: Early Signs After a Tick Bite",
+        "thumbnail_text": "NO BULL'S-EYE?",
+        "thumbnail_highlight": "BULL'S-EYE?"
+      },
+      {
+        "title": "Found a Tick? What to Do Right Away",
+        "thumbnail_text": "TWEEZERS ONLY",
+        "thumbnail_highlight": "TWEEZERS"
+      }
+    ],
+    "chosen": {
+      "title": "Tick Bite: When Should You Worry?",
+      "thumbnail_text": "CHECK DAILY",
+      "thumbnail_highlight": "DAILY"
+    },
+    "tags": [
+      "lyme disease",
+      "tick bite",
+      "lyme disease symptoms",
+      "how to remove a tick",
+      "tick bite symptoms",
+      "bull's eye rash",
+      "lyme disease without rash",
+      "tick removal tweezers",
+      "tick prevention",
+      "deer tick",
+      "early signs of lyme disease",
+      "what to do after a tick bite",
+      "lyme disease treatment",
+      "tick check",
+      "health education"
+    ],
+    "social_keywords": "Lyme disease · tick bite · remove a tick · bull's-eye rash · tick prevention",
+    "social_hashtags": [
+      "LymeDisease",
+      "TickBite",
+      "TickSeason",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
