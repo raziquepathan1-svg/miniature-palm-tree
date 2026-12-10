@@ -1371,5 +1371,42 @@
     "variant": 2,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "LSEwaT2ry6g",
+    "text": "CHECK DAILY",
+    "highlight": "DAILY",
+    "style": "Explainer",
+    "photo_query": "tick leaf macro"
+  },
+  {
+    "youtube_id": "rDX3gNkIs3Y",
+    "text": "TWEEZERS ONLY",
+    "highlight": "ONLY",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/germ.png",
+    "vertical": true,
+    "variant": 0,
+    "scene": true
+  },
+  {
+    "youtube_id": "E-SOk7F3fY0",
+    "text": "STOP WAITING",
+    "highlight": "STOP",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/clock.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "61UiAPVIaGY",
+    "text": "FLU-LIKE SIGNS",
+    "highlight": "FLU-LIKE",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/thermometer.png",
+    "vertical": true,
+    "variant": 2,
+    "scene": true
   }
 ]
