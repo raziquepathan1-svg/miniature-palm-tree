@@ -3016,10 +3016,12 @@
     "episode": 2,
     "planned_publish_at": "2026-12-11T16:00:00Z",
     "awaiting_approval": true,
-    "youtube_id": "ewPDYnMzWNk",
+    "youtube_id": "qUaOThDiXZE",
     "short_youtube_id": "d4Ipf-JufN4",
     "short2_youtube_id": "rckGUOGwg8E",
     "short3_youtube_id": "bf-W4v5yo6Y",
-    "preview": "previews/ewPDYnMzWNk.mp4"
+    "replaced_ids": [
+      "ewPDYnMzWNk"
+    ]
   }
 ]
