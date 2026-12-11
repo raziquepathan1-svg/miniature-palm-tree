@@ -3187,5 +3187,68 @@
       "HealthEducation"
     ],
     "done": true
+  },
+  {
+    "youtube_id": "GzjkiVKAT3o",
+    "title": "Is Hepatitis C Curable?",
+    "description_top": "Is hepatitis C curable? Yes: today's treatment is usually one to three pills a day for 8 to 12 weeks and cures over 95 percent of people, but many never get tested because the virus can stay silent for years.\nHepatitis C myths and facts: you cannot catch it from hugs, anyone can have it, who should get tested (all adults once, and every pregnancy), cost and insurance, based on CDC and NIH guidance.",
+    "pin_question": "Did you know hepatitis C could be cured with a short course of pills? Has anyone you know ever been tested? Share below.",
+    "packages": [
+      {
+        "title": "Is Hepatitis C Curable?",
+        "thumbnail_text": "OVER 95%",
+        "thumbnail_highlight": "95%"
+      },
+      {
+        "title": "Hepatitis C Myths: Can You Catch It From Hugs?",
+        "thumbnail_text": "DAILY PILLS",
+        "thumbnail_highlight": "PILLS"
+      },
+      {
+        "title": "Hepatitis C: Who Should Get Tested?",
+        "thumbnail_text": "ALL ADULTS",
+        "thumbnail_highlight": "ADULTS"
+      },
+      {
+        "title": "Hepatitis C Symptoms: Why Most People Miss Them",
+        "thumbnail_text": "SILENT VIRUS",
+        "thumbnail_highlight": "SILENT"
+      },
+      {
+        "title": "Can You Have Hepatitis C and Not Know It?",
+        "thumbnail_text": "NO SYMPTOMS",
+        "thumbnail_highlight": "NO"
+      }
+    ],
+    "chosen": {
+      "title": "Is Hepatitis C Curable?",
+      "thumbnail_text": "OVER 95%",
+      "thumbnail_highlight": "95%"
+    },
+    "tags": [
+      "hepatitis c",
+      "hepatitis c cure",
+      "hepatitis c symptoms",
+      "hepatitis c myths",
+      "hepatitis c test",
+      "who should get tested for hepatitis c",
+      "can hepatitis c be cured",
+      "hepatitis c treatment",
+      "liver health",
+      "silent liver disease",
+      "hepatitis c transmission",
+      "hep c baby boomers",
+      "cirrhosis",
+      "liver damage",
+      "health education"
+    ],
+    "social_keywords": "hepatitis C · liver health · hepatitis C cure · get tested",
+    "social_hashtags": [
+      "HepatitisC",
+      "LiverHealth",
+      "GetTested",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]

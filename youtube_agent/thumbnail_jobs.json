@@ -1412,5 +1412,42 @@
     "variant": 2,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "GzjkiVKAT3o",
+    "text": "OVER 95%",
+    "highlight": "95%",
+    "style": "Explainer",
+    "photo_query": "blood test tube lab"
+  },
+  {
+    "youtube_id": "d4Ipf-JufN4",
+    "text": "CURE IN WEEKS",
+    "highlight": "CURE",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/pills.png",
+    "vertical": true,
+    "variant": 0,
+    "scene": true
+  },
+  {
+    "youtube_id": "rckGUOGwg8E",
+    "text": "12 WEEKS",
+    "highlight": "12",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/clock.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "bf-W4v5yo6Y",
+    "text": "ASK FOR HELP",
+    "highlight": "HELP",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/phone_call.png",
+    "vertical": true,
+    "variant": 2,
+    "scene": true
   }
 ]
