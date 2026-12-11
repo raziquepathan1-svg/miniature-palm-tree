@@ -3065,5 +3065,22 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-11T16:00:00Z"
+  },
+  {
+    "date": "2026-12-11T09:23:05",
+    "topic": "Norovirus (the stomach flu): symptoms, spread and when to get help",
+    "requested_topic": "Norovirus (the stomach flu): symptoms, spread and when to get help",
+    "title": "Stomach Flu (Norovirus): How Long It Lasts and When to Worry",
+    "style": "Top Questions",
+    "script_file": "086-norovirus-stomach-flu.yaml",
+    "series": "Infections Explained",
+    "episode": 3,
+    "planned_publish_at": "2026-12-12T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "WLwAxUVvctU",
+    "short_youtube_id": "kdoXuCDE5kM",
+    "short2_youtube_id": "8Gom4_tCkYI",
+    "short3_youtube_id": "HnvpZW0VWj4",
+    "preview": "previews/WLwAxUVvctU.mp4"
   }
 ]
