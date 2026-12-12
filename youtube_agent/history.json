@@ -3135,7 +3135,7 @@
     "date": "2026-12-12T10:26:48",
     "topic": "Strep throat: how to tell it from a regular sore throat, and why treatment matters",
     "requested_topic": "Strep throat: how to tell it from a regular sore throat, and why treatment matters",
-    "title": "Sore Throat or Strep? Signs You Need a Test",
+    "title": "Is It Strep Throat or Just a Cold?",
     "style": "Top Questions",
     "script_file": "087-strep-throat-questions.yaml",
     "series": "Infections Explained",
@@ -3146,6 +3146,47 @@
     "short_youtube_id": "ZO_Tckd5t_o",
     "short2_youtube_id": "5Iett7wbTnc",
     "short3_youtube_id": "HIgE6c7dJAo",
-    "preview": "previews/ZJYIdnYatSk.mp4"
+    "preview": "previews/ZJYIdnYatSk.mp4",
+    "pin_question": "Has your child ever had strep throat? What was the first sign you noticed? Share below.",
+    "packages": [
+      {
+        "title": "Is It Strep Throat or Just a Cold?",
+        "thumbnail_text": "NO COUGH?",
+        "thumbnail_highlight": "NO"
+      },
+      {
+        "title": "Do You Need Antibiotics for a Sore Throat?",
+        "thumbnail_text": "TEST FIRST",
+        "thumbnail_highlight": "TEST"
+      },
+      {
+        "title": "Strep Throat: When to Stop Antibiotics?",
+        "thumbnail_text": "EVERY DOSE",
+        "thumbnail_highlight": "EVERY"
+      },
+      {
+        "title": "How Long Are You Contagious With Strep?",
+        "thumbnail_text": "24 HOURS",
+        "thumbnail_highlight": "24"
+      },
+      {
+        "title": "Sore Throat or Strep? Signs You Need a Test",
+        "thumbnail_text": "SWAB TEST",
+        "thumbnail_highlight": "SWAB"
+      }
+    ],
+    "chosen": {
+      "title": "Is It Strep Throat or Just a Cold?",
+      "thumbnail_text": "NO COUGH?",
+      "thumbnail_highlight": "NO"
+    },
+    "social_keywords": "strep throat · sore throat · antibiotics · strep test",
+    "social_hashtags": [
+      "StrepThroat",
+      "SoreThroat",
+      "Antibiotics",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
