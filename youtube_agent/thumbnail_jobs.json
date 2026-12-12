@@ -1631,7 +1631,8 @@
     "text": "NO COUGH?",
     "highlight": "NO",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/ZJYIdnYatSk.jpg"
+    "image": "branding/health-support-studio/thumbs/ZJYIdnYatSk.jpg",
+    "done": true
   },
   {
     "youtube_id": "ZO_Tckd5t_o",
@@ -1640,6 +1641,7 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/ZJYIdnYatSk.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   }
 ]
