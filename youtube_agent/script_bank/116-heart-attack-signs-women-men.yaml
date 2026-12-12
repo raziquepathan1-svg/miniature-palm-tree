@@ -1,0 +1,171 @@
+queue_topic: "Heart attack warning signs in women and men, and what to do"
+style: "Warning Signs"
+sources:
+  - "CDC, Heart Attack Signs and Symptoms: https://www.cdc.gov/heart-disease/about/heart-attack.html"
+  - "American Heart Association, Heart Attack Symptoms in Women: https://www.heart.org/en/health-topics/heart-attack/warning-signs-of-a-heart-attack/heart-attack-symptoms-in-women"
+  - "NHLBI, Heart Attack: https://www.nhlbi.nih.gov/health/heart-attack"
+plan:
+  topic: "Heart attack warning signs in women and men, and what to do"
+  title: "Heart Attack Signs: Women Can Feel It Differently"
+  description: |-
+    Chest pain is the best known sign of a heart attack, but it is not the only one, and women are more likely to have other signs. Learn the warning signs in men and women, why you should call nine one one instead of driving, and what to do while you wait for help.
+
+    In this video:
+    • The classic warning signs
+    • Signs women are more likely to have
+    • Why to call nine one one and not drive
+    • What to do while you wait
+    • Myths that make people wait too long
+
+    #HeartAttack #HeartHealth #WomensHealth #HealthEducation
+  tags: ["heart attack signs", "heart attack symptoms in women", "heart attack symptoms in men", "silent heart attack", "signs of a heart attack", "chest pain", "jaw pain heart attack", "heart attack warning signs", "when to call 911 chest pain", "heart attack first aid", "women and heart disease", "health education"]
+  thumbnail_text: "NOT JUST CHEST PAIN"
+  thumbnail_highlight: "NOT"
+  thumbnail_photo_query: "woman tired holding chest"
+  playlist: "Heart & Blood Pressure"
+  scenes:
+    - layout: "title"
+      heading: "Heart Attack Signs"
+      points: ["It is not always crushing chest pain"]
+      footage_query: "woman resting hand on chest"
+      narration: >-
+        Most of us picture a heart attack as a man grabbing his chest and falling down. Real heart attacks are often quieter,
+        and women in particular can feel something very different. Knowing the signs can help you act fast, and acting
+        fast saves heart muscle and lives. Here is what to look for, and exactly what to do.
+    - layout: "big_number"
+      heading: "Every Minute Counts"
+      points: ["1 every 40 seconds", "someone in the US has a heart attack"]
+      footage_query: "ambulance driving at night"
+      narration: >-
+        According to the Centers for Disease Control and Prevention, someone in the United States has a heart attack about
+        every forty seconds. A heart attack happens when blood flow to part of the heart is blocked. The longer the block
+        lasts, the more heart muscle is damaged. That is why getting help quickly matters so much.
+    - layout: "warning"
+      heading: "The Classic Signs"
+      points: ["Chest pain, pressure or squeezing", "Pain in arm, back, neck or jaw", "Shortness of breath", "Cold sweat, nausea"]
+      footage_query: "man holding chest at home"
+      narration: >-
+        The most common sign for both men and women is chest pain or discomfort. It can feel like pressure, squeezing, or
+        fullness in the center of the chest, lasting more than a few minutes, or going away and coming back. Pain or
+        discomfort can also spread to one or both arms, the back, the neck, or the jaw. Shortness of breath, a cold sweat,
+        and feeling sick to your stomach are also common.
+    - layout: "warning"
+      heading: "Signs Women Often Have"
+      points: ["Unusual tiredness for days", "Nausea, vomiting, indigestion", "Pain in jaw, neck or upper back", "Shortness of breath, no chest pain"]
+      footage_query: "tired woman sitting on sofa"
+      narration: >-
+        Women can have chest pain too, but they are somewhat more likely to have other signs. These include unusual tiredness
+        that lasts days, nausea or vomiting, an upset stomach that feels like indigestion, pain in the jaw, neck, or upper
+        back, and shortness of breath, sometimes without any chest pain at all. Because these signs seem less serious,
+        many women wait too long.
+    - layout: "myth_fact"
+      heading: "Only Men Get Chest Pain?"
+      points: ["Heart attacks always mean chest pain", "Many people have other signs, or mild ones"]
+      footage_query: "doctor talking with patient"
+      narration: >-
+        Myth one: a heart attack always starts with crushing chest pain. Fact: some are mild, some have no chest pain at all,
+        and some come on slowly over hours. Women, older adults, and people with diabetes are more likely to have
+        less typical signs. If something feels very wrong, and you cannot explain it, take it seriously.
+    - layout: "bullets"
+      heading: "Why Not Drive Yourself?"
+      points: ["Paramedics start care on the way", "They can treat a dangerous heart rhythm", "The hospital gets ready for you", "Driving risks a crash"]
+      footage_query: "paramedics rolling stretcher"
+      narration: >-
+        If you think you or someone near you is having a heart attack, call nine one one. Do not drive yourself, and do not
+        let someone drive you if an ambulance can come. Paramedics start treatment on the way, they can treat a dangerous
+        heart rhythm, and they let the hospital get ready for you. Driving yourself risks a crash if you get worse.
+    - layout: "bullets"
+      heading: "While You Wait"
+      points: ["Call nine one one first", "Sit down and stay calm", "Follow the dispatcher's instructions", "Unlock the door if you can"]
+      footage_query: "person on phone calling emergency"
+      narration: >-
+        While you wait for help, sit down and try to stay calm. The emergency dispatcher may tell you to chew an aspirin,
+        if you are not allergic and your doctor has not told you to avoid it. Follow their instructions. If you can, unlock
+        the door and put on a light so the paramedics can reach you quickly. Do not take other medicines unless the
+        dispatcher tells you to.
+    - layout: "myth_fact"
+      heading: "Wait and See?"
+      points: ["It may pass, so wait and see", "Call at once, even if you are unsure"]
+      footage_query: "clock on wall close up"
+      narration: >-
+        Myth two: it might just be indigestion, so wait and see. Fact: waiting is the most dangerous choice. Many people
+        wait hours before calling. It is much better to call and find out it was something else than to wait and lose
+        heart muscle. Emergency teams would always rather you call too early than too late.
+    - layout: "bullets"
+      heading: "Who Is at Higher Risk"
+      points: ["High blood pressure or cholesterol", "Diabetes", "Smoking", "Family history, older age"]
+      footage_query: "doctor checking blood pressure"
+      narration: >-
+        Some things raise your chance of a heart attack. These include high blood pressure, high cholesterol, diabetes,
+        smoking, being overweight, not being active, and a family history of early heart disease. The risk goes up with age
+        for both men and women. But a heart attack can happen at any age, even to people who feel healthy.
+    - layout: "bullets"
+      heading: "Lower Your Risk"
+      points: ["Do not smoke", "Know your blood pressure and cholesterol", "Move for 30 minutes most days", "Take prescribed medicines"]
+      footage_query: "couple walking in park"
+      narration: >-
+        You can lower your risk. Do not smoke, and ask for help to quit. Know your blood pressure and cholesterol numbers.
+        Be active for about thirty minutes on most days, and eat plenty of vegetables, fruit, and whole grains. If your doctor
+        prescribes medicines for blood pressure, cholesterol, or diabetes, take them as directed every day.
+    - layout: "warning"
+      heading: "After a Heart Attack"
+      points: ["Cardiac rehab helps recovery", "Take every medicine as prescribed", "Know the signs of another one", "Ask about depression and stress"]
+      footage_query: "doctor talking with older patient"
+      narration: >-
+        If you have had a heart attack, a program called cardiac rehabilitation can help you recover, with supervised
+        exercise and education. Take your medicines exactly as prescribed, and do not stop them on your own. Know the
+        signs of another heart attack. It is also normal to feel worried or low afterward, so tell your doctor if you do.
+    - layout: "warning"
+      heading: "Call Nine One One If"
+      points: ["Chest pain over a few minutes", "Pain with breath trouble or sweating", "Sudden weakness with nausea", "Something feels very wrong"]
+      footage_query: "ambulance emergency lights"
+      narration: >-
+        Call nine one one right away for chest pain or pressure that lasts more than a few minutes, or comes and goes. Call
+        for chest discomfort with shortness of breath, a cold sweat, nausea, or pain spreading to the arm, back, neck, or
+        jaw. And call if you have sudden unexplained tiredness, or a strong feeling that something is very wrong.
+    - layout: "outro"
+      heading: "Remember"
+      points: ["Signs can be mild or different", "Call nine one one, do not drive", "Never wait and see"]
+      footage_query: "family walking together outdoors"
+      narration: >-
+        Remember: the signs can be mild or different, especially in women. Call nine one one, do not drive yourself, and
+        never wait and see. Share this with a woman you love. This video is for education only, not medical advice. Like
+        and subscribe to Health Support Studio for a new health video every day.
+  short_title: "Heart attack signs women miss #Shorts"
+  short_caption: "Heart attack signs can be different in women. Know them, and call 911. Educational only, not medical advice."
+  short_scenes:
+    - layout: "title"
+      heading: "Heart Attack Signs"
+      points: ["Not always chest pain"]
+      footage_query: "woman resting hand on chest"
+      narration: >-
+        A heart attack is not always crushing chest pain, especially in women.
+    - layout: "warning"
+      heading: "Watch for This"
+      points: ["Unusual tiredness", "Nausea or indigestion", "Jaw, neck or back pain"]
+      footage_query: "tired woman sitting on sofa"
+      narration: >-
+        Women often feel unusual tiredness, nausea, or indigestion, pain in the jaw, neck, or upper back, and shortness of
+        breath, sometimes with no chest pain. Any of these, with pressure in the chest, a cold sweat, or a feeling that
+        something is very wrong, is a reason to call nine one one. Do not drive yourself, and do not wait to see if it passes.
+    - layout: "outro"
+      heading: "Full Video"
+      points: ["On YouTube"]
+      footage_query: "family walking together outdoors"
+      narration: >-
+        Learn all the signs in our full video on the Health Support Studio channel.
+story:
+  open: >-
+    Imagine Carla, fifty eight. For two days she has felt very tired, and now her jaw aches and her stomach feels
+    upset. She thinks it is indigestion. By the end of this video, you will know why Carla should not wait, and what she
+    should do.
+  twist: >-
+    Remember Carla? Here is the twist. Heart attack signs in women can be tiredness, nausea, and jaw or back pain, with
+    no chest pain at all, and waiting is the most dangerous choice.
+  end: >-
+    So what should Carla do? Call nine one one, not drive herself, sit down, follow the dispatcher's instructions, and let
+    the paramedics start care on the way to the hospital.
+  short_cliff: >-
+    Carla has had jaw pain and unusual tiredness for two days, and no chest pain. Could it be her heart?
+  reel_answer: >-
+    The answer: yes. In women, a heart attack can show up as tiredness, nausea, or jaw pain with no chest pain, so call nine one one.
