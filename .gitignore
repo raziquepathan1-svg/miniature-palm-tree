@@ -4,3 +4,4 @@ __pycache__/
 youtube_agent/output/
 youtube_agent/client_secret.json
 youtube_agent/youtube_token.json
+youtube_agent/explainer/ecg/_bridge.*
