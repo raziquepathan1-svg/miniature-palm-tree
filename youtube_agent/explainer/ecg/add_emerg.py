@@ -1,0 +1,81 @@
+"""Add BLS (Tue 15 Dec 2026) or ACLS (Wed 16 Dec 2026), 2025 AHA Guidelines: full video 3:30 PM + 2 story Shorts (12 PM + 9 PM IST).
+
+    python3 add_emerg.py bls|acls OUTDIR      (OUTDIR holds final_<id>.mp4, <id>_short1.mp4, <id>_short2.mp4 + <id>_thumb.jpg)
+"""
+import datetime as dt, json, shutil, sys, wave
+from pathlib import Path
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[2] / "explainer_queue"
+EID, OUT = sys.argv[1], Path(sys.argv[2])
+FOOT_TAIL = """⚠️ Educational content only, not medical advice, and not a substitute for a hands-on certified course. In an emergency, call 911 or your local emergency number."""
+CFG = {
+ "bls": dict(
+    day=dt.date(2026, 12, 15),
+    title="How to Do CPR Right: BLS Step by Step (AHA 2025)",
+    key="How to do CPR • BLS step by step 2025 AHA • Infant CPR and choking",
+    about=("How to do CPR and Basic Life Support (BLS), step by step, following the 2025 American Heart Association Guidelines. Why CPR works (your hands pump blood "
+           "from the heart to the brain), the chain of survival, checking the scene and responsiveness, calling 911 and getting the AED, checking breathing and the carotid pulse "
+           "(5 to 10 seconds; gasping is not normal breathing), hand position on the lower half of the breastbone, compression rate 100 to 120 per minute and depth at least "
+           "2 inches (5 cm) but not more than 2.4 inches (6 cm), full recoil, pauses under 10 seconds, 30:2 breaths, hands-only CPR, rescue breathing (1 breath every 6 seconds) "
+           "and naloxone for opioid overdose, AED pad placement and special cases, safe shocks, switching rescuers every 2 minutes and the 5 most common CPR mistakes. "
+           "Then child CPR (about 2 inches, 30:2 or 15:2 with two rescuers), infant CPR (about 1.5 inches; 2025 update: heel of one hand or two-thumb technique, the two-finger "
+           "technique is no longer recommended), adult choking (2025: 5 back blows then 5 abdominal thrusts) and infant choking (5 back blows, 5 chest thrusts)."),
+    chapters=[("hook", "Why CPR works + chain of survival"), ("check", "Steps 1-3: check, call 911, pulse"), ("hands", "Hands, compressions + breaths"),
+              ("aed", "AED, shock + teamwork"), ("child", "Child + infant CPR (2025 update)"), ("choke", "Choking: adult + infant, recap")],
+    nxt="Next: ACLS, what the hospital code team does when the heart stops.",
+    sources="Sources: American Heart Association 2025 Guidelines for CPR and Emergency Cardiovascular Care (Adult Basic Life Support, Pediatric Basic Life Support), AHA 2025 CPR updates, Mayo Clinic (CPR: first aid), MedlinePlus (CPR).",
+    hashtags="#cpr #bls #firstaid #aha2025 #nursing #medicalstudent",
+    shorts=[("Is Two-Finger Infant CPR Still Right?", "If you learned infant CPR with two fingers, the 2025 guidelines just changed it. Two fingers often cannot push deep enough. So what should your hands do instead? 👶"),
+            ("How Deep Should CPR Compressions Be?", "Most people doing CPR push far too gently. The chest has to go down at least two inches, then come all the way back up. But that is only one of five mistakes. 🫀")]),
+ "acls": dict(
+    day=dt.date(2026, 12, 16),
+    title="When the Heart Stops in Hospital: ACLS Explained",
+    key="ACLS explained • Cardiac arrest algorithm 2025 AHA • Code blue in hospital",
+    about=("Advanced Cardiovascular Life Support (ACLS) explained, following the 2025 American Heart Association Guidelines. What the hospital code team does when the heart stops: "
+           "high-quality CPR first, the 6 team roles and closed-loop communication, pads and the monitor, shockable rhythms (ventricular fibrillation and pulseless VT) vs non-shockable "
+           "(asystole and PEA), why a shock works, safe defibrillation and biphasic energy (120 to 200 J per manufacturer, or the maximum if unknown), IV and intraosseous access, "
+           "epinephrine 1 mg every 3 to 5 minutes and why it helps, amiodarone (300 mg, then 150 mg) or lidocaine, the airway, 1 breath every 6 seconds with an advanced airway, "
+           "waveform capnography, the H's and T's (reversible causes), ROSC and post-cardiac arrest care (SpO2 90 to 98%, MAP at least 65, 12-lead ECG and cath lab, temperature "
+           "control 32 to 37.5 °C for at least 36 hours), neuro-prognosis and recovery. Plus symptomatic bradycardia (atropine 1 mg, up to 3 mg; pacing; epinephrine or dopamine) "
+           "and tachycardia (synchronized cardioversion if unstable; vagal maneuvers such as the modified Valsalva, then adenosine 6 mg and 12 mg for stable SVT)."),
+    chapters=[("hook", "The code team, roles + communication"), ("monitor", "Rhythms, shocks + energy"), ("access", "IV/IO, drugs + airway"),
+              ("nonshock", "Non-shockable rhythms + H's and T's"), ("rosc", "ROSC + post-arrest care"), ("brady", "Too slow, too fast + recap")],
+    nxt="Next: a map of the main arteries and veins, and the pulse points you can feel.",
+    sources="Sources: American Heart Association 2025 Guidelines for CPR and ECC (Part 9 Adult Advanced Life Support, Part 11 Post-Cardiac Arrest Care) and the 2025 AHA ACLS algorithms (cardiac arrest, bradycardia, tachycardia, post-cardiac arrest care).",
+    hashtags="#acls #cardiacarrest #codeblue #aha2025 #nursing #medicalstudent",
+    shorts=[("Why Don't Doctors Shock a Flat Line?", "On TV, doctors shock a flat line. In real life, that does not work. A flat line has no electrical activity left to reset. So what does the team do instead? 📉"),
+            ("How Can Blowing Into a Syringe Slow Your Heart?", "To stop a racing heart, doctors sometimes start with a syringe, and no needle. The patient blows into it, then the legs go up. But how does blowing slow your heart down? 🫀")]),
+}
+c = CFG[EID]
+SCR = json.load(open(HERE.parent / EID / "script.json"))
+INTRO = 3.6
+start, t = {}, INTRO
+for s in SCR:
+    start[s["id"]] = t
+    with wave.open(str(HERE.parent / EID / "audio" / f"{s['id']}.wav")) as w:
+        t += w.getnframes() / w.getframerate()
+stamp = lambda x: f"{int(x) // 60}:{int(x) % 60:02d}"
+chap = "\n".join(f"{stamp(0 if n == 0 else start[i])} {name}" for n, (i, name) in enumerate(c["chapters"]))
+FOOT = f"""Cardiovascular system on The Anatomy Unfolded: anatomy → physiology → diseases → emergencies.
+{c['nxt']}
+
+{FOOT_TAIL}
+{c['sources']}
+
+{c['hashtags']}"""
+q = json.load(open(REPO / "queue.json"))
+q = [x for x in q if not x["id"].startswith(EID)]
+shutil.copy(OUT / f"final_{EID}.mp4", REPO / f"{EID}.mp4")
+shutil.copy(OUT / f"{EID}_thumb.jpg", REPO / f"{EID}_thumb.jpg")
+iso = lambda hh: dt.datetime.combine(c["day"], dt.time(*hh), dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+q.append({"id": EID, "kind": "video", "file": f"{EID}.mp4", "thumbnail": f"{EID}_thumb.jpg", "title": c["title"],
+          "description": f"{c['key']}\n\n{c['about']}\n\nCHAPTERS\n{chap}\n\n{FOOT}", "tags": [EID, "the anatomy unfolded"],
+          "playlist": "Cardiovascular System", "publish_at": iso((10, 0)), "youtube_id": None})
+for k, (title, cap) in enumerate(c["shorts"]):
+    f = f"{EID}_short{k + 1}.mp4"
+    shutil.copy(OUT / f, REPO / f)
+    q.append({"id": f"{EID}_short{k + 1}", "kind": "short", "file": f, "thumbnail": None, "title": f"{title} #Shorts",
+              "description": f"{c['about']}\n\nFull video: \"{c['title']}\" on The Anatomy Unfolded.\n{FOOT} #shorts", "tags": [EID, "shorts"], "playlist": None,
+              "publish_at": iso((6, 30) if k == 0 else (15, 30)), "youtube_id": None, "_cap": cap})
+json.dump(q, open(REPO / "queue.json", "w"), indent=1, ensure_ascii=False)
+print(chap)
