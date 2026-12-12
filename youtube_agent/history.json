@@ -3070,7 +3070,7 @@
     "date": "2026-12-11T09:23:05",
     "topic": "Norovirus (the stomach flu): symptoms, spread and when to get help",
     "requested_topic": "Norovirus (the stomach flu): symptoms, spread and when to get help",
-    "title": "Stomach Flu (Norovirus): How Long It Lasts and When to Worry",
+    "title": "How Long Does the Stomach Flu Last?",
     "style": "Top Questions",
     "script_file": "086-norovirus-stomach-flu.yaml",
     "series": "Infections Explained",
@@ -3088,6 +3088,47 @@
     "remade_short_pages": [
       "Hand Sanitizer Is Enough"
     ],
-    "shorts_remade": "2026-12-12T08:17:33Z"
+    "shorts_remade": "2026-12-12T08:17:33Z",
+    "pin_question": "Has a stomach bug ever gone through your whole household? What helped you most? Share below.",
+    "packages": [
+      {
+        "title": "How Long Does the Stomach Flu Last?",
+        "thumbnail_text": "STAY HOME",
+        "thumbnail_highlight": "HOME"
+      },
+      {
+        "title": "Does Hand Sanitizer Kill Norovirus?",
+        "thumbnail_text": "SOAP WINS",
+        "thumbnail_highlight": "SOAP"
+      },
+      {
+        "title": "Stomach Flu: When Should You Worry?",
+        "thumbnail_text": "CHECK FLUIDS",
+        "thumbnail_highlight": "FLUIDS"
+      },
+      {
+        "title": "Do Antibiotics Help the Stomach Flu?",
+        "thumbnail_text": "NOT BACTERIA",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "Stomach Bug in the House? Do This First",
+        "thumbnail_text": "WASH HANDS",
+        "thumbnail_highlight": "WASH"
+      }
+    ],
+    "chosen": {
+      "title": "How Long Does the Stomach Flu Last?",
+      "thumbnail_text": "STAY HOME",
+      "thumbnail_highlight": "HOME"
+    },
+    "social_keywords": "stomach flu · norovirus · stomach bug · hand washing · dehydration",
+    "social_hashtags": [
+      "Norovirus",
+      "StomachFlu",
+      "HandWashing",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
