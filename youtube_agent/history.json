@@ -3188,5 +3188,20 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-13T16:00:00Z"
+  },
+  {
+    "date": "2026-12-12T15:18:57",
+    "topic": "Pink eye (conjunctivitis): types, treatment and when to see a doctor",
+    "requested_topic": "Pink eye (conjunctivitis): types, treatment and when to see a doctor",
+    "title": "Pink Eye: Viral, Bacterial or Allergy? What Actually Helps",
+    "style": "Top Questions",
+    "script_file": "089-pink-eye-questions.yaml",
+    "series": "Infections Explained",
+    "episode": 5,
+    "planned_publish_at": "2026-12-14T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "UhsG_v1hqB0",
+    "short_youtube_id": "0XnsofXkjbY",
+    "preview": "previews/UhsG_v1hqB0.mp4"
   }
 ]
