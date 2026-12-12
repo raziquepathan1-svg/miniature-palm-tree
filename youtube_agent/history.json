@@ -3140,8 +3140,7 @@
     "script_file": "087-strep-throat-questions.yaml",
     "series": "Infections Explained",
     "episode": 4,
-    "planned_publish_at": "2026-12-13T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "ZJYIdnYatSk",
     "short_youtube_id": "ZO_Tckd5t_o",
     "short2_youtube_id": "5Iett7wbTnc",
@@ -3187,6 +3186,7 @@
       "Antibiotics",
       "HealthTips",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-13T16:00:00Z"
   }
 ]
