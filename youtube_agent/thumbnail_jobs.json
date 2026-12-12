@@ -1572,7 +1572,8 @@
     "text": "CHECK DAILY",
     "highlight": "DAILY",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/LSEwaT2ry6g.jpg"
+    "image": "branding/health-support-studio/thumbs/LSEwaT2ry6g.jpg",
+    "done": true
   },
   {
     "youtube_id": "rDX3gNkIs3Y",
@@ -1581,6 +1582,7 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/LSEwaT2ry6g.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   }
 ]
