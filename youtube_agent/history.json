@@ -3079,10 +3079,10 @@
     "awaiting_approval": true,
     "youtube_id": "0burGL21vlg",
     "short_youtube_id": "kdoXuCDE5kM",
-    "short2_youtube_id": "8Gom4_tCkYI",
     "short3_youtube_id": "HnvpZW0VWj4",
     "replaced_ids": [
       "WLwAxUVvctU"
-    ]
+    ],
+    "held_short2_youtube_id": "8Gom4_tCkYI"
   }
 ]

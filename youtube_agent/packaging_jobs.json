@@ -3251,5 +3251,68 @@
       "HealthEducation"
     ],
     "done": true
+  },
+  {
+    "youtube_id": "0burGL21vlg",
+    "title": "How Long Does the Stomach Flu Last?",
+    "description_top": "How long does the stomach flu last? Norovirus usually passes in a day or two, but you can stay contagious for at least 3 days after you feel better, so stay home until 2 days after symptoms stop.\nNorovirus myths and facts: hand sanitizer is not enough (wash with soap and water), antibiotics do not work, how to prevent dehydration, how to clean up the right way, and when to go to the ER, based on CDC guidance.",
+    "pin_question": "Has a stomach bug ever gone through your whole household? What helped you most? Share below.",
+    "packages": [
+      {
+        "title": "How Long Does the Stomach Flu Last?",
+        "thumbnail_text": "STAY HOME",
+        "thumbnail_highlight": "HOME"
+      },
+      {
+        "title": "Does Hand Sanitizer Kill Norovirus?",
+        "thumbnail_text": "SOAP WINS",
+        "thumbnail_highlight": "SOAP"
+      },
+      {
+        "title": "Stomach Flu: When Should You Worry?",
+        "thumbnail_text": "CHECK FLUIDS",
+        "thumbnail_highlight": "FLUIDS"
+      },
+      {
+        "title": "Do Antibiotics Help the Stomach Flu?",
+        "thumbnail_text": "NOT BACTERIA",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "Stomach Bug in the House? Do This First",
+        "thumbnail_text": "WASH HANDS",
+        "thumbnail_highlight": "WASH"
+      }
+    ],
+    "chosen": {
+      "title": "How Long Does the Stomach Flu Last?",
+      "thumbnail_text": "STAY HOME",
+      "thumbnail_highlight": "HOME"
+    },
+    "tags": [
+      "stomach flu",
+      "norovirus",
+      "stomach bug",
+      "how long does the stomach flu last",
+      "norovirus symptoms",
+      "is hand sanitizer enough",
+      "norovirus contagious",
+      "stomach flu treatment",
+      "dehydration signs",
+      "antibiotics for stomach flu",
+      "how to clean up vomit",
+      "when to see a doctor stomach flu",
+      "vomiting and diarrhea",
+      "gastroenteritis",
+      "health education"
+    ],
+    "social_keywords": "stomach flu · norovirus · stomach bug · hand washing · dehydration",
+    "social_hashtags": [
+      "Norovirus",
+      "StomachFlu",
+      "HandWashing",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
