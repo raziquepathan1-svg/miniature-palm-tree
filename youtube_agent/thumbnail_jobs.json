@@ -1625,5 +1625,21 @@
     "variant": 2,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "ZJYIdnYatSk",
+    "text": "NO COUGH?",
+    "highlight": "NO",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/ZJYIdnYatSk.jpg"
+  },
+  {
+    "youtube_id": "ZO_Tckd5t_o",
+    "text": "ONE CLUE",
+    "highlight": "ONE",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/ZJYIdnYatSk.jpg",
+    "vertical": true,
+    "variant": 0
   }
 ]
