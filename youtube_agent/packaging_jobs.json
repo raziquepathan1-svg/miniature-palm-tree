@@ -3315,5 +3315,68 @@
       "HealthEducation"
     ],
     "done": true
+  },
+  {
+    "youtube_id": "ZJYIdnYatSk",
+    "title": "Is It Strep Throat or Just a Cold?",
+    "description_top": "Is it strep throat or just a cold? Most sore throats are caused by viruses, but a sudden sore throat with fever, swollen glands and no cough can point to strep, and only a quick swab test can tell.\nStrep throat signs, why not every sore throat needs antibiotics, why you must finish every dose, how long to stay home, and when to call your doctor or go to the ER (trouble breathing, drooling), based on CDC guidance.",
+    "pin_question": "Has your child ever had strep throat? What was the first sign you noticed? Share below.",
+    "packages": [
+      {
+        "title": "Is It Strep Throat or Just a Cold?",
+        "thumbnail_text": "NO COUGH?",
+        "thumbnail_highlight": "NO"
+      },
+      {
+        "title": "Do You Need Antibiotics for a Sore Throat?",
+        "thumbnail_text": "TEST FIRST",
+        "thumbnail_highlight": "TEST"
+      },
+      {
+        "title": "Strep Throat: When to Stop Antibiotics?",
+        "thumbnail_text": "EVERY DOSE",
+        "thumbnail_highlight": "EVERY"
+      },
+      {
+        "title": "How Long Are You Contagious With Strep?",
+        "thumbnail_text": "24 HOURS",
+        "thumbnail_highlight": "24"
+      },
+      {
+        "title": "Sore Throat or Strep? Signs You Need a Test",
+        "thumbnail_text": "SWAB TEST",
+        "thumbnail_highlight": "SWAB"
+      }
+    ],
+    "chosen": {
+      "title": "Is It Strep Throat or Just a Cold?",
+      "thumbnail_text": "NO COUGH?",
+      "thumbnail_highlight": "NO"
+    },
+    "tags": [
+      "strep throat",
+      "sore throat",
+      "strep throat vs cold",
+      "strep throat symptoms",
+      "do i need antibiotics for a sore throat",
+      "strep throat test",
+      "rapid strep test",
+      "how long contagious strep",
+      "finish antibiotics",
+      "sore throat in children",
+      "swollen glands",
+      "tonsillitis",
+      "when to see a doctor sore throat",
+      "group a strep",
+      "health education"
+    ],
+    "social_keywords": "strep throat · sore throat · antibiotics · strep test",
+    "social_hashtags": [
+      "StrepThroat",
+      "SoreThroat",
+      "Antibiotics",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
