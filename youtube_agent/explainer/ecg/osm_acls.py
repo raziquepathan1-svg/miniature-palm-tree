@@ -137,6 +137,7 @@ def build():
 
     # ---------------- CLOSED-LOOP COMMUNICATION
     s = sc["talk"]; p = mk(3)
+    g.picture(shot(3), s.start - 0.6)
     g.say("CLOSED-LOOP talk", LX, 110, 40, MAROON, s.t("closed") - 0.3)
     g.label("LEADER: give 1 mg epi", p(765, 380), 230, s.t("give") - 0.3, MAROON, 30)
     g.label("NURSE: 1 mg epi", p(300, 430), 340, s.t("repeats") - 0.3, PURPLE, 32)
@@ -163,6 +164,7 @@ def build():
 
     # ---------------- SHOCKABLE RHYTHMS
     s = sc["shockable"]; p = mk(4)
+    g.picture(shot(4), s.start - 0.6)
     g.say("SHOCKABLE:", LX, 110, 44, WARN, s.start + 0.3)
     g.say("VF: heart QUIVERS", LX, 200, 38, WARN, s.t("fibrillation") - 0.3)
     g.say("pulseless VT:", LX, 290, 34, OXY, s.t("pulseless") - 0.3)
@@ -177,6 +179,7 @@ def build():
 
     # ---------------- WHY A SHOCK WORKS
     s = sc["shockwhy"]; p = mk(4)
+    g.picture(shot(4), s.start - 0.6)
     g.say("why does a SHOCK work?", LX, 110, 36, MAROON, s.start + 0.3)
     g.label("millions of cells, at RANDOM", p(520, 470), 230, s.t("random") - 0.3, WARN, 26)
     g.say("shock resets ALL at once", LX, 340, 32, GOLD_T, s.t("same") - 0.3)
@@ -205,6 +208,7 @@ def build():
 
     # ---------------- SHOCK ENERGY
     s = sc["energy"]; p = mk(5)
+    g.picture(shot(5), s.start - 0.6)
     g.say("how STRONG?", LX, 110, 44, MAROON, s.start + 0.3)
     g.label("BIPHASIC defibrillator", p(250, 330), 230, s.t("biphasic") - 0.3, GOLD_T, 30)
     g.say("current goes there + back", LX, 330, 30, GOLD_T, s.t("flows") - 0.3)
@@ -242,6 +246,7 @@ def build():
 
     # ---------------- WHY EPINEPHRINE
     s = sc["epiwhy"]; p = mk(7)
+    g.picture(shot(7), s.start - 0.6)
     g.say("why EPINEPHRINE?", LX, 110, 40, MAROON, s.start + 0.3)
     g.say("CPR = a fraction of normal flow", LX, 200, 26, WARN, s.t("fraction") - 0.3)
     g.say("TIGHTENS blood vessels", LX, 290, 34, OXY, s.t("tightens") - 0.3)
@@ -344,6 +349,7 @@ def build():
 
     # ---------------- RECOVERY
     s = sc["recovery"]; p = mk(11)
+    g.picture(shot(11), s.start - 0.6)
     g.say("then: WAITING", LX, 110, 42, MAROON, s.start + 0.3)
     g.say("don't judge the brain early", LX, 200, 28, WARN, s.t("early") - 0.3)
     panel(270, 450, s.t("seventy") - 0.3)
@@ -363,11 +369,11 @@ def build():
     panel(320, 520, s.t("atropine") - 0.3)
     g.say("ATROPINE 1 mg", LX, 380, 40, PURPLE, s.t("atropine") - 0.3)
     g.say("q 3-5 min, max 3 mg", LX, 450, 32, PURPLE, s.t("total") - 0.6)
-    g.label("PACING via pads", p(360, 380), 600, s.t("pacing") - 0.3, GOLD_T, 32)
+    g.label("PACING via pads", p(300, 480), 600, s.t("pacing") - 0.3, GOLD_T, 32)
     g.say("or EPI / DOPAMINE drip", LX, 700, 30, OXY, s.t("dopamine") - 0.3)
     for k in range(4):
-        cv.glow(s.start + 0.6 + 1.6 * k, p(380, 420), 0.4, 80, (240, 120, 120))
-    end(s, p(360, 380), 2.0)
+        cv.glow(s.start + 0.6 + 1.6 * k, p(300, 480), 0.4, 80, (240, 120, 120))
+    end(s, p(300, 480), 2.0)
 
     # ---------------- TACHYCARDIA
     s = sc["tachy"]; p = mk(13)
