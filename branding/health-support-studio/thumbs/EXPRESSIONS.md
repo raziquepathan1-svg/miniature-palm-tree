@@ -68,3 +68,4 @@ no default smile, the host never holds an object, face must match the avatar.
 - sleep apnea 084 "Sleeping 8 Hours But Still Tired?" (prompt given Nov 15): #4 variant - hand on forehead, heavy tired eyes to camera; glowing airway + moon behind him
 - flu in children 085 "Flu in Children 2026" (prompt given Nov 16): #5 "Wait!" raised index finger; glowing red lungs + thermometer behind him
 - Dec 12 prompts given for the 5 videos that went out with stock thumbnails (owner: "ask me for the thumbnail"): kidney stones x4ac31pxcDM: hand on lower back, pained face; depression R6y3EdZva78: sad concerned eyes to camera, head tilted; Lyme LSEwaT2ry6g: #10 looking sideways at glowing tick; hepatitis C GzjkiVKAT3o: #8 leaning close, wide eyes; norovirus 0burGL21vlg: #11 hand flat on stomach
+- ear infection 088 (picture saved Dec 12): hand pressed on ear, pained face; glowing inflamed middle ear
