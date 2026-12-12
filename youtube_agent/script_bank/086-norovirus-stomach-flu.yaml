@@ -85,7 +85,7 @@ plan:
     - layout: "myth_fact"
       heading: "Hand Sanitizer Is Enough"
       points: ["Hand sanitizer kills norovirus", "Soap and water works much better"]
-      footage_query: "washing hands with soap"
+      footage_query: "hands rinsing under tap closeup"
       narration: >-
         Myth two: hand sanitizer kills norovirus. Fact: most hand sanitizers do not work well against it. Wash your hands
         with soap and running water for at least twenty seconds, after using the bathroom, after changing diapers, and
@@ -168,7 +168,7 @@ plan:
     - layout: "warning"
       heading: "Soap and Water"
       points: ["Hand sanitizer is not enough", "Wash for 20 seconds", "Stay home 2 days after symptoms stop"]
-      footage_query: "washing hands with soap"
+      footage_query: "hands rinsing under tap closeup"
       narration: >-
         Most hand sanitizers do not work well against norovirus. Wash your hands with soap and running water for at least
         twenty seconds, after the bathroom and before you eat. Stay home until two days after your symptoms stop. And call
