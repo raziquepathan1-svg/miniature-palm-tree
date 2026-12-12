@@ -48,6 +48,10 @@
   "text": "The moment the AED arrives, turn it on. It talks to you, so just follow the voice. Bare the chest, and wipe it dry if it is wet. Place one pad below the right collarbone, and the other on the left side, a few inches below the armpit. Plug in the cable if needed. The heart now sits between the two pads, right in the path of the shock."
  },
  {
+  "id": "aedx",
+  "text": "A few special cases with the AED. If the chest is wet, wipe it dry, and move the person out of standing water. If there is a medicine patch where a pad goes, peel it off and wipe the skin. If you see a bump under the skin from a pacemaker, place the pad beside it, not on top. And for a child under eight, use child pads if you have them. If you do not, adult pads are fine, as long as they do not touch each other. You can put one on the front of the chest and one on the back."
+ },
+ {
   "id": "shock",
   "text": "The AED analyzes the rhythm. If a shock is advised, shout, everyone clear. Look to make sure nobody is touching the patient. Then press the shock button. Right after the shock, do not stop to check for a pulse. Start compressions again immediately, for two minutes. The AED will check the rhythm again by itself."
  },

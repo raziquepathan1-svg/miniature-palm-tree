@@ -41,7 +41,7 @@ def cr(n):
 
 def shot(n):
     c = cr(n)
-    im = Image.open(ART / f"{FILES[n]}.jpg").convert("RGBA")
+    im = Image.open(ART.parent / "acls" / "a05.jpg" if n == 17 else ART / f"{FILES[n]}.jpg").convert("RGBA")
     return im.crop((c, c, 1376 - c, 768 - c)).resize((1376, 768), Image.LANCZOS)
 
 
@@ -211,11 +211,12 @@ def build():
 
     # ---------------- MYTH: fear of hurting
     s = sc["myth"]; p = mk(6)
+    g.picture(shot(6), s.start - 0.6)
     g.say("scared to hurt them?", LX, 110, 38, MAROON, s.start + 0.3)
-    g.label("RIBS may crack", p(470, 420), 230, s.t("ribs") - 0.3, PURPLE, 38)
+    g.label("RIBS may crack", p(620, 560), 230, s.t("ribs") - 0.3, PURPLE, 38)
     g.say("cracked ribs HEAL", LX, 350, 40, GREEN_T, s.t("heal") - 0.3)
     g.say("a brain without blood", LX, 430, 32, WARN, s.t("brain") - 0.3)
-    g.say("does NOT", LX, 490, 40, WARN, s.t("does", 2) - 0.2)
+    g.say("does NOT", LX, 490, 40, WARN, s.t("does") - 0.2)
     panel(590, 800, s.t("samaritan") - 0.3)
     g.say("GOOD SAMARITAN laws", LX, 650, 36, PURPLE, s.t("samaritan") - 0.3)
     g.say("protect helpers: all US states", LX, 720, 26, PURPLE, s.t("protect") - 0.3)
@@ -267,6 +268,19 @@ def build():
     cv.flow([p(x, y) for x, y in ((330, 290), (420, 340), (500, 400), (600, 470))], s.t("path") - 0.3, s.start + s.dur - 1.7, 0.7, ELEC, 10, 3)
     end(s, p(490, 380), 2.0)
 
+    # ---------------- AED SPECIAL CASES
+    s = sc["aedx"]; p = mk(8)
+    g.say("AED: special cases", LX, 110, 40, GREEN_T, s.start + 0.3)
+    g.say("WET: dry chest, out of water", LX, 210, 28, BLUE_T, s.t("wet") - 0.3)
+    g.say("PATCH: peel off + wipe", LX, 290, 30, PURPLE, s.t("patch") - 0.3)
+    g.label("PACEMAKER: pad beside it", p(360, 250), 380, s.t("pacemaker") - 0.3, WARN, 28)
+    panel(480, 700, s.t("eight") - 0.3)
+    g.say("child < 8: CHILD PADS", LX, 540, 32, OXY, s.t("eight") - 0.3)
+    g.say("none? adult pads OK", LX, 610, 32, OXY, s.t("adult") - 0.3)
+    g.say("pads must NOT touch", LX, 760, 32, WARN, s.t("touch") - 0.3)
+    g.say("front + back works", LX, 830, 32, WARN, s.t("front") - 0.3)
+    end(s, p(490, 380), 2.0)
+
     # ---------------- SHOCK
     s = sc["shock"]; p = mk(15)
     g.picture(shot(15), s.start - 0.6)
@@ -282,15 +296,15 @@ def build():
     end(s, p(450, 530), 2.2)
 
     # ---------------- IN HOSPITAL
-    s = sc["ward"]; p = mk(14)
-    g.picture(shot(14), s.start - 0.6)
+    s = sc["ward"]; p = mk(17)
+    g.picture(shot(17), s.start - 0.6)
     g.say("IN HOSPITAL: same rules", LX, 110, 34, MAROON, s.t("hospital") - 0.3)
     g.say("1 compressions", LX, 210, 34, OXY, s.t("compressions") - 0.3)
     g.say("2 call the CODE", LX, 280, 34, BLUE_T, s.t("code") - 0.3)
-    g.label("3 DEFIBRILLATOR", p(240, 500), 350, s.t("defibrillator") - 0.3, GOLD_T, 34)
+    g.label("3 DEFIBRILLATOR", p(250, 330), 350, s.t("defibrillator") - 0.3, GOLD_T, 34)
     g.label("I'M CLEAR - YOU'RE CLEAR", p(560, 300), 500, s.t("calls") - 0.2, WARN, 28)
     g.say("hands OFF patient + bed", LX, 620, 30, WARN, s.t("every", 2) - 0.3)
-    cv.glow(s.t("defibrillator") - 0.2, p(240, 480), 2.4, 90, (255, 230, 90))
+    cv.glow(s.t("defibrillator") - 0.2, p(250, 330), 2.4, 90, (255, 230, 90))
     end(s, p(560, 300), 2.0)
 
     # ---------------- TEAM SWITCH
