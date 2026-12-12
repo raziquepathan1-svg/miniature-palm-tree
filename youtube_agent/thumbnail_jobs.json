@@ -1453,5 +1453,42 @@
     "variant": 2,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "0burGL21vlg",
+    "text": "STAY HOME",
+    "highlight": "HOME",
+    "style": "Explainer",
+    "photo_query": "stomach ache couch"
+  },
+  {
+    "youtube_id": "kdoXuCDE5kM",
+    "text": "WASH HANDS",
+    "highlight": "WASH",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/water.png",
+    "vertical": true,
+    "variant": 0,
+    "scene": true
+  },
+  {
+    "youtube_id": "32AdTl-boJk",
+    "text": "SOAP WINS",
+    "highlight": "SOAP",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/soap.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "HnvpZW0VWj4",
+    "text": "NOT BACTERIA",
+    "highlight": "NOT",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/pills.png",
+    "vertical": true,
+    "variant": 2,
+    "scene": true
   }
 ]
