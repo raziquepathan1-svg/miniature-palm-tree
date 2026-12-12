@@ -1558,5 +1558,21 @@
     "image": "branding/health-support-studio/thumbs/GzjkiVKAT3o.jpg",
     "vertical": true,
     "variant": 0
+  },
+  {
+    "youtube_id": "LSEwaT2ry6g",
+    "text": "CHECK DAILY",
+    "highlight": "DAILY",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/LSEwaT2ry6g.jpg"
+  },
+  {
+    "youtube_id": "rDX3gNkIs3Y",
+    "text": "TWEEZERS ONLY",
+    "highlight": "ONLY",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/LSEwaT2ry6g.jpg",
+    "vertical": true,
+    "variant": 0
   }
 ]
