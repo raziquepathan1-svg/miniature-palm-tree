@@ -3077,10 +3077,12 @@
     "episode": 3,
     "planned_publish_at": "2026-12-12T16:00:00Z",
     "awaiting_approval": true,
-    "youtube_id": "WLwAxUVvctU",
+    "youtube_id": "0burGL21vlg",
     "short_youtube_id": "kdoXuCDE5kM",
     "short2_youtube_id": "8Gom4_tCkYI",
     "short3_youtube_id": "HnvpZW0VWj4",
-    "preview": "previews/WLwAxUVvctU.mp4"
+    "replaced_ids": [
+      "WLwAxUVvctU"
+    ]
   }
 ]
