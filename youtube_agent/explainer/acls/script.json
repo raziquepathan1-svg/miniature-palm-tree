@@ -1,0 +1,90 @@
+[
+ {
+  "id": "hook",
+  "text": "A patient's heart stops in a hospital bed. Within seconds, a nurse is pushing on his chest. Within a minute, a whole team is running into the room with a red cart. Every person has one job, and every two minutes the plan changes. This is Advanced Cardiovascular Life Support, the ACLS playbook, following the latest American Heart Association guidelines."
+ },
+ {
+  "id": "bridge",
+  "text": "Everything starts with what you learned in Basic Life Support. High quality CPR. Push hard and fast, one hundred to one hundred twenty a minute, at least two inches deep, with full recoil and short pauses. ACLS does not replace that. It is built on top of it. If the compressions are weak, no drug and no shock will save this patient."
+ },
+ {
+  "id": "roles",
+  "text": "Look at the team. The team leader stands back, sees the whole picture, and gives the orders. One person does compressions. One manages the airway. One runs the monitor and the defibrillator. One places the IV and gives the drugs. And one is the timer and recorder, writing down every shock, every drug, and every minute."
+ },
+ {
+  "id": "talk",
+  "text": "How do they talk? With closed loop communication. The leader says, give one milligram of epinephrine. The nurse repeats it back, one milligram of epinephrine. Then, epinephrine given. Clear message, clear answer, no guessing. When someone is unsure, they speak up. That simple habit prevents deadly mistakes."
+ },
+ {
+  "id": "monitor",
+  "text": "The first priority for the defibrillator person. Get the pads on the bare chest, with the compressions still going. The monitor now shows the heart's rhythm, and that rhythm decides everything that happens next. There are only two paths. Shockable, or not shockable."
+ },
+ {
+  "id": "shockable",
+  "text": "The shockable rhythms are ventricular fibrillation, where the heart just quivers, and pulseless ventricular tachycardia, where it beats so fast that it pumps nothing. Both are electrical chaos, and a shock can reset them. So the team charges the defibrillator, while compressions continue. The charging happens during CPR, not during a pause."
+ },
+ {
+  "id": "shockwhy",
+  "text": "Why does a shock work? In ventricular fibrillation, millions of heart cells fire at random, each on its own schedule. The shock hits all of them at the same moment and resets them together. For a split second, the heart goes electrically silent. And that silence gives the heart's natural pacemaker, the SA node, a chance to take control again and restart an organized beat. A shock does not jump start a stopped heart. It resets a chaotic one."
+ },
+ {
+  "id": "clear",
+  "text": "Then the call. I am clear, you are clear, everyone is clear. Every hand comes off the patient and the bed. Shock delivered. And without waiting for anything, compressions start again right away, for another two minutes. The rhythm is checked again only at the end of those two minutes."
+ },
+ {
+  "id": "energy",
+  "text": "How strong is the shock? Most hospital defibrillators are biphasic, meaning the current flows one way and then back. The energy is usually between one hundred twenty and two hundred joules, following the manufacturer's recommendation. If the team does not know the right dose, they use the highest setting available. Later shocks can stay the same, or go higher."
+ },
+ {
+  "id": "access",
+  "text": "While that happens, the medication nurse gets access to the blood. First choice is an IV line in a vein, usually in the arm. If a vein cannot be found quickly, the team can drill a needle into the bone, called intraosseous access. The bone marrow drains straight into the circulation, so drugs work there too."
+ },
+ {
+  "id": "drugs",
+  "text": "Now the drugs. The main one is epinephrine, one milligram, every three to five minutes. In a non shockable rhythm, it goes in as early as possible. In a shockable rhythm, it comes after the second shock. If ventricular fibrillation keeps coming back after shocks, the team adds an antiarrhythmic. Amiodarone, three hundred milligrams first, then one hundred fifty milligrams. Or lidocaine instead, dosed by body weight. Every drug is pushed fast and followed by a saline flush, to carry it to the heart."
+ },
+ {
+  "id": "epiwhy",
+  "text": "Why epinephrine? During CPR, your compressions create only a fraction of normal blood flow. Epinephrine tightens the blood vessels all over the body. That raises the pressure in the aorta, and pushes more of that precious blood into the coronary arteries, which feed the heart muscle itself, and up to the brain. A better fed heart muscle is more likely to restart, and to respond to the next shock."
+ },
+ {
+  "id": "airway",
+  "text": "The airway team starts simple. Bag and mask breaths, with an oral airway to keep the tongue out of the way. If needed, they place an advanced airway, like a breathing tube. Once a tube is in, compressions no longer stop for breaths. The team gives one breath every six seconds, while compressions continue nonstop."
+ },
+ {
+  "id": "capno",
+  "text": "And here is a clever tool. Waveform capnography measures the carbon dioxide coming out with each breath. It confirms the tube is in the windpipe, not the stomach. It also grades the CPR. A very low number means compressions need to be better. And a sudden big jump can be the first sign that the heart has started beating again."
+ },
+ {
+  "id": "nonshock",
+  "text": "The other path. Asystole, the flat line, and pulseless electrical activity, where the monitor shows a rhythm but there is no pulse. A shock will not help either one. So the team gives CPR, gives epinephrine as soon as possible, and checks the rhythm every two minutes. And a flat line on a TV show getting shocked? In real life, that does not work."
+ },
+ {
+  "id": "causes",
+  "text": "Most important of all, the team asks, why did this heart stop? They run through the H's and T's. Hypovolemia, hypoxia, hydrogen ions or acidosis, high or low potassium, and hypothermia. Then tension pneumothorax, a collapsed lung. Tamponade, fluid squeezing the heart. Toxins. And thrombosis, a clot in the lungs or in the heart. Find the cause, fix the cause."
+ },
+ {
+  "id": "rosc",
+  "text": "Then, a pulse. Return of spontaneous circulation, or ROSC. The team feels a pulse, sees a blood pressure, and the carbon dioxide number jumps. Everyone breathes again. But the job is not finished. The hours after the arrest decide whether the brain recovers."
+ },
+ {
+  "id": "post",
+  "text": "So what happens next? Oxygen, but not too much. The target blood oxygen level is between ninety and ninety eight percent. The blood pressure is kept up, with a mean arterial pressure of at least sixty five. A twelve lead ECG looks for a heart attack, and if one is found, the patient goes urgently to the cath lab to open the blocked artery. And if the patient is not waking up and following commands, the team controls the body temperature, between thirty two and thirty seven point five degrees Celsius, for at least thirty six hours, to protect the brain."
+ },
+ {
+  "id": "recovery",
+  "text": "Then comes the hardest part, waiting. Doctors do not judge whether the brain will recover too early. They usually wait at least seventy two hours after the body temperature is back to normal, and they use several tests together, like brain scans, EEG, and the neurological exam. Many survivors then need weeks of rehabilitation. Recovery is the final link in the chain of survival."
+ },
+ {
+  "id": "brady",
+  "text": "ACLS also covers hearts that beat too slowly. If the heart rate is below fifty, and the patient has symptoms, like low blood pressure, confusion, chest pain, or signs of shock, the first drug is atropine. One milligram, repeated every three to five minutes, up to three milligrams in total. If that does not work, the team moves quickly to pacing, using pads on the chest to set the beat, or to a drip of epinephrine or dopamine to speed the heart up."
+ },
+ {
+  "id": "tachy",
+  "text": "And hearts that beat too fast. If the patient is unstable, with low blood pressure, confusion, chest pain, or heart failure, the treatment is electricity, a synchronized cardioversion, a shock timed to the heartbeat. If the patient is stable, and the rhythm is narrow and regular, like SVT, the team first tries a vagal maneuver. In the modified Valsalva, the patient blows hard into a syringe for about fifteen seconds, then lies flat while the legs are lifted up. Straining like this stimulates the vagus nerve, which slows the signal through the AV node, and can break the circuit that keeps the heart racing. If that fails, adenosine. Six milligrams as a fast IV push with a saline flush, then twelve milligrams if needed."
+ },
+ {
+  "id": "recap",
+  "text": "Let's lock it in. High quality CPR first, always. Pads on, check the rhythm. Shockable, shock, then CPR for two minutes. Epinephrine every three to five minutes. Look for the H's and T's. And after a pulse returns, protect the brain. If someone near you has chest pain, sudden shortness of breath, or collapses, call nine one one right away. This video is for education only, and ACLS is for trained professionals. Next, a map of the main arteries and veins, and the pulse points you can feel on your own body."
+ }
+]
