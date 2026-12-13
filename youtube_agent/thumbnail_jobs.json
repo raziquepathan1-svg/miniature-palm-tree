@@ -1690,7 +1690,8 @@
     "text": "MOST DON'T",
     "highlight": "MOST",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/9QS_hmgwbww.jpg"
+    "image": "branding/health-support-studio/thumbs/9QS_hmgwbww.jpg",
+    "done": true
   },
   {
     "youtube_id": "0XnsofXkjbY",
@@ -1699,6 +1700,7 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/9QS_hmgwbww.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   }
 ]
