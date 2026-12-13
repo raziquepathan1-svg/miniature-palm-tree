@@ -1643,5 +1643,42 @@
     "vertical": true,
     "variant": 0,
     "done": true
+  },
+  {
+    "youtube_id": "9QS_hmgwbww",
+    "text": "MOST DON'T",
+    "highlight": "MOST",
+    "style": "Explainer",
+    "photo_query": "red eye close up"
+  },
+  {
+    "youtube_id": "0XnsofXkjbY",
+    "text": "RED EYE?",
+    "highlight": "RED",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/water.png",
+    "vertical": true,
+    "variant": 0,
+    "scene": true
+  },
+  {
+    "youtube_id": "zsf85YFTh2w",
+    "text": "WASH HANDS",
+    "highlight": "WASH",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/soap.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "MSu-nyTR0Q0",
+    "text": "NOT ALWAYS",
+    "highlight": "ALWAYS",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/pills.png",
+    "vertical": true,
+    "variant": 2,
+    "scene": true
   }
 ]
