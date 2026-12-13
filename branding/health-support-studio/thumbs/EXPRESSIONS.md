@@ -71,3 +71,6 @@ no default smile, the host never holds an object, face must match the avatar.
 - ear infection 088 (picture saved Dec 12): hand pressed on ear, pained face; glowing inflamed middle ear
 - Dec 13 pictures saved (owner sent 6, bright style): allergies vs cold 090 (#7 palms up shrug, nose + flower); winter blues 091 (arms crossed, snowy sky; also a vertical 9:16 version); snow shoveling 092 (hand on chest, heart + snowflakes); chronic cough 093 (coughing into elbow, red lungs); whooping cough 094 (#5 raised finger, lungs + germs); ear infection 088 saved Dec 12; pink eye 089 still no picture
 - pink eye 089 (picture saved Dec 14): hand rubbing eye, red eye behind
+
+## STYLE for Flow prompts (owner, Dec 14: "the starting thumbnails were catchy, these are not like before")
+Early catchy look = TIGHT head-and-shoulders framing (his face is big, fills about half the picture height), INTENSE expression (wide alarmed eyes or hard stare), a HUGE neon-glowing object in vivid orange/red touching his shoulder, DARK navy background with a strong rim light, very high contrast and saturation, cinematic. The Dec 8-13 prompts (light blue-grey background, small figure, pale soft objects) were NOT catchy. Do not ask for "light blue-grey / lighter background" again.
