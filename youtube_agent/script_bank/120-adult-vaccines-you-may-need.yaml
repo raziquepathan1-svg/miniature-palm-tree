@@ -1,0 +1,178 @@
+queue_topic: "Adult vaccines: which shots grown-ups may need, and when to ask"
+style: "Top Questions"
+sources:
+  - "CDC, Adult Immunization Schedule: https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-age.html"
+  - "CDC, Adult Immunization Schedule Notes: https://www.cdc.gov/vaccines/hcp/imz-schedules/adult-notes.html"
+  - "MedlinePlus, Vaccines: https://medlineplus.gov/vaccines.html"
+plan:
+  topic: "Adult vaccines: which shots grown-ups may need, and when to ask"
+  title: "Adult Vaccines: Which Shots Do You Still Need?"
+  description: |-
+    Vaccines are not just for kids. Protection can fade over time, and some illnesses are more serious as we get older. Learn which vaccines adults are commonly asked about, such as the yearly flu shot, tetanus, shingles, pneumonia, and RSV, why it matters, and how to find out what you need.
+
+    In this video:
+    • Why adults still need vaccines
+    • The yearly flu shot
+    • Tetanus and whooping cough boosters
+    • Shingles, pneumonia and RSV vaccines
+    • How to find out what you need
+
+    #Vaccines #AdultHealth #FluShot #HealthEducation
+  tags: ["adult vaccines", "vaccines for adults", "adult vaccine schedule", "do adults need vaccines", "flu shot", "tetanus booster", "shingles vaccine", "pneumonia vaccine", "RSV vaccine adults", "Tdap", "vaccines for older adults", "health education"]
+  thumbnail_text: "SHOTS YOU MISSED"
+  thumbnail_highlight: "MISSED"
+  thumbnail_photo_query: "adult getting vaccine arm"
+  playlist: "Infections & Vaccines"
+  scenes:
+    - layout: "title"
+      heading: "Adult Vaccines"
+      points: ["Which shots do you still need?"]
+      footage_query: "doctor preparing vaccine syringe"
+      narration: >-
+        Most of us think vaccines are for babies and school children. But protection fades, new vaccines come out, and
+        some illnesses hit harder as we age. When was your last tetanus shot? Do you know which vaccines are right for you?
+        Let's go through the shots adults are most often asked about.
+    - layout: "big_number"
+      heading: "Why Adults Need Them"
+      points: ["Every year", "flu sends many adults to hospital"]
+      footage_query: "older man talking with doctor"
+      narration: >-
+        Vaccines train your body to fight a germ before you meet it. As you grow older, your immune system becomes less
+        strong, so some infections can be more serious, like flu, pneumonia, and shingles. Having a long term illness, like
+        diabetes, heart disease, or lung disease, can raise the risk even more. Vaccines are one of the simplest ways to
+        protect yourself.
+    - layout: "bullets"
+      heading: "The Yearly Flu Shot"
+      points: ["Everyone 6 months and older", "Get it every year", "Best before flu season peaks", "Takes about 2 weeks to work"]
+      footage_query: "pharmacist giving flu shot"
+      narration: >-
+        The Centers for Disease Control and Prevention recommends a flu vaccine every year for everyone six months of age and
+        older. The virus changes every year, and protection fades, so a new shot is needed each season. It takes about two
+        weeks to work, so it is best to get it before flu starts spreading, but getting it later still helps.
+    - layout: "bullets"
+      heading: "Tetanus and Whooping Cough"
+      points: ["Td or Tdap booster every 10 years", "Tdap once as an adult", "Also after some deep wounds", "Pregnancy: Tdap each time"]
+      footage_query: "doctor wrapping bandage on hand"
+      narration: >-
+        Tetanus protection fades over time, so adults need a booster every ten years. Adults should get one dose of Tdap,
+        which also protects against whooping cough, and then a tetanus booster after that. If you get a deep or dirty wound
+        and it has been a while since your last shot, you may need one sooner. Pregnant women should get Tdap during every
+        pregnancy to protect the baby.
+    - layout: "myth_fact"
+      heading: "Vaccines Only for Kids?"
+      points: ["Once vaccinated, protected for life", "Many vaccines need boosters or updates"]
+      footage_query: "older woman at doctor office"
+      narration: >-
+        Myth one: if I had my childhood shots, I am protected for life. Fact: some protection fades, like tetanus and
+        whooping cough. Some viruses change, like flu and the virus that causes COVID. And some vaccines were not available
+        when you were young. It is worth checking your records and asking your doctor what you may need.
+    - layout: "bullets"
+      heading: "Shingles Vaccine"
+      points: ["Recommended for adults 50 and older", "Two doses, a few months apart", "Even if you had chickenpox", "Even if you had shingles before"]
+      footage_query: "older man getting vaccine arm"
+      narration: >-
+        Shingles is a painful rash that can leave nerve pain for months or years. If you ever had chickenpox, the virus is
+        still in your body. The shingles vaccine is recommended for adults fifty and older, given in two doses a few months
+        apart. It is advised even if you have had shingles before, or do not remember having chickenpox.
+    - layout: "bullets"
+      heading: "Pneumonia Vaccines"
+      points: ["For older adults", "For some younger adults with health conditions", "Lowers risk of serious illness", "Ask which type is right"]
+      footage_query: "doctor listening to lungs"
+      narration: >-
+        Pneumococcal vaccines protect against bacteria that can cause pneumonia, blood infections, and meningitis. They are
+        recommended for older adults, and for some younger adults who have conditions like lung disease, heart disease,
+        diabetes, or who smoke. There is more than one type, so ask your doctor or pharmacist which one is right for
+        you.
+    - layout: "bullets"
+      heading: "RSV Vaccine"
+      points: ["RSV can be serious in older adults", "Offered to older adults", "Some younger adults at high risk", "Ask your doctor"]
+      footage_query: "older woman coughing"
+      narration: >-
+        Respiratory syncytial virus, or RSV, is often thought of as a children's illness, but it can cause serious lung
+        infections in older adults and adults with heart or lung conditions. An RSV vaccine is available for older adults,
+        and for some younger adults at higher risk. Ask your doctor whether it is right for you.
+    - layout: "myth_fact"
+      heading: "The Shot Gives You Flu?"
+      points: ["The flu shot can give you the flu", "It cannot, but your arm may be sore"]
+      footage_query: "person holding sore arm"
+      narration: >-
+        Myth two: the flu shot gives you the flu. Fact: flu shots do not contain a live virus, so they cannot cause the flu.
+        Some people feel sore at the spot, tired, or a little achy for a day or two. That is a sign the body is learning to
+        protect you. If you get sick soon after a shot, it is usually a cold or a different virus.
+    - layout: "bullets"
+      heading: "Other Vaccines to Ask About"
+      points: ["COVID-19 vaccine", "Hepatitis A and B", "HPV, up to age 26", "Travel vaccines"]
+      footage_query: "traveler at airport with passport"
+      narration: >-
+        Other vaccines to ask about include the updated COVID nineteen vaccine, hepatitis A and hepatitis B vaccines for
+        some adults, and the HPV vaccine for young adults up to age twenty six, and sometimes later after a talk with your
+        doctor. If you plan to travel, ask about travel vaccines a month or two before you go.
+    - layout: "bullets"
+      heading: "Safe and Monitored"
+      points: ["Safety is tracked after approval", "Sore arm and mild fever are common", "Serious reactions are rare", "Tell the staff about allergies"]
+      footage_query: "pharmacist talking with patient"
+      narration: >-
+        Vaccines are tested, and their safety continues to be monitored after approval. Common side effects are a sore arm,
+        feeling tired, or a mild fever. Serious allergic reactions are very rare. Tell the person giving the vaccine about
+        any severe allergies, and about any past bad reaction to a vaccine.
+    - layout: "bullets"
+      heading: "How to Find Out"
+      points: ["Ask your doctor or pharmacist", "Check your state vaccine record", "Look at the CDC adult schedule", "Bring your health conditions"]
+      footage_query: "woman using laptop at home"
+      narration: >-
+        How do you find out which vaccines you need? Ask your doctor or pharmacist at your next visit. You can also check
+        your state's vaccine record, and look at the adult schedule on the CDC website. Tell them about your age, your health
+        conditions, your job, and your travel plans, because those change which shots are right for you.
+    - layout: "warning"
+      heading: "See a Doctor First If"
+      points: ["Severe allergy to a vaccine", "Fever or feeling very sick", "Weak immune system", "Pregnant or planning to be"]
+      footage_query: "doctor talking with patient office"
+      narration: >-
+        Talk to your doctor before getting a vaccine if you have had a severe allergic reaction to one before, if you are
+        sick with a fever, if you have a weak immune system, or if you are pregnant or planning to be. Call nine one one if,
+        after a shot, you have trouble breathing, swelling of the face or throat, or feel faint.
+    - layout: "outro"
+      heading: "Remember"
+      points: ["Protection fades over time", "Ask what you need this year", "Flu shot every year"]
+      footage_query: "family at home kitchen"
+      narration: >-
+        Remember: protection can fade, new vaccines come out, and the flu shot is needed every year. Ask your doctor or
+        pharmacist which shots you need. Share this with someone who has not had a checkup in a while. This video is for
+        education only, not medical advice. Like and subscribe to Health Support Studio for a new health video every day.
+  short_title: "Adults still need these vaccines #Shorts"
+  short_caption: "Vaccines are not just for kids. Ask your doctor which ones you need. Educational only, not medical advice."
+  short_scenes:
+    - layout: "title"
+      heading: "Adult Vaccines"
+      points: ["Not just for kids"]
+      footage_query: "doctor preparing vaccine syringe"
+      narration: >-
+        When was your last tetanus shot? Vaccines are not just for kids.
+    - layout: "bullets"
+      heading: "Ask About These"
+      points: ["Flu shot every year", "Tetanus booster every 10 years", "Shingles, pneumonia, RSV"]
+      footage_query: "older man getting vaccine arm"
+      narration: >-
+        Adults need a flu shot every year, a tetanus booster every ten years, and a shingles vaccine from age fifty. Some
+        adults also need a pneumonia vaccine or an RSV vaccine, depending on age and health. Protection fades over time and
+        new vaccines come out, so ask your doctor or pharmacist what you need this year.
+    - layout: "outro"
+      heading: "Full Video"
+      points: ["On YouTube"]
+      footage_query: "family at home kitchen"
+      narration: >-
+        See the full list in our video on the Health Support Studio channel.
+story:
+  open: >-
+    Imagine Dan, fifty five. He had all his childhood shots, so he thinks he is covered for life. By the end of this video,
+    you will know why Dan should still ask his doctor about vaccines, and which ones.
+  twist: >-
+    Remember Dan? Here is the twist. Protection from some vaccines fades, new vaccines have come out, and the shingles
+    vaccine is recommended from age fifty.
+  end: >-
+    So what should Dan do? Ask his doctor or pharmacist about his flu shot, a tetanus booster every ten years, the shingles
+    vaccine, and any others that fit his health.
+  short_cliff: >-
+    Dan had all his childhood shots and thinks he is covered for life. Is he?
+  reel_answer: >-
+    The answer: no. Protection fades and new vaccines exist, so ask your doctor about flu, tetanus, and shingles shots.

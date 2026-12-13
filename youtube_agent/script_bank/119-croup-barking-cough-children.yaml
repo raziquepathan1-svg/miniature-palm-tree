@@ -1,0 +1,170 @@
+queue_topic: "Croup in children: barking cough, what helps and when it is an emergency"
+style: "Warning Signs"
+sources:
+  - "MedlinePlus, Croup: https://medlineplus.gov/croup.html"
+  - "HealthyChildren.org (American Academy of Pediatrics), Croup: https://www.healthychildren.org/English/health-issues/conditions/chest-lungs/Pages/Croup.aspx"
+  - "CDC, Respiratory Illnesses: https://www.cdc.gov/respiratory-viruses/index.html"
+plan:
+  topic: "Croup in children: barking cough, what helps and when it is an emergency"
+  title: "Croup: Your Child's Barking Cough and What to Do"
+  description: |-
+    A child wakes at night with a loud, barking cough that sounds like a seal, and a noisy, high pitched sound when they breathe in. That is the classic sign of croup. Learn what croup is, how to help your child stay calm, what a doctor may do, and the warning signs that mean it is an emergency.
+
+    In this video:
+    • What croup is, and who gets it
+    • Barking cough and the sound of stridor
+    • What helps at home
+    • What the doctor may give
+    • Emergency signs, and when to call nine one one
+
+    #Croup #KidsHealth #ParentingTips #HealthEducation
+  tags: ["croup", "croup in children", "croup in toddlers", "barking cough", "seal bark cough", "stridor", "croup symptoms", "croup treatment", "croup at night", "child breathing noisy", "when to go to ER for croup", "croup contagious", "health education"]
+  thumbnail_text: "BARKING COUGH?"
+  thumbnail_highlight: "BARKING"
+  thumbnail_photo_query: "toddler coughing night parent"
+  playlist: "Kids & Family Health"
+  scenes:
+    - layout: "title"
+      heading: "Croup in Children"
+      points: ["The barking cough at night"]
+      footage_query: "toddler lying in bed coughing"
+      narration: >-
+        It is the middle of the night. Your toddler wakes up with a cough that sounds like a barking seal, and a harsh
+        noise when they breathe in. It is scary, but this is a very common illness called croup. Most children get better
+        at home, but a few need help right away. Here is how to tell the difference.
+    - layout: "bullets"
+      heading: "What Is Croup?"
+      points: ["A virus that swells the voice box", "Often follows a cold", "Common from 6 months to 3 years", "Worse at night"]
+      footage_query: "pediatrician examining toddler"
+      narration: >-
+        Croup is an infection, usually caused by a virus, that swells the voice box and the windpipe below it. In a young
+        child, the airway is narrow, so swelling makes breathing noisy. It most often affects children between six months
+        and three years old, usually starts after a cold, and often gets worse at night.
+    - layout: "warning"
+      heading: "Signs of Croup"
+      points: ["Barking, seal-like cough", "Hoarse voice or cry", "Noisy breathing when breathing in", "Low fever and runny nose"]
+      footage_query: "mother holding sick child"
+      narration: >-
+        The classic signs are a loud, barking cough that sounds like a seal, a hoarse voice, and a harsh, high pitched sound
+        when breathing in, called stridor. There is often a runny nose and a low fever first. Crying and coughing make the
+        noise worse, so a calm child may sound better than a child who is upset.
+    - layout: "myth_fact"
+      heading: "Is It Always Serious?"
+      points: ["Every barking cough is an emergency", "Most croup is mild and passes in days"]
+      footage_query: "mother comforting toddler"
+      narration: >-
+        Myth one: croup is always an emergency. Fact: most cases are mild and last three to five days, and they are worse at
+        night. But a small number of children get worse quickly, so you need to know the warning signs, which we will cover in a
+        moment, and watch your child closely.
+    - layout: "bullets"
+      heading: "Keep Your Child Calm"
+      points: ["Stay calm yourself", "Hold and comfort your child", "Let them sit upright", "Offer sips of fluids"]
+      footage_query: "father holding child on lap"
+      narration: >-
+        The most helpful thing is to stay calm, because crying makes the swelling and the noisy breathing worse. Hold your
+        child, and let them sit upright in a comfortable position. Offer sips of fluids. Reading a story or singing softly
+        can help keep them calm. A favorite blanket or toy can help too, and you can sit with them in the quiet until the cough settles.
+    - layout: "myth_fact"
+      heading: "Steam or Cold Air?"
+      points: ["Steam in the bathroom cures croup", "Studies have not shown steam helps"]
+      footage_query: "child bathroom steam shower"
+      narration: >-
+        Myth two: a steamy bathroom cures croup. Fact: many families try it, but studies have not shown that steam or
+        humidifiers make croup better, and hot steam can cause burns. Some parents find that stepping outside into cool
+        night air seems to calm the cough. It is fine to try, as long as your child is calm and wrapped up, but it is not a
+        treatment.
+    - layout: "bullets"
+      heading: "What the Doctor May Do"
+      points: ["Check breathing and oxygen", "A steroid medicine, often one dose", "Breathing treatment if severe", "Watch for a few hours"]
+      footage_query: "doctor listening to child chest"
+      narration: >-
+        If you take your child to the doctor, they will listen to the breathing and may check oxygen levels. A single dose
+        of a steroid medicine often helps the swelling, even in mild croup, and can be given at the clinic or hospital. For
+        more serious croup, a breathing treatment may be used and your child may be watched for a few hours.
+    - layout: "warning"
+      heading: "Medicines to Avoid"
+      points: ["No cough or cold medicine for young kids", "No antibiotics, unless prescribed", "Never give aspirin", "Ask about fever medicine"]
+      footage_query: "parent reading medicine label"
+      narration: >-
+        Do not give over the counter cough and cold medicine to young children, because it is not safe and does not help
+        croup. Antibiotics do not work on viruses, so they are not used unless a doctor finds a different bacterial problem.
+        Never give aspirin to a child. Ask your doctor or pharmacist about the safe dose of fever medicine for your
+        child's weight.
+    - layout: "bullets"
+      heading: "How Long Does It Last?"
+      points: ["Usually 3 to 5 days", "Worst on nights 2 and 3", "Cough may linger a week", "Keep watching at night"]
+      footage_query: "mother watching sleeping child"
+      narration: >-
+        How long does croup last? Most children are over the worst in three to five days. The second and third nights are
+        often the hardest, and the barking cough can linger for about a week. So even if your child seems better during the
+        day, keep a close eye on them at night, and keep their room quiet and calm so they can rest. Rest helps a lot, and
+        so do fluids.
+    - layout: "bullets"
+      heading: "Is It Contagious?"
+      points: ["Yes, the virus spreads", "Cough and sneeze droplets", "Wash hands often", "Keep home until fever is gone"]
+      footage_query: "child washing hands sink"
+      narration: >-
+        Croup is caused by viruses that spread through coughs, sneezes, and touching surfaces. Wash hands often, and clean
+        toys and surfaces. Keep your child home until the fever is gone, and they are feeling well enough to play. Keeping
+        vaccines up to date, including the flu shot, can help prevent illnesses that cause croup.
+    - layout: "warning"
+      heading: "Call the Doctor Soon If"
+      points: ["Fever over 102 for a child", "Not drinking, or very sleepy", "Croup keeps coming back", "Not improving in 3 to 5 days"]
+      footage_query: "doctor talking with mother and child"
+      narration: >-
+        Call your child's doctor if your child has a fever over one hundred two degrees, is not drinking, seems very tired or
+        weak, if the croup keeps coming back, or if it does not improve after three to five days. Also call for any
+        baby under six months with a barking cough, or any worry that you cannot put aside.
+    - layout: "warning"
+      heading: "Call Nine One One If"
+      points: ["Noisy breathing at rest", "Ribs sucking in with each breath", "Blue or gray lips or face", "Drooling or cannot swallow"]
+      footage_query: "ambulance emergency lights"
+      narration: >-
+        Call nine one one or go to the emergency room right away if your child has noisy breathing even when calm and
+        resting, if the skin between the ribs or at the neck sucks in with each breath, if the lips or face look blue or
+        gray, if they drool and cannot swallow, or if they are very sleepy, limp, or hard to wake.
+    - layout: "outro"
+      heading: "Remember"
+      points: ["Stay calm, keep your child calm", "Most croup passes in days", "Noisy breathing at rest is an emergency"]
+      footage_query: "mother hugging child"
+      narration: >-
+        Remember: stay calm and keep your child calm, most croup passes in a few days, and noisy breathing at rest, blue
+        lips, or drooling is an emergency. Share this with a parent who is up at night. This video is for education only, not
+        medical advice. Like and subscribe to Health Support Studio for a new health video every day.
+  short_title: "Barking cough at night? It could be croup #Shorts"
+  short_caption: "Croup causes a barking cough in children. Know when to call 911. Educational only, not medical advice."
+  short_scenes:
+    - layout: "title"
+      heading: "Barking Cough?"
+      points: ["Could it be croup?"]
+      footage_query: "toddler lying in bed coughing"
+      narration: >-
+        Your toddler has a barking cough that sounds like a seal. Could it be croup?
+    - layout: "warning"
+      heading: "When It Is an Emergency"
+      points: ["Noisy breathing at rest", "Ribs sucking in", "Blue lips, drooling"]
+      footage_query: "mother holding sick child"
+      narration: >-
+        Croup is common and often mild. Stay calm, and keep your child calm, since crying makes it worse. But call nine one
+        one if your child has noisy breathing even at rest, if the skin between the ribs sucks in with each breath, if the
+        lips look blue or gray, or if they drool and cannot swallow.
+    - layout: "outro"
+      heading: "Full Video"
+      points: ["On YouTube"]
+      footage_query: "mother hugging child"
+      narration: >-
+        See what else helps in our full video on the Health Support Studio channel.
+story:
+  open: >-
+    Imagine Sam, a two year old. At two in the morning he wakes up with a barking cough, and his dad panics. By the end of
+    this video, you will know what Sam's dad should do first, and which signs mean he cannot wait.
+  twist: >-
+    Remember Sam? Here is the twist. Most croup is mild, and the first step is to stay calm, because crying makes the noisy
+    breathing worse, but noisy breathing at rest or blue lips means call right away.
+  end: >-
+    So what should Sam's dad do? Stay calm, hold Sam upright, offer sips of fluids, call the doctor in the morning, and call
+    nine one one if Sam has noisy breathing while resting, blue lips, or drooling.
+  short_cliff: >-
+    Sam is coughing like a barking seal at two in the morning. Is it time to rush to the ER?
+  reel_answer: >-
+    The answer: only if he has noisy breathing at rest, ribs sucking in, blue lips, or drooling. Otherwise, stay calm and call the doctor.
