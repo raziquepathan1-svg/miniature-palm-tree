@@ -1,0 +1,171 @@
+queue_topic: "Stroke warning signs: BE FAST and why every minute counts"
+style: "Warning Signs"
+sources:
+  - "CDC, Signs and Symptoms of Stroke: https://www.cdc.gov/stroke/signs-symptoms/index.html"
+  - "American Stroke Association, Stroke Symptoms: https://www.stroke.org/en/about-stroke/stroke-symptoms"
+  - "NINDS, Stroke: https://www.ninds.nih.gov/health-information/disorders/stroke"
+plan:
+  topic: "Stroke warning signs: BE FAST and why every minute counts"
+  title: "Stroke Signs: Learn BE FAST, Every Minute Counts"
+  description: |-
+    A stroke can happen to anyone, and the first few hours matter most. Learn the easy BE FAST signs, why you should call nine one one right away, what not to do, and the warning signs that can come and go.
+
+    In this video:
+    • What a stroke is
+    • The BE FAST signs
+    • Why every minute counts
+    • What to do, and what not to do
+    • Warning stroke signs that pass, and how to lower your risk
+
+    #Stroke #BEFAST #HeartHealth #HealthEducation
+  tags: ["stroke signs", "stroke symptoms", "BE FAST stroke", "FAST stroke signs", "signs of a stroke", "face drooping", "mini stroke", "TIA", "what to do if someone has a stroke", "stroke in women", "stroke warning signs", "call 911 stroke", "health education"]
+  thumbnail_text: "BE FAST"
+  thumbnail_highlight: "FAST"
+  thumbnail_photo_query: "older man face drooping concerned"
+  playlist: "Emergencies & First Aid"
+  scenes:
+    - layout: "title"
+      heading: "Stroke Signs: BE FAST"
+      points: ["Every minute counts"]
+      footage_query: "family at dinner table talking"
+      narration: >-
+        A stroke can strike without warning, at any age. The good news is that quick action can save a life, and save
+        a person's ability to speak, move, and live on their own. There is an easy way to remember the signs. It is
+        called BE FAST, and by the end of this video you will know it by heart.
+    - layout: "big_number"
+      heading: "Time Is Brain"
+      points: ["2 million", "brain cells lost each minute"]
+      footage_query: "ambulance driving at night"
+      narration: >-
+        A stroke happens when blood flow to part of the brain is blocked or a blood vessel bursts. Brain cells begin to die
+        within minutes. Doctors say time is brain, and every minute you save can mean less damage and a better life afterward. The faster a person gets treatment, the better the chance of recovery.
+        According to the Centers for Disease Control and Prevention, stroke is a leading cause of death and long term
+        disability in the United States.
+    - layout: "warning"
+      heading: "BE FAST: Balance and Eyes"
+      points: ["B: sudden loss of balance", "E: sudden trouble seeing", "Dizziness, trouble walking", "Vision loss in one or both eyes"]
+      footage_query: "man holding head dizzy"
+      narration: >-
+        Here is BE FAST. B is for balance. Is there a sudden loss of balance or coordination, or sudden dizziness? E is for
+        eyes. Is there sudden trouble seeing in one or both eyes, like blurry or double vision, or loss of sight? These
+        signs can come on suddenly, with no warning at all.
+    - layout: "warning"
+      heading: "BE FAST: Face and Arm"
+      points: ["F: one side of the face droops", "A: one arm drifts down", "Ask them to smile", "Ask them to raise both arms"]
+      footage_query: "doctor checking patient face"
+      narration: >-
+        F is for face. Ask the person to smile. Does one side of the face droop or feel numb? A is for arm. Ask them to
+        raise both arms. Does one arm drift downward, or feel weak or numb? Weakness on one side of the body is one of the
+        most common stroke signs.
+    - layout: "warning"
+      heading: "BE FAST: Speech and Time"
+      points: ["S: slurred or strange speech", "Ask them to repeat a sentence", "T: time to call nine one one", "Note when signs began"]
+      footage_query: "woman on phone calling emergency"
+      narration: >-
+        S is for speech. Is their speech slurred, or do they have trouble finding words or understanding you? Ask them to
+        repeat a simple sentence. T is for time. If you see any one of these signs, it is time to call nine one one right
+        away. Note the time the signs first started, because treatment depends on it.
+    - layout: "myth_fact"
+      heading: "Wait for It to Pass?"
+      points: ["Stroke signs may pass, so wait", "Call nine one one, even if signs fade"]
+      footage_query: "clock on wall close up"
+      narration: >-
+        Myth one: if the signs go away, it was nothing, so there is no need to call. Fact: signs that come and go can be
+        a transient ischemic attack, sometimes called a mini stroke. It is a warning that a bigger stroke may be coming. You
+        should still call nine one one and get checked right away, even if you feel better.
+    - layout: "bullets"
+      heading: "What to Do"
+      points: ["Call nine one one first", "Note the time signs began", "Keep them safe and calm", "Do not give food, drink or pills"]
+      footage_query: "paramedics helping patient"
+      narration: >-
+        If you think someone is having a stroke, call nine one one. Do not drive them yourself. Tell the dispatcher the
+        time the signs started. Help the person sit or lie down safely, and stay with them. Do not give them food, drink, or
+        any pills, including aspirin, unless the emergency team tells you to, because swallowing may be unsafe, and not every
+        stroke is the same kind.
+    - layout: "myth_fact"
+      heading: "Only Older People?"
+      points: ["Only older adults have strokes", "Strokes can happen at any age"]
+      footage_query: "young woman talking with doctor"
+      narration: >-
+        Myth two: only older people have strokes. Fact: risk goes up with age, but strokes also happen in younger adults
+        and, rarely, in children. Women can also have unusual signs, like sudden hiccups, nausea, or sudden confusion. Any
+        sudden change should be taken seriously. It does not matter whether the person seems young or healthy. If the signs are sudden, treat it as an emergency.
+    - layout: "bullets"
+      heading: "Why Fast Treatment Helps"
+      points: ["Clot-busting medicine has a time limit", "Some blockages can be removed", "Hospitals with stroke teams", "Earlier care means less damage"]
+      footage_query: "hospital hallway doctors walking"
+      narration: >-
+        Why does speed matter so much? Some treatments, like a clot busting medicine, only work within a few hours of when
+        the signs start. Some blockages can also be removed with a procedure. Paramedics can alert the hospital on the way
+        so a stroke team is ready when you arrive. The sooner treatment starts, the less brain damage there may be.
+    - layout: "bullets"
+      heading: "Know Your Risk"
+      points: ["High blood pressure", "Atrial fibrillation", "Diabetes, high cholesterol", "Smoking, older age"]
+      footage_query: "doctor measuring blood pressure"
+      narration: >-
+        The biggest risk factor for stroke is high blood pressure. Other risks include an irregular heartbeat called atrial
+        fibrillation, diabetes, high cholesterol, smoking, being overweight, not being active, and a family history of
+        stroke. Many of these can be treated, and treating them lowers your chance of a stroke.
+    - layout: "bullets"
+      heading: "Lower Your Chance"
+      points: ["Check blood pressure often", "Do not smoke", "Be active most days", "Take medicines as prescribed"]
+      footage_query: "older couple walking outdoors"
+      narration: >-
+        You can lower your chance of a stroke. Check your blood pressure, and follow your doctor's plan if it is high. Do
+        not smoke. Be active for about thirty minutes on most days, eat plenty of vegetables, fruit, and whole grains, and
+        take your medicines as prescribed, especially blood pressure medicines and blood thinners if you have been given
+        them.
+    - layout: "warning"
+      heading: "Call Nine One One If"
+      points: ["Any BE FAST sign", "Sudden severe headache", "Sudden confusion", "Signs that came and went"]
+      footage_query: "ambulance emergency lights"
+      narration: >-
+        Call nine one one right away for any BE FAST sign. Also call for a sudden, severe headache that feels like the
+        worst of your life, sudden confusion, or numbness on one side of the body. And call even if the signs pass. Do not
+        wait to see if it gets better, and do not wait until morning. Stroke teams would always rather see you early. A false alarm costs nothing, and a missed stroke can cost a life.
+    - layout: "outro"
+      heading: "Remember"
+      points: ["BE FAST: Balance, Eyes, Face, Arm, Speech, Time", "Call nine one one at the first sign", "Signs that pass still count"]
+      footage_query: "family walking together outdoors"
+      narration: >-
+        Remember BE FAST: balance, eyes, face, arm, speech, and time to call nine one one. Call at the first sign, and
+        call even if the signs pass. Share this with someone you love, because it may save a life. This video is for
+        education only, not medical advice. Like and subscribe to Health Support Studio for a new health video every day.
+  short_title: "BE FAST: the stroke signs to know #Shorts"
+  short_caption: "Learn the BE FAST stroke signs and call 911 right away. Educational only, not medical advice."
+  short_scenes:
+    - layout: "title"
+      heading: "Stroke: BE FAST"
+      points: ["Know the signs"]
+      footage_query: "family at dinner table talking"
+      narration: >-
+        Could you spot a stroke? Remember BE FAST.
+    - layout: "warning"
+      heading: "BE FAST"
+      points: ["Balance, Eyes", "Face, Arm, Speech", "Time: call nine one one"]
+      footage_query: "doctor checking patient face"
+      narration: >-
+        B, sudden loss of balance. E, sudden trouble seeing. F, one side of the face droops. A, one arm drifts down. S,
+        speech is slurred or strange. T, time to call nine one one. Do it at the first sign, even if the signs pass, and
+        note when they started. Do not drive, and do not give food, drink, or pills.
+    - layout: "outro"
+      heading: "Full Video"
+      points: ["On YouTube"]
+      footage_query: "family walking together outdoors"
+      narration: >-
+        Learn the full steps in our video on the Health Support Studio channel.
+story:
+  open: >-
+    Imagine Tom, sixty four, at the breakfast table. His wife notices that his smile looks lopsided and his words are
+    slurred. After a minute it seems to fade, and Tom says he feels fine. By the end of this video, you will know what
+    his wife should do.
+  twist: >-
+    Remember Tom? Here is the twist. Signs that fade can still be a mini stroke, a warning that a bigger stroke may be
+    coming, and the need to call is the same.
+  end: >-
+    So what should Tom's wife do? Call nine one one at once, note the time the signs began, keep Tom safe and calm, and
+    give him nothing to eat, drink, or take until help arrives.
+  short_cliff: >-
+    Tom's face looked lopsided and his speech was slurred, but it faded after a minute. Is it safe to wait?
+  reel_answer: >-
+    The answer: no. Signs that fade can be a mini stroke, so call nine one one and note when they began.

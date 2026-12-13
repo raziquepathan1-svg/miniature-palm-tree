@@ -1,0 +1,178 @@
+queue_topic: "Sinus infection or a cold: when you really need antibiotics"
+style: "Top Questions"
+sources:
+  - "CDC, Sinus Infection (Sinusitis): https://www.cdc.gov/antibiotic-use/sinus-infection.html"
+  - "MedlinePlus, Sinusitis: https://medlineplus.gov/sinusitis.html"
+  - "NIDCD, Sinusitis: https://www.nidcd.nih.gov/health/sinusitis"
+plan:
+  topic: "Sinus infection or a cold: when you really need antibiotics"
+  title: "Sinus Infection or a Cold? When Antibiotics Help"
+  description: |-
+    Stuffy nose, pressure in your face, and thick yellow or green mucus. Is it a sinus infection that needs antibiotics, or just a cold? Most sinus infections are caused by viruses, and antibiotics do not help those. Learn how to tell, what really helps, and the warning signs to see a doctor.
+
+    In this video:
+    • What a sinus infection is
+    • Viral or bacterial: how doctors tell
+    • Does green mucus mean antibiotics?
+    • What helps at home
+    • Warning signs that need a doctor
+
+    #SinusInfection #Antibiotics #ColdAndFlu #HealthEducation
+  tags: ["sinus infection", "sinus infection or cold", "sinusitis symptoms", "do i need antibiotics for a sinus infection", "green mucus", "sinus pressure", "how long does a sinus infection last", "sinus infection home remedies", "saline rinse", "viral sinus infection", "when to see a doctor sinus infection", "health education"]
+  thumbnail_text: "GREEN MUCUS?"
+  thumbnail_highlight: "GREEN"
+  thumbnail_photo_query: "woman holding face sinus pressure"
+  playlist: "Infections & Vaccines"
+  scenes:
+    - layout: "title"
+      heading: "Sinus Infection or Cold?"
+      points: ["When antibiotics really help"]
+      footage_query: "woman blowing nose tissue"
+      narration: >-
+        Your nose is blocked, your face feels full, and the mucus is thick and green. Surely that is a sinus infection that
+        needs antibiotics. Not so fast. Most are not, and taking antibiotics when you do not need them can cause real
+        harm. Here is how to tell the difference, and what actually helps.
+    - layout: "big_number"
+      heading: "Very Common"
+      points: ["About 1 in 8", "US adults get one each year"]
+      footage_query: "doctor talking to patient"
+      narration: >-
+        According to the Centers for Disease Control and Prevention, about one in eight adults in the United States is
+        diagnosed with a sinus infection each year. Your sinuses are air spaces behind your forehead, cheeks, and eyes. When
+        they get swollen and filled with fluid, germs can grow, and you feel stuffed up and sore.
+    - layout: "warning"
+      heading: "Common Signs"
+      points: ["Stuffy or runny nose", "Pressure in face, cheeks or forehead", "Thick yellow or green mucus", "Cough, bad breath, tiredness"]
+      footage_query: "man touching cheeks sinus pain"
+      narration: >-
+        Common signs of a sinus infection are a stuffy or runny nose, pressure or pain around the eyes, cheeks, or forehead,
+        thick yellow or green mucus, a cough that is worse at night, and a reduced sense of smell. Bad breath, tiredness,
+        and an ache in the upper teeth can also happen. A cold can cause the same symptoms.
+    - layout: "myth_fact"
+      heading: "Green Mucus Means Antibiotics?"
+      points: ["Green mucus means bacteria", "Color alone does not tell the cause"]
+      footage_query: "pharmacist handing medicine"
+      narration: >-
+        Myth one: green or yellow mucus means you need an antibiotic. Fact: the color comes from white blood cells and
+        enzymes that your body sends to fight any infection, including a virus. Color alone does not tell your doctor if
+        the cause is a virus or bacteria. What matters more is how long the symptoms last and how bad they get.
+    - layout: "bullets"
+      heading: "Viral or Bacterial?"
+      points: ["Most sinus infections are viral", "Viral ones clear in 7 to 10 days", "Antibiotics do not help viruses", "Time and rest do"]
+      footage_query: "woman resting on sofa blanket"
+      narration: >-
+        Most sinus infections are caused by viruses, often the same viruses that cause a cold. These usually get better by
+        themselves within about seven to ten days. Antibiotics do not work on viruses, and they cannot make you get better
+        faster. They can cause side effects like diarrhea or rash, and they can lead to antibiotic resistance, which makes
+        future infections harder to treat.
+    - layout: "warning"
+      heading: "When It May Be Bacterial"
+      points: ["Symptoms over 10 days, no better", "High fever over 102, for 3 days", "Severe face pain", "Getting better, then much worse"]
+      footage_query: "doctor examining patient nose"
+      narration: >-
+        Your doctor may think it could be bacterial if your symptoms last more than ten days without getting better, if you
+        have a high fever of one hundred two degrees or more along with a thick nasal discharge for three or four days in a
+        row, or if you were getting better and then suddenly got worse again. In these cases, see your doctor. They will
+        decide if an antibiotic is needed.
+    - layout: "bullets"
+      heading: "What Helps at Home"
+      points: ["Rest and plenty of fluids", "Saline spray or rinse", "A warm, wet cloth on the face", "Pain reliever, if safe for you"]
+      footage_query: "person drinking tea at home"
+      narration: >-
+        What helps at home? Rest and drink plenty of fluids. Saline nose spray or rinse can wash out mucus. If you use a
+        rinse, use distilled, sterile, or boiled and cooled water, never plain tap water. A warm, wet cloth on your face
+        may ease pressure. Ask your doctor or pharmacist about over the counter pain relievers that are safe for you.
+    - layout: "warning"
+      heading: "Safe Nasal Rinsing"
+      points: ["Use distilled or boiled water", "Cool boiled water first", "Clean the device after use", "Never use plain tap water"]
+      footage_query: "nasal rinse bottle bathroom sink"
+      narration: >-
+        Nasal rinsing can help, but the water must be safe. Use distilled or sterile water, or tap water that has been
+        boiled for at least one minute and then cooled. Tap water straight from the faucet can carry germs that are harmful
+        in the nose. Rinse your device after every use and let it air dry.
+    - layout: "myth_fact"
+      heading: "Decongestant Sprays Daily?"
+      points: ["Nose sprays are fine for weeks", "Use medicated sprays only a few days"]
+      footage_query: "woman using nasal spray"
+      narration: >-
+        Myth two: decongestant nose sprays are safe to use for as long as you like. Fact: if you use them for more than
+        about three days, the stuffiness can come back worse, called rebound congestion. Read the label. If you are not sure
+        what to use, ask your pharmacist.
+    - layout: "bullets"
+      heading: "If You Get an Antibiotic"
+      points: ["Take every dose as prescribed", "Ask about side effects", "Do not share or save pills", "Call if not better in days"]
+      footage_query: "pill organizer on table"
+      narration: >-
+        If your doctor does prescribe an antibiotic, take it exactly as directed, and finish the full course unless your
+        doctor tells you to stop. Ask about side effects. Never share antibiotics or save leftovers for next time. And call
+        your doctor if you are not feeling better after a few days of treatment.
+    - layout: "bullets"
+      heading: "Lower Your Chance"
+      points: ["Wash your hands often", "Stay current on vaccines", "Do not smoke or breathe smoke", "Treat allergies"]
+      footage_query: "washing hands at kitchen sink"
+      narration: >-
+        You can lower your chance of a sinus infection. Wash your hands often, keep your vaccines up to date, including the
+        flu shot, and stay away from cigarette smoke. If you have allergies, treat them, because swollen nasal passages make
+        infections more likely. Good rest and fluids help your body fight colds too.
+    - layout: "warning"
+      heading: "See a Doctor Soon If"
+      points: ["Symptoms over 10 days", "Fever for more than 3 days", "Frequent sinus infections", "Symptoms get worse after improving"]
+      footage_query: "doctor talking with patient office"
+      narration: >-
+        See a doctor if your symptoms last more than ten days, if you have a fever that goes on for more than three days,
+        if you keep getting sinus infections, or if you get better and then get worse. Also see a doctor if you have a
+        weak immune system, or you are not sure what is going on.
+    - layout: "warning"
+      heading: "Go to the ER If"
+      points: ["Swelling or redness around an eye", "Vision change or double vision", "Severe headache, stiff neck", "Confusion"]
+      footage_query: "ambulance emergency entrance"
+      narration: >-
+        Go to the emergency room or call nine one one if you have swelling or redness around one eye, trouble seeing or
+        double vision, a severe headache with a stiff neck, confusion, or a very high fever. These are rare, but they can
+        mean the infection has spread, and they need care right away.
+    - layout: "outro"
+      heading: "Remember"
+      points: ["Most sinus infections are viral", "Green mucus alone is not enough", "Watch for 10 days or worsening"]
+      footage_query: "family at home kitchen"
+      narration: >-
+        Remember: most sinus infections are viral, green mucus alone does not mean you need antibiotics, and the warning signs
+        are more than ten days, a high fever, or getting worse. Share this with someone who is stuffed up. This video is for
+        education only, not medical advice. Like and subscribe to Health Support Studio for a new health video every day.
+  short_title: "Green mucus means you need antibiotics? #Shorts"
+  short_caption: "Most sinus infections are viral. Antibiotics do not help those. Educational only, not medical advice."
+  short_scenes:
+    - layout: "title"
+      heading: "Green Mucus?"
+      points: ["Do you need antibiotics?"]
+      footage_query: "woman blowing nose tissue"
+      narration: >-
+        Thick green mucus. Does that mean you need antibiotics?
+    - layout: "warning"
+      heading: "When to See a Doctor"
+      points: ["Over 10 days", "High fever for 3 days", "Better, then worse"]
+      footage_query: "doctor talking with patient office"
+      narration: >-
+        Not usually. The color comes from your immune cells, and most sinus infections are caused by viruses, which
+        antibiotics do not treat. See your doctor if symptoms last more than ten days, if you have a high fever for three
+        days in a row, or if you got better and then got worse. Go to the emergency room for swelling around an eye or a
+        stiff neck.
+    - layout: "outro"
+      heading: "Full Video"
+      points: ["On YouTube"]
+      footage_query: "family at home kitchen"
+      narration: >-
+        Learn what really helps in our full video on the Health Support Studio channel.
+story:
+  open: >-
+    Imagine Mia. She has had a stuffy nose and thick green mucus for four days, and she is sure she needs an antibiotic. By
+    the end of this video, you will know whether she does, and what would change the answer.
+  twist: >-
+    Remember Mia? Here is the twist. Green mucus does not mean bacteria, and most sinus infections are viral, but
+    symptoms over ten days, a high fever, or getting worse after getting better can change the answer.
+  end: >-
+    So what should Mia do? Rest, drink fluids, use a safe saline rinse, and see a doctor if she is not better after ten
+    days, gets a high fever, or gets worse.
+  short_cliff: >-
+    Mia's mucus has been green for four days, and she wants an antibiotic. Does she need one?
+  reel_answer: >-
+    The answer: usually not. Green color does not mean bacteria, so give a viral sinus infection time, and see a doctor after ten days.
