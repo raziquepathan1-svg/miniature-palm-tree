@@ -1684,5 +1684,21 @@
     "variant": 2,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "9QS_hmgwbww",
+    "text": "MOST DON'T",
+    "highlight": "MOST",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/9QS_hmgwbww.jpg"
+  },
+  {
+    "youtube_id": "0XnsofXkjbY",
+    "text": "RED EYE?",
+    "highlight": "RED",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/9QS_hmgwbww.jpg",
+    "vertical": true,
+    "variant": 0
   }
 ]
