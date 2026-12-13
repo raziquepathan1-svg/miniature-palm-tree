@@ -1,0 +1,176 @@
+queue_topic: "Lung cancer screening: who should get a low dose CT scan"
+style: "Top Questions"
+sources:
+  - "USPSTF, Lung Cancer Screening: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening"
+  - "CDC, Lung Cancer Screening: https://www.cdc.gov/lung-cancer/screening/index.html"
+  - "NCI, Lung Cancer Screening (PDQ): https://www.cancer.gov/types/lung/patient/lung-screening-pdq"
+plan:
+  topic: "Lung cancer screening: who should get a low dose CT scan"
+  title: "Lung Cancer Screening: Who Should Get the Scan?"
+  description: |-
+    Lung cancer often causes no signs until it has spread. A yearly low dose CT scan can find it earlier in people at high risk, when it is easier to treat. Learn who is advised to get screened, what the scan is like, the risks and limits, and why quitting smoking still matters most.
+
+    In this video:
+    • Why screening matters
+    • Who should be screened
+    • What a low dose CT scan is like
+    • Risks and false alarms
+    • Warning signs that need a doctor now
+
+    #LungCancer #CancerScreening #LungHealth #HealthEducation
+  tags: ["lung cancer screening", "low dose CT scan", "who should get a lung cancer screening", "lung cancer early signs", "20 pack year", "lung cancer smokers", "lung scan", "lung cancer prevention", "former smokers screening", "lung nodule", "health education"]
+  thumbnail_text: "SMOKED BEFORE?"
+  thumbnail_highlight: "SMOKED"
+  thumbnail_photo_query: "doctor looking at lung scan"
+  playlist: "Tests & Doctor Visits"
+  scenes:
+    - layout: "title"
+      heading: "Lung Cancer Screening"
+      points: ["Who should get the scan?"]
+      footage_query: "doctor looking at chest scan"
+      narration: >-
+        Lung cancer is one of the hardest cancers to catch early, because it often causes no signs until it has spread. But
+        there is a scan that can find it sooner in people at higher risk. Are you or someone you love one of them? Here is
+        who should be screened, what the scan is like, and what to know before you decide.
+    - layout: "big_number"
+      heading: "Why Screening Matters"
+      points: ["No early signs", "most lung cancers found late"]
+      footage_query: "ct scanner hospital room"
+      narration: >-
+        Lung cancer is a leading cause of cancer death in the United States. Many people have no signs at all in the early
+        stages, so by the time a cough or pain appears, the cancer may have spread. Screening looks for cancer in people who
+        feel fine, when it is smaller and easier to treat.
+    - layout: "bullets"
+      heading: "Who Should Be Screened"
+      points: ["Age 50 to 80", "A 20 pack-year smoking history", "Smoke now, or quit within 15 years", "Healthy enough for treatment"]
+      footage_query: "older man talking with doctor"
+      narration: >-
+        The United States Preventive Services Task Force recommends a yearly lung scan for adults aged fifty to eighty who
+        have a smoking history of at least twenty pack years, and who either still smoke or quit within the past fifteen
+        years. Screening stops once you have not smoked for fifteen years, or if a health problem would keep you from
+        having treatment.
+    - layout: "bullets"
+      heading: "What Is a Pack-Year?"
+      points: ["Packs per day times years smoked", "One pack a day for 20 years", "Two packs a day for 10 years", "Ask your doctor to help count"]
+      footage_query: "doctor explaining chart to patient"
+      narration: >-
+        A pack year is how much you smoked, in packs per day times the number of years. One pack a day for twenty years is
+        twenty pack years, and so is two packs a day for ten years. If you are not sure how to count, your doctor can help
+        you work it out. Be honest, because it helps your doctor decide what is right for you.
+    - layout: "myth_fact"
+      heading: "Only Current Smokers?"
+      points: ["Screening is only for current smokers", "Recent quitters may need it too"]
+      footage_query: "older woman walking outdoors"
+      narration: >-
+        Myth one: screening is only for people who smoke today. Fact: if you quit within the past fifteen years and meet the
+        other criteria, you may still be advised to get screened. Your risk stays higher for years after you quit, even
+        though it does go down. Do not skip it just because you stopped.
+    - layout: "bullets"
+      heading: "The Scan Itself"
+      points: ["Low dose CT scan", "About 10 minutes", "No needles or dye", "You lie still and hold your breath"]
+      footage_query: "patient entering ct scanner"
+      narration: >-
+        The test is a low dose CT scan of the chest. You lie on a table that slides through a large ring, and you hold your
+        breath for a few seconds while the pictures are taken. There is no needle and no dye, and the whole visit takes
+        about ten minutes. It uses much less radiation than a regular CT scan.
+    - layout: "bullets"
+      heading: "After the Scan"
+      points: ["Many scans show small spots", "Most spots are not cancer", "You may need a repeat scan", "Your doctor explains results"]
+      footage_query: "doctor showing results to patient"
+      narration: >-
+        Many scans show small spots, called nodules, in the lungs. Most are not cancer, and are scars or old infections.
+        Your doctor may suggest a follow up scan in a few months to see if a spot changes, or other tests if it looks
+        concerning. Waiting for results can be stressful, so ask your doctor to explain what each step means.
+    - layout: "myth_fact"
+      heading: "Does It Replace Quitting?"
+      points: ["A scan means smoking is safe", "Quitting matters most for your health"]
+      footage_query: "man refusing cigarette"
+      narration: >-
+        Myth two: if I get screened, smoking is not as risky. Fact: screening does not prevent cancer, it only looks for
+        it. The most important thing you can do for your lungs is to quit smoking, and the sooner the better. If you
+        smoke, ask your doctor about medicines and support. Screening and quitting work together.
+    - layout: "bullets"
+      heading: "Risks and Limits"
+      points: ["False alarms and extra tests", "Small amount of radiation", "May find other problems", "Not a guarantee"]
+      footage_query: "doctor talking with patient office"
+      narration: >-
+        Screening has downsides too. Some scans cause false alarms that lead to more tests, and rarely to procedures that
+        turn out to be unneeded. There is a small amount of radiation. The scan may find other findings in the chest or
+        elsewhere. And it does not catch every cancer. That is why this is a decision to make with your doctor.
+    - layout: "bullets"
+      heading: "Costs and Getting Started"
+      points: ["Most insurance covers it", "Medicare covers it for those who qualify", "Ask for a shared decision visit", "Choose an experienced center"]
+      footage_query: "woman on phone making appointment"
+      narration: >-
+        In the United States, most insurance plans and Medicare cover yearly lung screening for those who qualify. Start by
+        asking your doctor for a shared decision making visit, where you talk about the benefits and risks. Choose a center that
+        does many of these scans, and keep to your yearly schedule.
+    - layout: "warning"
+      heading: "Signs Needing a Doctor Now"
+      points: ["Cough over 3 weeks", "Coughing up blood", "Chest pain, hoarseness", "Unexplained weight loss"]
+      footage_query: "man coughing into tissue"
+      narration: >-
+        Screening is only for people with no signs. If you have a cough that does not go away for three weeks or more,
+        you cough up blood, you have chest pain, new hoarseness, shortness of breath, or weight loss you cannot explain,
+        see your doctor soon. Do not wait for your yearly scan, and do not assume it is just a smoker's cough.
+    - layout: "warning"
+      heading: "Call Nine One One If"
+      points: ["Coughing up a lot of blood", "Severe trouble breathing", "Sudden chest pain", "Fainting"]
+      footage_query: "ambulance emergency lights"
+      narration: >-
+        Call nine one one if you cough up a lot of blood, have severe trouble breathing, sudden chest pain, or you feel faint
+        or pass out. These are emergencies that need care right away.
+    - layout: "bullets"
+      heading: "Protect Your Lungs"
+      points: ["Do not smoke", "Test your home for radon", "Avoid secondhand smoke", "Wear a mask around dust"]
+      footage_query: "family walking outdoors clean air"
+      narration: >-
+        Whether or not you qualify for screening, there are ways to protect your lungs. Do not smoke, and avoid
+        secondhand smoke. Test your home for radon, a natural gas that can build up indoors and raises the risk of lung
+        cancer. Follow safety rules at work if you are around dust or chemicals. These steps lower your risk.
+    - layout: "outro"
+      heading: "Remember"
+      points: ["Ages 50 to 80 with smoking history", "A yearly low dose scan", "Quitting still matters most"]
+      footage_query: "older couple walking outdoors"
+      narration: >-
+        Remember: if you are between fifty and eighty, have a heavy smoking history, and smoke or quit within fifteen years,
+        ask your doctor about a yearly low dose scan. Quitting still matters most. Share this with someone who used to
+        smoke. This video is for education only, not medical advice. Like and subscribe to Health Support Studio for a new
+        health video every day.
+  short_title: "Smoked for years? Ask about this scan #Shorts"
+  short_caption: "A yearly low dose CT scan can find lung cancer early in people at high risk. Educational only, not medical advice."
+  short_scenes:
+    - layout: "title"
+      heading: "Lung Cancer Scan"
+      points: ["Who should get it?"]
+      footage_query: "doctor looking at chest scan"
+      narration: >-
+        Lung cancer often has no early signs. Is there a scan that can find it sooner?
+    - layout: "bullets"
+      heading: "Who Should Ask"
+      points: ["Age 50 to 80", "20 pack-year history", "Smoke now or quit within 15 years"]
+      footage_query: "patient entering ct scanner"
+      narration: >-
+        Yes. A yearly low dose CT scan is recommended for adults aged fifty to eighty with at least a twenty pack year
+        smoking history who still smoke or quit within the last fifteen years. The scan takes about ten minutes, with no
+        needles. Talk to your doctor about the benefits and risks, and keep working on quitting.
+    - layout: "outro"
+      heading: "Full Video"
+      points: ["On YouTube"]
+      footage_query: "older couple walking outdoors"
+      narration: >-
+        Learn who qualifies in our full video on the Health Support Studio channel.
+story:
+  open: >-
+    Imagine Frank, sixty two. He smoked a pack a day for thirty years and quit eight years ago. He feels fine, so he
+    thinks he does not need any lung tests. By the end of this video, you will know if Frank should ask about a scan.
+  twist: >-
+    Remember Frank? Here is the twist. Because he is between fifty and eighty, has more than twenty pack years, and quit
+    within fifteen years, he is exactly who the screening guidance is for, even though he feels fine.
+  end: >-
+    So what should Frank do? Ask his doctor about a yearly low dose CT scan, talk about the benefits and risks, and see a
+    doctor right away for a cough over three weeks or blood in his cough.
+  short_cliff: >-
+    Frank quit smoking eight years ago and feels fine. Does he still need a lung scan?
+  reel_answer: >-
+    The answer: maybe yes. Age fifty to eighty, twenty pack years, and quit within fifteen years is the group advised to ask about a yearly scan.

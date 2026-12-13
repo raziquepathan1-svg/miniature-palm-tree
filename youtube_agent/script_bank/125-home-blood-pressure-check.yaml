@@ -1,0 +1,170 @@
+queue_topic: "How to check your blood pressure at home the right way"
+style: "Top Questions"
+sources:
+  - "American Heart Association, Monitoring Your Blood Pressure at Home: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home"
+  - "American Heart Association, Understanding Blood Pressure Readings: https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings"
+  - "CDC, About High Blood Pressure: https://www.cdc.gov/high-blood-pressure/about/index.html"
+plan:
+  topic: "How to check your blood pressure at home the right way"
+  title: "Blood Pressure at Home: Are You Doing It Right?"
+  description: |-
+    Checking your blood pressure at home can give you a clearer picture than a single reading at the doctor's office. But small mistakes can change the numbers by a lot. Learn how to pick a cuff, how to sit, when to measure, how to read the numbers, and what to do if a reading is very high.
+
+    In this video:
+    • Why check blood pressure at home
+    • How to choose a monitor and cuff
+    • The right way to measure, step by step
+    • What the numbers mean
+    • When a reading needs urgent care
+
+    #BloodPressure #Hypertension #HeartHealth #HealthEducation
+  tags: ["blood pressure at home", "how to take blood pressure", "home blood pressure monitor", "blood pressure readings", "normal blood pressure", "high blood pressure", "blood pressure cuff size", "how to check blood pressure correctly", "hypertension", "blood pressure chart", "when to call 911 blood pressure", "health education"]
+  thumbnail_text: "YOU'RE DOING IT WRONG"
+  thumbnail_highlight: "WRONG"
+  thumbnail_photo_query: "person checking blood pressure at home"
+  playlist: "Heart & Blood Pressure"
+  scenes:
+    - layout: "title"
+      heading: "Blood Pressure at Home"
+      points: ["Are you doing it right?"]
+      footage_query: "person using home blood pressure monitor"
+      narration: >-
+        Many people check their blood pressure at home, but small mistakes can make the numbers read too high or too low.
+        A wrong number can lead to worry, or to missing a real problem. In this video, you will learn the right way to take
+        your blood pressure, step by step, and what the numbers mean.
+    - layout: "big_number"
+      heading: "Why Check at Home?"
+      points: ["About half", "of US adults have high blood pressure"]
+      footage_query: "doctor measuring patient blood pressure"
+      narration: >-
+        According to the Centers for Disease Control and Prevention, about half of adults in the United States have high
+        blood pressure, and many do not know it, because it often has no signs. Readings at home can show your usual pattern,
+        catch problems that a short office visit may miss, and help you and your doctor see if your treatment is working.
+    - layout: "bullets"
+      heading: "Choose the Right Monitor"
+      points: ["Upper arm cuff, not wrist", "Cuff that fits your arm", "Look for a validated device", "Ask your pharmacist"]
+      footage_query: "pharmacist showing blood pressure monitor"
+      narration: >-
+        Pick an automatic monitor with an upper arm cuff. These are generally more reliable than wrist or finger devices. The
+        cuff must fit your arm, because a cuff that is too small gives readings that are too high. Look for a device that has been
+        tested for accuracy, and bring it to your next visit so your doctor can compare it with theirs.
+    - layout: "bullets"
+      heading: "Before You Measure"
+      points: ["No caffeine, exercise or smoking for 30 minutes", "Empty your bladder first", "Rest quietly for 5 minutes", "Sit with your back supported"]
+      footage_query: "man sitting at kitchen table calm"
+      narration: >-
+        Prepare before you measure. Do not have caffeine, exercise, or smoke for at least thirty minutes before. Use the
+        bathroom first, because a full bladder can raise the number. Sit quietly for five minutes, with your back supported and
+        no talking or looking at your phone. Being stressed or rushed can push your reading up.
+    - layout: "bullets"
+      heading: "Get Your Position Right"
+      points: ["Feet flat on the floor", "Legs uncrossed", "Arm resting on a table, at heart level", "Cuff on bare skin, not over clothes"]
+      footage_query: "woman placing cuff on arm"
+      narration: >-
+        Position matters a lot. Sit in a chair with both feet flat on the floor, and your legs uncrossed. Rest your arm on
+        a table so the cuff is at the level of your heart. Put the cuff on bare skin, not over a sleeve. Do not talk while it is
+        working. Small mistakes in position can change a reading by ten points or more.
+    - layout: "myth_fact"
+      heading: "Does Arm Choice Matter?"
+      points: ["Any position gives the same number", "Sitting wrong can change the number a lot"]
+      footage_query: "person crossing legs on sofa"
+      narration: >-
+        Myth one: it does not matter how you sit. Fact: crossing your legs, sitting without back support, or holding your arm
+        in the air can raise your reading. For your first time, take readings on both arms, and use the arm with the higher
+        number from then on, unless your doctor tells you otherwise.
+    - layout: "bullets"
+      heading: "How Often to Measure"
+      points: ["Two readings, one minute apart", "Morning and evening", "Take them for 7 days", "Write down every number"]
+      footage_query: "person writing numbers in notebook"
+      narration: >-
+        Take two readings, one minute apart, and write down both. The American Heart Association suggests measuring in the
+        morning before medicines, and in the evening, for about a week before a doctor's visit. Record the date, the time, and
+        the numbers in a notebook or an app, and bring it with you. A pattern is more useful than one number.
+    - layout: "bullets"
+      heading: "What the Numbers Mean"
+      points: ["Normal: under 120 over 80", "Elevated: 120 to 129 over under 80", "High: 130 over 80 or higher", "Both numbers count"]
+      footage_query: "blood pressure monitor display close up"
+      narration: >-
+        Here is a simple guide from the American Heart Association. A normal reading is below one twenty over eighty.
+        Elevated is one twenty to one twenty nine, with a bottom number under eighty. High blood pressure starts at one thirty
+        over eighty or higher. One high reading does not mean you have high blood pressure, but a pattern of high readings
+        should be shared with your doctor.
+    - layout: "myth_fact"
+      heading: "Feel Fine, Pressure Fine?"
+      points: ["You would feel it if it were high", "High pressure often has no signs"]
+      footage_query: "doctor talking with older patient"
+      narration: >-
+        Myth two: I would know if my blood pressure was high. Fact: most people have no signs at all, which is why it is
+        called the silent killer. Some people feel headaches or dizzy, but many do not. The only way to know is to measure it,
+        and over time, high blood pressure raises the risk of heart attack, stroke, and kidney disease.
+    - layout: "warning"
+      heading: "Very High Reading"
+      points: ["180 over 120 or higher", "Rest five minutes and measure again", "No symptoms: call your doctor", "With symptoms: call nine one one"]
+      footage_query: "person on phone with doctor"
+      narration: >-
+        If your reading is one eighty over one twenty or higher, rest quietly for five minutes and measure again. If it is
+        still that high and you have no symptoms, call your doctor right away for advice. If you also have chest pain,
+        shortness of breath, back pain, weakness or numbness, a change in vision, or trouble speaking, call nine one one.
+    - layout: "bullets"
+      heading: "If Your Numbers Are High"
+      points: ["Share your log with your doctor", "Take medicines as prescribed", "Cut back on salt", "Be active most days"]
+      footage_query: "couple cooking healthy meal"
+      narration: >-
+        If your readings are often high, share your log with your doctor. Do not change or stop medicines on your own. Eating
+        less salt, being more active, keeping a healthy weight, limiting alcohol, and not smoking all help lower blood pressure.
+        Many people need both lifestyle changes and medicines, and that is normal.
+    - layout: "warning"
+      heading: "Do Not Overdo It"
+      points: ["Do not check many times a day", "No medicine changes on your own", "Low numbers with dizziness: call", "Ask your doctor what is right"]
+      footage_query: "doctor talking with patient office"
+      narration: >-
+        Checking over and over can raise anxiety and your readings. Stick to the schedule your doctor suggests. Do not
+        change your medicines based on one number. And if your readings are low and you feel dizzy, faint, or weak, call your
+        doctor, because it may mean your medicine needs adjusting.
+    - layout: "outro"
+      heading: "Remember"
+      points: ["Sit, rest five minutes, cuff at heart level", "Two readings, morning and evening", "Very high with symptoms: call 911"]
+      footage_query: "family at home together"
+      narration: >-
+        Remember: sit, rest for five minutes, keep the cuff at heart level, take two readings in the morning and evening, and
+        share the numbers with your doctor. A reading of one eighty over one twenty with symptoms is an emergency. Share this
+        with someone who has a blood pressure monitor. This video is for education only, not medical advice. Like and
+        subscribe to Health Support Studio for a new health video every day.
+  short_title: "Checking blood pressure at home? Do this #Shorts"
+  short_caption: "Rest five minutes, feet flat, cuff at heart level. Educational only, not medical advice."
+  short_scenes:
+    - layout: "title"
+      heading: "Blood Pressure at Home"
+      points: ["Get the right number"]
+      footage_query: "person using home blood pressure monitor"
+      narration: >-
+        Checking your blood pressure at home? Small mistakes change the number.
+    - layout: "bullets"
+      heading: "Do It Right"
+      points: ["Rest for 5 minutes", "Feet flat, back supported", "Cuff at heart level"]
+      footage_query: "woman placing cuff on arm"
+      narration: >-
+        Skip caffeine, exercise, and smoking for thirty minutes first. Rest for five minutes, with your feet flat and back
+        supported. Put the cuff on bare skin at heart level. Take two readings, one minute apart, morning and evening. A
+        reading of one eighty over one twenty or higher with chest pain, trouble breathing, or weakness means call nine one
+        one.
+    - layout: "outro"
+      heading: "Full Video"
+      points: ["On YouTube"]
+      footage_query: "family at home together"
+      narration: >-
+        Learn what the numbers mean in our full video on the Health Support Studio channel.
+story:
+  open: >-
+    Imagine Ellen, sixty one. She just bought a home monitor, and her first reading is high, so she panics. She took it
+    right after climbing the stairs, with her legs crossed. By the end of this video, you will know what she did wrong, and what to do next.
+  twist: >-
+    Remember Ellen? Here is the twist. Climbing stairs, crossed legs, and no rest can all push the number up, so she should
+    sit and rest for five minutes with her feet flat, and measure again.
+  end: >-
+    So what should Ellen do? Rest five minutes, sit with her feet flat and the cuff at heart level, take two readings, keep a
+    log for a week, and call nine one one only if the reading is very high with symptoms.
+  short_cliff: >-
+    Ellen's first home reading is high, and she just climbed the stairs. Should she panic?
+  reel_answer: >-
+    The answer: no. Rest five minutes, sit properly, and measure again. A very high reading with symptoms is the one that needs nine one one.

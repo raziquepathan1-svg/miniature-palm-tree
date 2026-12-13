@@ -1,0 +1,175 @@
+queue_topic: "Holiday stress, loneliness and grief: how to cope and when to get help"
+style: "Top Questions"
+sources:
+  - "NIMH, I'm So Stressed Out! Fact Sheet: https://www.nimh.nih.gov/health/publications/so-stressed-out-fact-sheet"
+  - "988 Suicide and Crisis Lifeline: https://988lifeline.org/"
+  - "NIMH, Depression: https://www.nimh.nih.gov/health/topics/depression"
+plan:
+  topic: "Holiday stress, loneliness and grief: how to cope and when to get help"
+  title: "Holiday Stress, Loneliness or Grief? What Helps"
+  description: |-
+    The holidays can bring joy, and they can also bring stress, loneliness, and grief. If this season feels heavy for you, you are not alone. Learn what holiday stress looks like, simple things that help, how to cope with grief when a loved one is missing, and the signs that mean it is time to get help, including the nine eight eight crisis line.
+
+    In this video:
+    • Why the holidays can feel hard
+    • Signs of stress and low mood
+    • Simple ways to cope
+    • Grief and loneliness at the holidays
+    • When to get help, and who to call
+
+    #HolidayStress #MentalHealth #Grief #HealthEducation
+  tags: ["holiday stress", "holiday blues", "loneliness at the holidays", "grief at the holidays", "coping with grief", "holiday anxiety", "mental health tips", "how to cope with holiday stress", "988 lifeline", "feeling sad at christmas", "seasonal stress", "health education"]
+  thumbnail_text: "HEAVY HOLIDAYS?"
+  thumbnail_highlight: "HEAVY"
+  thumbnail_photo_query: "woman looking out window thoughtful holiday lights"
+  playlist: "Healthy Habits & Prevention"
+  scenes:
+    - layout: "title"
+      heading: "Holiday Stress and Grief"
+      points: ["When the season feels heavy"]
+      footage_query: "woman looking out window evening lights"
+      narration: >-
+        The holidays are supposed to be the happiest time of the year. But for many people, they bring stress, loneliness,
+        or grief for someone who is no longer here. If this season feels heavy for you, you are not broken, and you are not
+        alone. Here is what is going on, what helps, and when to reach out for help.
+    - layout: "big_number"
+      heading: "More Common Than You Think"
+      points: ["Most people", "feel more stress in the holidays"]
+      footage_query: "family cooking in kitchen"
+      narration: >-
+        Money worries, family tension, travel, cooking, shopping, and long to do lists add up. Many people say the holidays
+        make them feel more stressed, tired, or sad. For people who have lost a loved one, are far from family, or are
+        going through a hard year, the contrast with everyone else's happy pictures can make it feel even worse.
+    - layout: "warning"
+      heading: "Signs of Holiday Stress"
+      points: ["Feeling tense, irritable or tearful", "Trouble sleeping", "Headaches, stomach upset", "Eating or drinking more than usual"]
+      footage_query: "woman rubbing temples at desk"
+      narration: >-
+        Stress can show up in your body and your mood. You may feel tense, irritable, or tearful, have trouble sleeping,
+        or get headaches or an upset stomach. You may find it hard to concentrate, feel worn out, or eat more or less than
+        usual. These are common reactions, and they usually ease when the stressful time passes.
+    - layout: "myth_fact"
+      heading: "Should You Feel Happy?"
+      points: ["Everyone should be happy at the holidays", "Mixed feelings are normal"]
+      footage_query: "woman sitting alone with tea"
+      narration: >-
+        Myth one: you should feel happy and grateful all season. Fact: it is normal to have mixed feelings. You can enjoy
+        some moments and still feel sad, tired, or lonely. You do not have to pretend. Being honest with yourself, and with
+        someone you trust, is often the first step to feeling better.
+    - layout: "bullets"
+      heading: "Simple Ways to Cope"
+      points: ["Say no to extra things", "Set a budget and a plan", "Keep your sleep routine", "Take a short walk each day"]
+      footage_query: "woman walking outdoors winter park"
+      narration: >-
+        A few simple steps help. It is okay to say no to things that stress you. Plan ahead and set a budget so there are
+        fewer surprises. Keep a regular sleep routine, eat regular meals, and take a short walk each day, because moving your
+        body helps mood. Plan small breaks for yourself, even ten quiet minutes.
+    - layout: "bullets"
+      heading: "Easing Loneliness"
+      points: ["Reach out to one person", "Join a community event", "Volunteer or help a neighbor", "Video call a friend or family"]
+      footage_query: "elderly man video call tablet"
+      narration: >-
+        If you feel lonely, reach out. Call or video chat with a friend or family member. Join a community event, a faith
+        group, or a class. Volunteering and helping a neighbor can lift your mood and bring connection. You do not need a
+        big gathering. A small, real conversation can make a big difference.
+    - layout: "bullets"
+      heading: "Grief at the Holidays"
+      points: ["Waves of sadness are normal", "Make room for memories", "Keep or change traditions", "Be patient with yourself"]
+      footage_query: "woman lighting candle quietly"
+      narration: >-
+        If you are grieving, the holidays can bring memories and strong feelings. Waves of sadness are normal, even long
+        after the loss. You might make room for memories by sharing stories, lighting a candle, or setting a place in a
+        simple way. You can keep traditions, change them, or skip some. There is no right way, so be patient with yourself.
+    - layout: "myth_fact"
+      heading: "Does Grief Have a Timeline?"
+      points: ["Grief should be over in a few months", "Grief has no set timeline"]
+      footage_query: "two friends talking on couch"
+      narration: >-
+        Myth two: grief should be over after a few months, or a year. Fact: grief does not follow a timetable. It comes in
+        waves, and anniversaries and holidays can bring it back. What matters is whether it slowly becomes more bearable
+        over time. If it stays very intense and keeps you from daily life for a long time, talk to a doctor or counselor.
+    - layout: "warning"
+      heading: "Be Careful With Alcohol"
+      points: ["Alcohol can worsen mood", "It disturbs sleep", "Do not use it to cope", "Ask for help instead"]
+      footage_query: "woman drinking water at table"
+      narration: >-
+        Some people use alcohol to get through hard times. But alcohol can make anxiety and low mood worse, and it disturbs
+        sleep. If you notice you are drinking more to cope, talk to your doctor, or call the national helpline at one,
+        eight hundred, six six two, help. It is free, and open all day and night.
+    - layout: "warning"
+      heading: "Signs You Need Help"
+      points: ["Sad or hopeless most days", "No interest in things you enjoy", "Sleep or appetite changes for weeks", "Hard to work or care for yourself"]
+      footage_query: "man sitting alone looking down"
+      narration: >-
+        Sometimes it is more than holiday stress. See a doctor or counselor if you feel sad or hopeless most of the day,
+        nearly every day, for two weeks or more, if you have lost interest in things you usually enjoy, if your sleep or
+        appetite has changed a lot, or if it is hard to work or take care of yourself.
+    - layout: "warning"
+      heading: "Thoughts of Suicide"
+      points: ["Call or text nine eight eight", "Free and open all day and night", "Call nine one one if in danger", "Stay with them, if it is someone else"]
+      footage_query: "person calling phone support"
+      narration: >-
+        If you have thoughts of ending your life, or you are worried about someone who does, call or text nine eight eight,
+        the Suicide and Crisis Lifeline, any time of day or night, in the United States. It is free and private. If you are in
+        immediate danger, call nine one one. If it is someone else, stay with them until help comes.
+    - layout: "bullets"
+      heading: "Helping Someone Else"
+      points: ["Ask how they are, and listen", "Do not rush to fix", "Invite them along", "Check in again later"]
+      footage_query: "two friends talking over coffee"
+      narration: >-
+        You can help someone who may be struggling. Ask how they are, and then really listen. You do not need perfect words.
+        Do not rush to fix things or say that it will be fine. Invite them for a walk, a meal, or a call, and check in again
+        later. Small acts of care matter a lot at this time of year.
+    - layout: "bullets"
+      heading: "Gentle Self-Care"
+      points: ["Limit scrolling and comparison", "Eat regular meals", "Get some daylight", "Do one small kind thing for yourself"]
+      footage_query: "woman reading book by window"
+      narration: >-
+        Be gentle with yourself. Limit time scrolling on social media, where everyone's holidays look perfect. Eat regular
+        meals, and get some daylight, even on a cloudy day. Do one small thing each day that you enjoy, like a bath, a favorite
+        show, or a call with a friend. Small, kind habits protect your mood.
+    - layout: "outro"
+      heading: "Remember"
+      points: ["Mixed feelings are normal", "Small steps and one connection help", "In crisis: call or text 988"]
+      footage_query: "family sitting together warm light"
+      narration: >-
+        Remember: mixed feelings are normal, small steps and one connection can help, and if you are ever in crisis, call or text
+        nine eight eight. Share this with someone who may need to hear it. This video is for education only, not medical advice.
+        Like and subscribe to Health Support Studio for a new health video every day.
+  short_title: "Holidays feel heavy? You are not alone #Shorts"
+  short_caption: "If the holidays feel heavy, small steps help. In crisis, call or text 988. Educational only, not medical advice."
+  short_scenes:
+    - layout: "title"
+      heading: "Holidays Feel Heavy?"
+      points: ["You are not alone"]
+      footage_query: "woman looking out window evening lights"
+      narration: >-
+        Do the holidays feel heavy this year? You are not alone.
+    - layout: "bullets"
+      heading: "What Helps"
+      points: ["Say no to extras", "Reach out to one person", "Walk and keep a sleep routine"]
+      footage_query: "woman walking outdoors winter park"
+      narration: >-
+        Mixed feelings are normal. Say no to extra things, keep your sleep routine, take a short walk, and reach out to one
+        person. Do not use alcohol to cope. If you feel hopeless for two weeks or more, see a doctor. If you are in crisis,
+        or having thoughts of suicide, call or text nine eight eight in the United States, any time, for free.
+    - layout: "outro"
+      heading: "Full Video"
+      points: ["On YouTube"]
+      footage_query: "family sitting together warm light"
+      narration: >-
+        Learn more in our full video on the Health Support Studio channel.
+story:
+  open: >-
+    Imagine Nora. This is her first holiday season since her husband passed away. Everyone around her seems cheerful, and
+    she feels guilty for being sad. By the end of this video, you will know what Nora can do, and when she should reach out.
+  twist: >-
+    Remember Nora? Here is the twist. Mixed feelings are normal, grief has no timetable, and small steps like one
+    conversation and a short walk help, but hopelessness for weeks calls for a doctor.
+  end: >-
+    So what should Nora do? Make room for memories, say no to extras, reach out to one person, see a doctor if she feels
+    hopeless for two weeks, and call or text nine eight eight if she is ever in crisis.
+  short_cliff: >-
+    Nora feels guilty for being sad at the holidays. Is something wrong with her?
+  reel_answer: >-
+    The answer: no. Mixed feelings and grief at the holidays are normal, and if she is ever in crisis, she can call or text nine eight eight.
