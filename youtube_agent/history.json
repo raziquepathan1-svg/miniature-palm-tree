@@ -3262,7 +3262,7 @@
     "style": "Top Questions",
     "script_file": "088-ear-infections-children.yaml",
     "planned_publish_at": "2026-12-15T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "hMTwpyPOpM4",
     "short_youtube_id": "cRwIYurozgE",
     "short2_youtube_id": "VI5OeHSgpe4",
@@ -3298,6 +3298,7 @@
       "ParentingTips",
       "Pediatrics",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-15T16:00:00Z"
   }
 ]
