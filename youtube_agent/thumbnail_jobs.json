@@ -1708,7 +1708,8 @@
     "text": "NEEDS ANTIBIOTICS?",
     "highlight": "ANTIBIOTICS?",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/hMTwpyPOpM4.jpg"
+    "image": "branding/health-support-studio/thumbs/hMTwpyPOpM4.jpg",
+    "done": true
   },
   {
     "youtube_id": "cRwIYurozgE",
@@ -1717,7 +1718,8 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/hMTwpyPOpM4.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   },
   {
     "youtube_id": "VI5OeHSgpe4",
@@ -1727,7 +1729,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/water.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "p_MokAbWOEE",
@@ -1737,6 +1740,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/pills.png",
     "vertical": true,
     "variant": 2,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
