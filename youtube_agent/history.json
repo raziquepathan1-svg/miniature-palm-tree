@@ -3198,8 +3198,7 @@
     "script_file": "089-pink-eye-questions.yaml",
     "series": "Infections Explained",
     "episode": 5,
-    "planned_publish_at": "2026-12-14T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "9QS_hmgwbww",
     "short_youtube_id": "0XnsofXkjbY",
     "replaced_ids": [
@@ -3252,6 +3251,7 @@
       "EyeHealth",
       "HealthTips",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-14T16:00:00Z"
   }
 ]
