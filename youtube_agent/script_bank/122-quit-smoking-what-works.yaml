@@ -1,0 +1,178 @@
+queue_topic: "Quitting smoking: what really works and how to start"
+style: "Top Questions"
+sources:
+  - "CDC, Tips From Former Smokers, Quit Smoking: https://www.cdc.gov/tobacco/campaign/tips/quit-smoking/index.html"
+  - "Smokefree.gov, Quit Smoking: https://smokefree.gov/"
+  - "MedlinePlus, Quitting Smoking: https://medlineplus.gov/quittingsmoking.html"
+plan:
+  topic: "Quitting smoking: what really works and how to start"
+  title: "Quit Smoking: What Actually Works to Stay Quit"
+  description: |-
+    Quitting smoking is one of the best things you can do for your health, and it is hard. Most people need more than one try. Learn what the evidence says works, including medicines, counseling and a quit plan, what to expect in the first weeks, and where to get free help.
+
+    In this video:
+    • What happens to your body when you quit
+    • Medicines that double your chances
+    • Counseling, quitlines and support
+    • A simple quit plan
+    • What to do about cravings and slips
+
+    #QuitSmoking #SmokingCessation #HealthyHabits #HealthEducation
+  tags: ["quit smoking", "how to quit smoking", "smoking cessation", "nicotine patch", "nicotine gum", "quit smoking medication", "cravings", "quitline 1-800-QUIT-NOW", "benefits of quitting smoking", "quit smoking New Year", "how to stop smoking", "health education"]
+  thumbnail_text: "QUIT FOR GOOD"
+  thumbnail_highlight: "GOOD"
+  thumbnail_photo_query: "man walking outdoors fresh air"
+  playlist: "Healthy Habits & Prevention"
+  scenes:
+    - layout: "title"
+      heading: "Quit Smoking"
+      points: ["What actually works"]
+      footage_query: "man jogging in park morning"
+      narration: >-
+        If you smoke and have tried to quit, you are not weak, and you are not alone. Nicotine is very addictive, and most
+        people try several times before they succeed. The good news is that there are proven ways to double or even triple
+        your chances. Here is what actually works, and how to start.
+    - layout: "big_number"
+      heading: "Quitting Pays Off"
+      points: ["Within 1 year", "heart attack risk drops by half"]
+      footage_query: "couple walking outdoors"
+      narration: >-
+        Quitting helps almost right away. Within twenty minutes, your heart rate begins to slow down. Within a few weeks,
+        your lungs work a bit better. After one year, your risk of a heart attack drops to about half that of a person who
+        still smokes, according to the Centers for Disease Control and Prevention. And quitting lowers your risk of cancer
+        and lung disease for years.
+    - layout: "myth_fact"
+      heading: "Willpower Alone?"
+      points: ["Willpower is the best way to quit", "Medicine plus support works much better"]
+      footage_query: "doctor talking with patient"
+      narration: >-
+        Myth one: the only way to quit is willpower. Fact: very few people quit successfully on willpower alone. Combining
+        medicine with counseling or a quitline gives you much better chances. Think of it like any other health problem
+        that needs a real treatment plan, not just trying harder.
+    - layout: "bullets"
+      heading: "Medicines That Help"
+      points: ["Nicotine patch, gum or lozenge", "Prescription pills", "Combining patch and gum", "Ask your doctor about options"]
+      footage_query: "pharmacist handing medicine to customer"
+      narration: >-
+        Several medicines are proven to help people quit. Nicotine replacement products, such as the patch, gum, or
+        lozenge, give you a small, steady amount of nicotine without the smoke. There are also prescription medicines that
+        reduce cravings. Using a patch together with gum or a lozenge can work better than one alone. Ask your doctor or
+        pharmacist which options are right for you.
+    - layout: "bullets"
+      heading: "Get Support"
+      points: ["Free quitline: one eight hundred quit now", "Text and app programs", "Counseling in person or by phone", "Tell friends and family"]
+      footage_query: "woman talking on phone calmly at home"
+      narration: >-
+        Support really matters. In the United States, you can call the free quitline at one, eight hundred, quit now, to
+        talk with a trained coach in your state. You can also find free text message and app programs at smokefree dot
+        gov. Tell your family and friends that you are quitting, and ask them to help.
+    - layout: "bullets"
+      heading: "Make a Quit Plan"
+      points: ["Pick a quit date", "Throw out cigarettes and lighters", "Plan for your triggers", "Line up medicine and support"]
+      footage_query: "person writing in notebook calendar"
+      narration: >-
+        A plan helps. Pick a quit date in the next week or two. Get rid of cigarettes, lighters, and ashtrays. Think about
+        when you smoke, like with coffee, after meals, or when stressed, and plan something else to do at those times.
+        Line up your medicine and your support before the day you quit.
+    - layout: "myth_fact"
+      heading: "Are E-Cigarettes Safe?"
+      points: ["Vapes are a safe way to quit", "Vapes contain nicotine, not risk free"]
+      footage_query: "doctor talking with patient office"
+      narration: >-
+        Myth two: vaping is a safe way to quit. Fact: e cigarettes still contain nicotine and other chemicals, and they
+        are not risk free. Some people who vape end up using both vapes and cigarettes. If you want to quit, ask your doctor
+        about medicines and programs that have been proven to work.
+    - layout: "bullets"
+      heading: "Handling Cravings"
+      points: ["They pass in a few minutes", "Drink water, take a walk", "Chew gum or a healthy snack", "Call or text for support"]
+      footage_query: "woman drinking water and walking outdoors"
+      narration: >-
+        Cravings are strongest in the first few days and weeks, but each one usually passes within a few minutes. When
+        a craving hits, delay, drink water, take a walk, chew gum, or call a friend or the quitline. You do not have to give
+        in. Every craving you ride out gets you closer to being free.
+    - layout: "bullets"
+      heading: "What to Expect"
+      points: ["Irritable, restless, tired", "Trouble sleeping or focusing", "Hungry, may gain a little weight", "Most feel better in weeks"]
+      footage_query: "man stretching morning window"
+      narration: >-
+        In the first weeks, you may feel irritable, restless, tired, or hungry, and have trouble sleeping or focusing. These
+        are signs your body is adjusting, and they get better with time. You may gain a little weight, but the health
+        benefits of quitting are far greater. Be patient with yourself, and ask your doctor if the symptoms are too hard.
+    - layout: "myth_fact"
+      heading: "A Slip Means Failure?"
+      points: ["One slip means you have failed", "A slip is a bump, not the end"]
+      footage_query: "woman encouraged by friend"
+      narration: >-
+        Myth three: one cigarette means you failed. Fact: slips are common, and most people who finally quit tried several
+        times. If you slip, do not give up. Think about what led to it, make a plan for next time, and keep going. Every
+        attempt teaches you something.
+    - layout: "bullets"
+      heading: "Quit for Others Too"
+      points: ["Less smoke for your kids", "Less risk of asthma attacks", "Safer pregnancy", "Savings add up"]
+      footage_query: "parent playing with child at park"
+      narration: >-
+        Quitting helps the people around you, too. Secondhand smoke harms children, pregnant women, and anyone with
+        asthma or heart disease. If you are pregnant, quitting helps protect your baby, and your doctor can help you do it
+        safely. And you will save a lot of money. Many people find that this is a strong reason to keep going.
+    - layout: "warning"
+      heading: "Talk to a Doctor If"
+      points: ["Pregnant or planning to be", "Heart or mental health conditions", "Past quit attempts failed", "Severe low mood after quitting"]
+      footage_query: "doctor talking with patient office"
+      narration: >-
+        Talk to your doctor before you start medicines if you are pregnant or planning to be, if you have heart disease, a
+        mental health condition, or kidney problems, or if you have tried several times and failed. And tell your doctor right
+        away if you feel very low, hopeless, or have thoughts of harming yourself after you quit. In the United States,
+        call or text nine eight eight for help any time.
+    - layout: "bullets"
+      heading: "Keep Going"
+      points: ["Reward every smoke-free week", "Avoid triggers early on", "Ask for help again if needed", "Most people try several times"]
+      footage_query: "friends laughing together outdoors"
+      narration: >-
+        Reward yourself for every smoke free day and week, with something you enjoy, using the money you save. Avoid your
+        biggest triggers early on, like being around people who smoke. If you slip or feel stuck, ask for help again. A coach,
+        your doctor, or a friend can get you back on track. Most people who quit for good tried more than once.
+    - layout: "outro"
+      heading: "Remember"
+      points: ["Medicine plus support works best", "Cravings pass in minutes", "A slip is not failure"]
+      footage_query: "man smiling outdoors fresh air"
+      narration: >-
+        Remember: medicine plus support gives you the best chance, cravings pass in minutes, and a slip is not failure. Share
+        this with someone who is thinking of quitting. This video is for education only, not medical advice. Like and subscribe
+        to Health Support Studio for a new health video every day.
+  short_title: "Quit smoking? What works best #Shorts"
+  short_caption: "Willpower alone rarely works. Medicine plus support helps. Educational only, not medical advice."
+  short_scenes:
+    - layout: "title"
+      heading: "Quit Smoking"
+      points: ["What really works"]
+      footage_query: "man jogging in park morning"
+      narration: >-
+        Trying to quit smoking? Willpower alone rarely works.
+    - layout: "bullets"
+      heading: "Double Your Chances"
+      points: ["Nicotine patch, gum or lozenge", "Prescription medicine", "Free quitline: 1-800-QUIT-NOW"]
+      footage_query: "pharmacist handing medicine to customer"
+      narration: >-
+        Medicine plus support can double your chances. Ask your doctor about nicotine patches, gum, or lozenges, or a
+        prescription medicine. Call the free quitline, one, eight hundred, quit now, to talk with a coach. Pick a quit date,
+        plan for your triggers, and remember that cravings pass in a few minutes. A slip does not mean you failed.
+    - layout: "outro"
+      heading: "Full Video"
+      points: ["On YouTube"]
+      footage_query: "man smiling outdoors fresh air"
+      narration: >-
+        Learn the full plan in our video on the Health Support Studio channel.
+story:
+  open: >-
+    Imagine Ravi, forty five. He has tried to quit three times on willpower alone, and he is ready to give up. By the end of
+    this video, you will know what could finally work for Ravi.
+  twist: >-
+    Remember Ravi? Here is the twist. Willpower alone rarely works, but medicine plus support, like a quitline, can double
+    his chances, and a slip does not mean he has failed.
+  end: >-
+    So what should Ravi do? Pick a quit date, ask his doctor about a patch plus gum, call the quitline, plan for his
+    triggers, and keep going after a slip.
+  short_cliff: >-
+    Ravi has tried to quit three times on willpower. Is it time for him to give up?
+  reel_answer: >-
+    The answer: no. Willpower alone rarely works, but medicine plus support like a quitline can double his chances.

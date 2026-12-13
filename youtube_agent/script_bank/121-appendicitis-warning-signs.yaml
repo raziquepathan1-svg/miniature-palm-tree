@@ -1,0 +1,175 @@
+queue_topic: "Appendicitis warning signs: belly pain that needs the ER"
+style: "Warning Signs"
+sources:
+  - "NIDDK, Appendicitis: https://www.niddk.nih.gov/health-information/digestive-diseases/appendicitis"
+  - "MedlinePlus, Appendicitis: https://medlineplus.gov/appendicitis.html"
+  - "Mayo Clinic, Appendicitis: https://www.mayoclinic.org/diseases-conditions/appendicitis/symptoms-causes/syc-20369543"
+plan:
+  topic: "Appendicitis warning signs: belly pain that needs the ER"
+  title: "Appendicitis Signs: Belly Pain That Needs the ER"
+  description: |-
+    A stomach ache that starts around your belly button and moves to the lower right side could be appendicitis. It can become dangerous if the appendix bursts. Learn the warning signs, why you should not wait at home, what not to do, and what happens at the hospital.
+
+    In this video:
+    • What the appendix is
+    • The classic pain pattern
+    • Other signs in adults and children
+    • What not to do at home
+    • Why you need to go to the ER
+
+    #Appendicitis #StomachPain #Emergency #HealthEducation
+  tags: ["appendicitis", "appendicitis symptoms", "appendicitis pain", "pain in lower right abdomen", "appendix", "signs of appendicitis", "burst appendix", "appendicitis in children", "appendicitis surgery", "belly pain emergency", "when to go to ER for stomach pain", "health education"]
+  thumbnail_text: "LOWER RIGHT PAIN?"
+  thumbnail_highlight: "RIGHT"
+  thumbnail_photo_query: "man holding stomach pain"
+  playlist: "Emergencies & First Aid"
+  scenes:
+    - layout: "title"
+      heading: "Appendicitis Signs"
+      points: ["Belly pain that needs the ER"]
+      footage_query: "man holding stomach pain on couch"
+      narration: >-
+        It starts as a vague stomach ache around your belly button. A few hours later the pain moves to the lower right
+        side of your belly, and it gets worse. This is the classic pattern of appendicitis, and it can become dangerous
+        quickly. Here is what to look for, what not to do, and when to go to the emergency room.
+    - layout: "big_number"
+      heading: "Quite Common"
+      points: ["About 1 in 15", "people get appendicitis in their lifetime"]
+      footage_query: "hospital emergency entrance"
+      narration: >-
+        Appendicitis means the appendix is inflamed and swollen. The appendix is a small pouch on the lower right side of
+        the large intestine. According to the National Institutes of Health, about one in every fifteen people will get
+        appendicitis at some point. It most often strikes between the ages of ten and thirty, but it can happen at any age.
+    - layout: "warning"
+      heading: "The Classic Pain"
+      points: ["Starts near the belly button", "Moves to the lower right", "Gets worse over hours", "Worse with cough or movement"]
+      footage_query: "woman bending over with stomach pain"
+      narration: >-
+        The classic sign is pain that begins around the belly button, then moves to the lower right side of the belly over
+        several hours. The pain becomes sharper and steadier. It often gets worse when you move, walk, cough, sneeze, or take
+        a deep breath, and pressing on the area, then letting go, can hurt even more.
+    - layout: "warning"
+      heading: "Other Signs"
+      points: ["Loss of appetite", "Nausea or vomiting", "Low fever", "Swollen or tender belly"]
+      footage_query: "woman lying on couch feeling sick"
+      narration: >-
+        Other signs include loss of appetite, nausea and vomiting after the pain starts, a low fever, constipation or
+        diarrhea, a swollen belly, and feeling that you cannot pass gas. Not everyone has the classic pattern. Pain may be
+        in a different place in young children, older adults, and pregnant women.
+    - layout: "bullets"
+      heading: "Signs in Young Children"
+      points: ["Pain they cannot describe", "Not eating, vomiting", "Curling up, refusing to walk", "Fever, very tired"]
+      footage_query: "child with stomach ache lying down"
+      narration: >-
+        Young children may not be able to tell you where it hurts. They may refuse to eat, vomit, cry more than usual, curl
+        up, or not want to walk, jump, or move. They may have a fever and seem very tired. If your child has belly pain
+        along with these signs, do not wait. Call your child's doctor, or go to the emergency room.
+    - layout: "myth_fact"
+      heading: "Wait Till Morning?"
+      points: ["Wait a day, it may pass", "Appendicitis can worsen within hours"]
+      footage_query: "clock on wall at night"
+      narration: >-
+        Myth one: it is just a stomach ache, so wait and see if it passes. Fact: appendicitis can get worse within hours,
+        and the longer you wait, the higher the risk that the appendix bursts. A burst appendix can spread infection through
+        the belly, which is serious. If the pain is getting worse, get checked right away.
+    - layout: "warning"
+      heading: "What Not to Do"
+      points: ["Do not eat or drink much", "No laxatives or enemas", "No heating pad on the belly", "No pain medicine to mask it"]
+      footage_query: "person on sofa holding abdomen"
+      narration: >-
+        If you think you may have appendicitis, do not eat or drink much, in case you need surgery. Do not take laxatives
+        or use an enema, which may make an inflamed appendix burst. Do not put a heating pad on your belly. And do not rely
+        on pain medicine to get through the night, since it can hide the signs. Get medical help instead.
+    - layout: "myth_fact"
+      heading: "Can Home Care Cure It?"
+      points: ["Rest and fluids will cure appendicitis", "Doctors must treat it, often with surgery"]
+      footage_query: "surgeon in operating room"
+      narration: >-
+        Myth two: rest and drinking fluids can cure appendicitis. Fact: it needs medical treatment. Most often, doctors
+        remove the appendix in a surgery called an appendectomy. In some cases, a doctor may treat early, uncomplicated
+        appendicitis with antibiotics. Only a doctor can decide, after an exam and tests.
+    - layout: "bullets"
+      heading: "What Happens at the Hospital"
+      points: ["A physical exam", "Blood and urine tests", "Ultrasound or CT scan", "Surgery or antibiotics"]
+      footage_query: "doctor examining patient abdomen"
+      narration: >-
+        At the hospital, the doctor will examine your belly and ask about your symptoms. You may have blood and urine tests
+        and an ultrasound or a CT scan. If appendicitis is confirmed, you will usually have surgery soon. Most people go
+        home within a day or two after a simple operation, and recover fully.
+    - layout: "warning"
+      heading: "If It Bursts"
+      points: ["Sudden relief, then worse pain", "High fever", "Hard, painful belly", "Fast heartbeat"]
+      footage_query: "ambulance emergency lights"
+      narration: >-
+        If the appendix bursts, you may feel a sudden brief relief from pain, and then the pain spreads across the belly
+        and gets much worse, with a high fever, a hard painful belly, a fast heartbeat, and feeling very sick. This is a
+        medical emergency. Call nine one one or go to the emergency room right away.
+    - layout: "bullets"
+      heading: "Other Causes of Belly Pain"
+      points: ["Stomach flu", "Kidney stones", "Ovarian problems", "Gallbladder problems"]
+      footage_query: "doctor talking with patient office"
+      narration: >-
+        Not every belly pain is appendicitis. Stomach flu, kidney stones, urine infections, problems with the ovaries, and
+        gallbladder problems can feel similar. That is why a doctor needs to examine you. Do not try to decide at home,
+        especially if the pain is severe, one sided, or getting worse.
+    - layout: "warning"
+      heading: "Go to the ER If"
+      points: ["Pain moving to lower right", "Pain with fever or vomiting", "Pain worse with movement", "Belly hard or swollen"]
+      footage_query: "hospital emergency entrance"
+      narration: >-
+        Go to the emergency room right away if you have belly pain that moves to the lower right side, belly pain with
+        fever, vomiting, or loss of appetite, pain that is worse when you move or cough, or a belly that is hard or swollen.
+        Call nine one one if the pain is severe, if you feel faint, or if you cannot stand up straight.
+    - layout: "bullets"
+      heading: "Recovery After Surgery"
+      points: ["Walk a little each day", "Take pain medicine as told", "Watch the cut for redness", "Call for fever or leaking"]
+      footage_query: "person resting at home recovering"
+      narration: >-
+        Most people recover well after an appendix operation. Walk a little each day, take pain medicine as your doctor
+        tells you, and keep the small cuts clean and dry. Call your doctor if you have a fever, if the cut becomes red,
+        swollen, or leaks, or if the pain gets worse. Most people are back to normal activity in a few weeks.
+    - layout: "outro"
+      heading: "Remember"
+      points: ["Pain moves to the lower right", "Do not wait it out", "No laxatives or heating pad"]
+      footage_query: "family at home together"
+      narration: >-
+        Remember: belly pain that moves to the lower right and gets worse needs a doctor today. Do not wait it out, and do
+        not use laxatives or a heating pad. Share this with a parent or a friend. This video is for education only, not
+        medical advice. Like and subscribe to Health Support Studio for a new health video every day.
+  short_title: "Belly pain moving to the lower right? #Shorts"
+  short_caption: "Pain that moves to the lower right belly can be appendicitis. Get help fast. Educational only, not medical advice."
+  short_scenes:
+    - layout: "title"
+      heading: "Appendicitis?"
+      points: ["The classic pain"]
+      footage_query: "man holding stomach pain on couch"
+      narration: >-
+        Stomach pain that starts at the belly button and moves to the lower right. Could it be appendicitis?
+    - layout: "warning"
+      heading: "Do Not Wait"
+      points: ["Pain moves lower right", "Fever, vomiting, no appetite", "Worse with movement"]
+      footage_query: "woman bending over with stomach pain"
+      narration: >-
+        It could be. Appendicitis can get worse within hours. Watch for pain that moves to the lower right belly, gets worse
+        when you move or cough, and comes with loss of appetite, nausea, or fever. Do not take laxatives or use a heating pad.
+        Go to the emergency room, and call nine one one if the pain is severe or your belly is hard.
+    - layout: "outro"
+      heading: "Full Video"
+      points: ["On YouTube"]
+      footage_query: "family at home together"
+      narration: >-
+        Learn all the signs in our full video on the Health Support Studio channel.
+story:
+  open: >-
+    Imagine Ben, nineteen. After dinner he has a stomach ache near his belly button, and he figures it is something he ate.
+    By morning, the pain has moved lower and to the right. By the end of this video, you will know what Ben should do now.
+  twist: >-
+    Remember Ben? Here is the twist. Pain that starts at the belly button and moves to the lower right, and gets worse with
+    movement, is the classic pattern of appendicitis, and waiting can make it worse.
+  end: >-
+    So what should Ben do? Not eat or drink much, take no laxatives, skip the heating pad, and go to the emergency room today,
+    or call nine one one if the pain is severe or his belly is hard.
+  short_cliff: >-
+    Ben's stomach ache has moved from his belly button to the lower right side. Should he wait it out?
+  reel_answer: >-
+    The answer: no. Pain that moves to the lower right and gets worse needs the emergency room, not a heating pad or a laxative.
