@@ -3258,7 +3258,7 @@
     "date": "2026-12-13T14:31:26",
     "topic": "Ear infections in children: signs, treatment and when to see a doctor",
     "requested_topic": "Ear infections in children: signs, treatment and when to see a doctor",
-    "title": "Ear Infection in Your Child? Signs, Pain Relief and When to Call",
+    "title": "Ear Infection in Kids? Signs, Relief and When to Call",
     "style": "Top Questions",
     "script_file": "088-ear-infections-children.yaml",
     "planned_publish_at": "2026-12-15T16:00:00Z",
@@ -3267,6 +3267,37 @@
     "short_youtube_id": "cRwIYurozgE",
     "short2_youtube_id": "VI5OeHSgpe4",
     "short3_youtube_id": "p_MokAbWOEE",
-    "preview": "previews/hMTwpyPOpM4.mp4"
+    "preview": "previews/hMTwpyPOpM4.mp4",
+    "pin_question": "Is your child the one who always gets ear infections? What helped them feel better at night? Share below.",
+    "packages": [
+      {
+        "title": "Ear Infection in Kids? Signs, Relief and When to Call",
+        "thumbnail_text": "NEEDS ANTIBIOTICS?",
+        "thumbnail_highlight": "ANTIBIOTICS?"
+      },
+      {
+        "title": "Child Pulling Their Ear? What Parents Should Know",
+        "thumbnail_text": "NIGHT PAIN",
+        "thumbnail_highlight": "NIGHT"
+      },
+      {
+        "title": "Do Ear Infections Always Need Antibiotics?",
+        "thumbnail_text": "WAIT AND SEE",
+        "thumbnail_highlight": "WAIT"
+      }
+    ],
+    "chosen": {
+      "title": "Ear Infection in Kids? Signs, Relief and When to Call",
+      "thumbnail_text": "NEEDS ANTIBIOTICS?",
+      "thumbnail_highlight": "ANTIBIOTICS?"
+    },
+    "social_keywords": "ear infection · kids health · toddler ear pain · antibiotics · pediatrics",
+    "social_hashtags": [
+      "EarInfection",
+      "KidsHealth",
+      "ParentingTips",
+      "Pediatrics",
+      "HealthEducation"
+    ]
   }
 ]
