@@ -1649,7 +1649,8 @@
     "text": "MOST DON'T",
     "highlight": "MOST",
     "style": "Explainer",
-    "photo_query": "red eye close up"
+    "photo_query": "red eye close up",
+    "done": true
   },
   {
     "youtube_id": "0XnsofXkjbY",
@@ -1659,7 +1660,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/water.png",
     "vertical": true,
     "variant": 0,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "zsf85YFTh2w",
@@ -1669,7 +1671,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/soap.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "MSu-nyTR0Q0",
@@ -1679,6 +1682,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/pills.png",
     "vertical": true,
     "variant": 2,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
