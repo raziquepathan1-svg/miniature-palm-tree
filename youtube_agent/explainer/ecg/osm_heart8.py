@@ -106,11 +106,10 @@ def build():
     g.say("why ankles swell", LX, 850, 30, WARN, s.t("ankles") - 0.3)
     beat(cv, s.start + 0.4, s.start + s.dur - 1.7, p(440, 360))
     flow([p(x, y) for x, y in ((440, 380), (440, 500), (430, 620), (400, 760), (380, 950))], s.t("one") - 0.2, s.start + s.dur - 1.7, OXY)
-    end(s, p(440, 360), 2.2)
+    end(s, None, zz=1.06)
 
     # ---------------- RULE: direction, not colour
     s = sc["rule"]; p = mk(1)
-    g.picture(shot(1), s.start - 0.6)
     g.say("THE RULE", LX, 110, 50, MAROON, s.t("rule") - 0.3)
     g.label("ARTERY = AWAY from heart", p(470, 640), 220, s.t("away") - 0.3, OXY, 28)
     g.label("VEIN = BACK to heart", p(400, 620), 330, s.t("back") - 0.3, DEOXY, 30)
@@ -140,11 +139,10 @@ def build():
     beat(cv, s.start + 0.4, s.start + s.dur - 1.7, p(425, 320))
     flow([p(x, y) for x, y in ((440, 330), (440, 250), (420, 210), (400, 150), (395, 60))], s.t("three") - 0.2, s.start + s.dur - 1.7, OXY)
     flow([p(x, y) for x, y in ((440, 250), (330, 230), (230, 260), (160, 380))], s.t("subclavian") - 0.2, s.start + s.dur - 1.7, OXY)
-    end(s, p(440, 240), 2.0)
+    end(s, None, zz=1.06)
 
     # ---------------- DESCENDING + ABDOMINAL AORTA
     s = sc["descend"]; p = mk(2)
-    g.picture(shot(2), s.start - 0.6)
     g.label("DESCENDING AORTA", p(432, 430), 130, s.t("down") - 0.3, OXY, 34)
     g.say("through the DIAPHRAGM", LX, 240, 30, PURPLE, s.t("diaphragm") - 0.3)
     g.label("ABDOMINAL AORTA", p(432, 500), 330, s.t("abdominal") - 0.3, OXY, 34)
@@ -204,11 +202,10 @@ def build():
     g.say("used for BYPASS grafts", LX, 720, 28, PURPLE, s.t("bypass") - 0.3)
     flow([p(x, y) for x, y in ((490, 120), (475, 300), (455, 500), (440, 690), (425, 870), (430, 1030))], s.start + 0.4, s.t("saphenous"), OXY)
     flow([p(x, y) for x, y in ((470, 1000), (510, 800), (530, 600), (530, 400), (510, 200))], s.t("saphenous") - 0.2, s.start + s.dur - 1.7, DEOXY)
-    end(s, p(440, 690), 2.2)
+    end(s, None, zz=1.06)
 
     # ---------------- SUPERFICIAL vs DEEP veins, DVT
     s = sc["deep"]; p = mk(5)
-    g.picture(shot(5), s.start - 0.6)
     g.say("2 sets of leg veins", LX, 110, 38, MAROON, s.start + 0.3)
     g.label("SUPERFICIAL: under skin", p(540, 560), 220, s.t("superficial") - 0.3, DEOXY, 28)
     g.label("DEEP: inside muscles", p(470, 450), 330, s.t("deep") - 0.3, DEOXY, 30)
@@ -310,11 +307,10 @@ def build():
     g.say("= SKIP THE LUNGS", LX, 810, 40, WARN, s.t("lungs", 2) - 0.3)
     flow([p(x, y) for x, y in ((210, 470), (260, 480), (320, 470), (380, 450))], s.t("foramen") - 0.2, s.start + s.dur - 1.7, OXY, 7)
     flow([p(x, y) for x, y in ((470, 520), (500, 420), (540, 350), (600, 300))], s.t("arteriosus") - 0.2, s.start + s.dur - 1.7, OXY, 7)
-    end(s, p(300, 470), 2.2)
+    end(s, None, zz=1.06)
 
     # ---------------- AT BIRTH
     s = sc["birth"]; p = mk(10)
-    g.picture(shot(10), s.start - 0.6)
     g.say("FIRST BREATH", LX, 110, 46, BLUE_T, s.t("breath") - 0.3)
     g.say("lungs fill, L atrium pressure UP", LX - 10, 200, 24, BLUE_T, s.t("pressure") - 0.3)
     g.label("flap SHUTS foramen ovale", p(300, 470), 300, s.t("flap") - 0.3, PURPLE, 26)
@@ -394,11 +390,10 @@ def build():
     panel(760, 900, s.t("raising") - 0.3)
     g.say("mild: legs UP, WALK, less SALT", LX - 10, 830, 22, GREEN_T, s.t("raising") - 0.3)
     cv.glow(s.t("dent"), p(760, 430), 2.5, 60, (240, 160, 120))
-    end(s, p(760, 600), 2.0)
+    end(s, None, zz=1.06)
 
     # ---------------- WARNING SIGNS
     s = sc["warning"]; p = mk(14)
-    g.picture(shot(14), s.start - 0.6)
     g.say("SWELLING WARNINGS", LX, 110, 38, WARN, s.start + 0.3)
     g.label("ONE leg: pain, warm, red", p(760, 650), 220, s.t("only") - 0.3, WARN, 26)
     g.say("= possible DVT", LX, 300, 32, WARN, s.t("clot") - 0.3)
