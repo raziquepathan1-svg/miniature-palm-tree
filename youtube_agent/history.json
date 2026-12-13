@@ -3193,7 +3193,7 @@
     "date": "2026-12-12T15:18:57",
     "topic": "Pink eye (conjunctivitis): types, treatment and when to see a doctor",
     "requested_topic": "Pink eye (conjunctivitis): types, treatment and when to see a doctor",
-    "title": "Pink Eye: Viral, Bacterial or Allergy? What Actually Helps",
+    "title": "Pink Eye: Do You Need Antibiotic Drops?",
     "style": "Top Questions",
     "script_file": "089-pink-eye-questions.yaml",
     "series": "Infections Explained",
@@ -3211,6 +3211,47 @@
       "Antibiotic Drops Every Time?",
       "Can You Catch It by Looking?"
     ],
-    "shorts_remade": "2026-12-13T09:20:18Z"
+    "shorts_remade": "2026-12-13T09:20:18Z",
+    "pin_question": "Has pink eye ever gone through your whole family or your child's classroom? What helped most? Share below.",
+    "packages": [
+      {
+        "title": "Pink Eye: Do You Need Antibiotic Drops?",
+        "thumbnail_text": "MOST DON'T",
+        "thumbnail_highlight": "MOST"
+      },
+      {
+        "title": "Is Pink Eye Contagious? How Long to Stay Home",
+        "thumbnail_text": "WASH HANDS",
+        "thumbnail_highlight": "WASH"
+      },
+      {
+        "title": "Pink Eye or Allergy? How to Tell the Difference",
+        "thumbnail_text": "ITCHY EYES?",
+        "thumbnail_highlight": "ITCHY"
+      },
+      {
+        "title": "Can You Catch Pink Eye Just by Looking?",
+        "thumbnail_text": "TOUCH SPREADS IT",
+        "thumbnail_highlight": "TOUCH"
+      },
+      {
+        "title": "Pink Eye in Kids: When to See a Doctor",
+        "thumbnail_text": "SIGHT CHANGE",
+        "thumbnail_highlight": "SIGHT"
+      }
+    ],
+    "chosen": {
+      "title": "Pink Eye: Do You Need Antibiotic Drops?",
+      "thumbnail_text": "MOST DON'T",
+      "thumbnail_highlight": "MOST"
+    },
+    "social_keywords": "pink eye · conjunctivitis · red eye · eye drops · contagious",
+    "social_hashtags": [
+      "PinkEye",
+      "Conjunctivitis",
+      "EyeHealth",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
