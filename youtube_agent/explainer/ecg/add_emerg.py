@@ -45,6 +45,25 @@ CFG = {
     hashtags="#acls #cardiacarrest #codeblue #aha2025 #nursing #medicalstudent",
     shorts=[("Why Don't Doctors Shock a Flat Line?", "On TV, doctors shock a flat line. In real life, that does not work. A flat line has no electrical activity left to reset. So what does the team do instead? 📉"),
             ("How Can Blowing Into a Syringe Slow Your Heart?", "To stop a racing heart, doctors sometimes start with a syringe, and no needle. The patient blows into it, then the legs go up. But how does blowing slow your heart down? 🫀")]),
+ "heart8": dict(
+    day=dt.date(2026, 12, 17),
+    title="Arteries and Veins Explained: Body Map, Pulse Points & Edema",
+    key="Main arteries and veins of the body • Pulse points • Fetal circulation • Why ankles swell",
+    about=("The main arteries and veins of the human body, mapped head to toe. The rule (arteries carry blood away from the heart, veins carry it back; the pulmonary arteries "
+           "carry oxygen-poor blood), the aorta and aortic arch (brachiocephalic trunk, left common carotid, left subclavian), the descending and abdominal aorta (celiac trunk, "
+           "mesenteric and renal arteries, common iliac split), the carotid, vertebral and jugular vessels of the head and neck, the arm (subclavian, axillary, brachial, radial, "
+           "ulnar; cephalic, basilic and median cubital veins), the leg (femoral, popliteal, tibial arteries; great saphenous vein) and deep vein thrombosis (DVT). Then the "
+           "superior and inferior vena cava, the hepatic portal vein, vein valves and the calf muscle pump, the 8 pulse points and how to check a pulse (normal adult resting heart "
+           "rate 60 to 100 per minute), fetal circulation (placenta, umbilical vein and arteries, ductus venosus, foramen ovale, ductus arteriosus) and what changes at birth "
+           "(patent foramen ovale in about 1 in 4 adults), blood pressure hormones (renin, angiotensin II, aldosterone, ADH, ANP), capillary fluid exchange and lymph, and edema: "
+           "causes and warning signs."),
+    chapters=[("hook", "Arteries vs veins: the rule"), ("aorta", "Aorta, head, arm + leg vessels"), ("return", "Venae cavae, portal vein + calf pump"),
+              ("pulse", "8 pulse points + how to check"), ("fetal", "Fetal circulation: 3 shortcuts"), ("renin", "Blood pressure hormones, edema + warning signs")],
+    nxt="Next: the most common blood vessel diseases: stroke, poor leg circulation, rheumatic heart disease and fainting.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (ch. 20: circulatory pathways, capillary exchange, homeostatic regulation, fetal circulation), MedlinePlus (Pulse; Foot, leg and ankle swelling), Mayo Clinic (Edema; Deep vein thrombosis), Cleveland Clinic (Patent foramen ovale), American Heart Association (resting heart rate).",
+    hashtags="#anatomy #arteries #veins #circulatorysystem #medicalstudent #nursing",
+    shorts=[("Why Not Check a Pulse With Your Thumb?", "Never check a pulse with your thumb. It has its own pulse, so you might count your own heartbeat. So where are the 8 places you can feel a pulse? ❤️"),
+            ("Why Does Every Baby's Heart Have a Hole?", "Before birth, every baby's heart has a hole between its two upper chambers, on purpose. In about 1 in 4 adults it never fully closes. So what shuts it at birth? 👶")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
