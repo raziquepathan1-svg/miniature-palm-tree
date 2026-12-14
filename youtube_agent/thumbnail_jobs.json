@@ -1742,5 +1742,41 @@
     "variant": 2,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "M5cgqMHtXX4",
+    "text": "BACK AGAIN?",
+    "highlight": "AGAIN?",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/M5cgqMHtXX4.jpg"
+  },
+  {
+    "youtube_id": "3yGhLtXvPR0",
+    "text": "YEAR AFTER YEAR",
+    "highlight": "YEAR",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/M5cgqMHtXX4.jpg",
+    "vertical": true,
+    "variant": 0
+  },
+  {
+    "youtube_id": "fN8aQTC4pZo",
+    "text": "SPRING TOO?",
+    "highlight": "SPRING",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/clock.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "EnPqlW3JanU",
+    "text": "REAL ILLNESS",
+    "highlight": "REAL",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/phone_call.png",
+    "vertical": true,
+    "variant": 2,
+    "scene": true
   }
 ]
