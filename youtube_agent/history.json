@@ -3314,6 +3314,47 @@
     "short_youtube_id": "3yGhLtXvPR0",
     "short2_youtube_id": "fN8aQTC4pZo",
     "short3_youtube_id": "EnPqlW3JanU",
-    "preview": "previews/M5cgqMHtXX4.mp4"
+    "preview": "previews/M5cgqMHtXX4.mp4",
+    "pin_question": "Do you notice your mood dipping when the days get shorter? What helps you get through winter? Share below.",
+    "packages": [
+      {
+        "title": "Winter Blues or Seasonal Depression? Signs and What Helps",
+        "thumbnail_text": "BACK AGAIN?",
+        "thumbnail_highlight": "AGAIN?"
+      },
+      {
+        "title": "Why Do I Feel Sad Every Winter? Signs of SAD",
+        "thumbnail_text": "NOT LAZY",
+        "thumbnail_highlight": "LAZY"
+      },
+      {
+        "title": "Is It Seasonal Affective Disorder? How to Tell",
+        "thumbnail_text": "LIGHT HELPS",
+        "thumbnail_highlight": "LIGHT"
+      },
+      {
+        "title": "Does Light Therapy Really Help SAD?",
+        "thumbnail_text": "ASK FIRST",
+        "thumbnail_highlight": "ASK"
+      },
+      {
+        "title": "Winter Depression: When to Talk to a Doctor",
+        "thumbnail_text": "2 WEEKS?",
+        "thumbnail_highlight": "2"
+      }
+    ],
+    "chosen": {
+      "title": "Winter Blues or Seasonal Depression? Signs and What Helps",
+      "thumbnail_text": "BACK AGAIN?",
+      "thumbnail_highlight": "AGAIN?"
+    },
+    "social_keywords": "seasonal depression · winter blues · SAD · light therapy · mental health",
+    "social_hashtags": [
+      "SeasonalDepression",
+      "WinterBlues",
+      "MentalHealth",
+      "SAD",
+      "HealthEducation"
+    ]
   }
 ]
