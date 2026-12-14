@@ -3300,5 +3300,20 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-15T16:00:00Z"
+  },
+  {
+    "date": "2026-12-14T09:38:12",
+    "topic": "Seasonal depression: winter blues or seasonal affective disorder?",
+    "requested_topic": "Seasonal depression: winter blues or seasonal affective disorder?",
+    "title": "Winter Blues or Seasonal Depression? Signs and What Helps",
+    "style": "Top Questions",
+    "script_file": "091-seasonal-depression-winter-blues.yaml",
+    "planned_publish_at": "2026-12-16T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "M5cgqMHtXX4",
+    "short_youtube_id": "3yGhLtXvPR0",
+    "short2_youtube_id": "fN8aQTC4pZo",
+    "short3_youtube_id": "EnPqlW3JanU",
+    "preview": "previews/M5cgqMHtXX4.mp4"
   }
 ]
