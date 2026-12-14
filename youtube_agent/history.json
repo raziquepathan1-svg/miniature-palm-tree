@@ -3308,8 +3308,7 @@
     "title": "Winter Blues or Seasonal Depression? Signs and What Helps",
     "style": "Top Questions",
     "script_file": "091-seasonal-depression-winter-blues.yaml",
-    "planned_publish_at": "2026-12-16T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "M5cgqMHtXX4",
     "short_youtube_id": "3yGhLtXvPR0",
     "short2_youtube_id": "fN8aQTC4pZo",
@@ -3355,6 +3354,7 @@
       "MentalHealth",
       "SAD",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-16T16:00:00Z"
   }
 ]
