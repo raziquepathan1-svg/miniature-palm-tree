@@ -64,6 +64,23 @@ CFG = {
     hashtags="#anatomy #arteries #veins #circulatorysystem #medicalstudent #nursing",
     shorts=[("Why Not Check a Pulse With Your Thumb?", "Never check a pulse with your thumb. It has its own pulse, so you might count your own heartbeat. So where are the 8 places you can feel a pulse? ❤️"),
             ("Why Does Every Baby's Heart Have a Hole?", "Before birth, every baby's heart has a hole between its two upper chambers, on purpose. In about 1 in 4 adults it never fully closes. So what shuts it at birth? 👶")]),
+ "heart9": dict(
+    day=dt.date(2026, 12, 18),
+    title="Stroke Warning Signs (FAST), PAD, Rheumatic Heart & Fainting",
+    key="Stroke symptoms and FAST • Peripheral artery disease (PAD) • Rheumatic heart disease • Why people faint",
+    about=("The most common diseases of the blood vessels. Stroke: ischemic stroke (a clot or plaque blocks a brain artery, about 87% of strokes) and hemorrhagic stroke "
+           "(a brain artery bursts, most often from high blood pressure or an aneurysm), the FAST warning signs (face drooping, arm weakness, speech difficulty, time to call 911), "
+           "why the start time matters, clot-busting treatment and TIA (mini stroke). Where clots come from: carotid artery disease and atrial fibrillation (about 5 times the "
+           "stroke risk). Peripheral artery disease (PAD): plaque in the leg arteries, calf pain when walking (claudication), foot signs and risk factors. Rheumatic heart disease: "
+           "untreated strep throat, rheumatic fever and scarred heart valves (mostly the mitral valve). Fainting (vasovagal syncope), first aid for fainting, orthostatic "
+           "hypotension, blood pressure numbers and how to measure them, prevention, and when to call your doctor vs 911."),
+    chapters=[("hook", "Stroke: clot vs bleed"), ("fast", "FAST warning signs + TIA"), ("carotid", "Where clots come from: neck + A-fib"),
+              ("pad", "PAD: calf pain when walking"), ("strep", "Strep throat to rheumatic heart disease"), ("faint", "Fainting, low blood pressure + when to call 911")],
+    nxt="Next: a new system, the breathing system.",
+    sources="Sources: American Heart Association (stroke warning signs; atrial fibrillation; PAD; blood pressure readings; how to measure blood pressure), CDC (stroke facts; strep throat; rheumatic fever; high blood pressure facts), NIH NHLBI (carotid artery disease; peripheral artery disease; low blood pressure), Mayo Clinic (fainting first aid; vasovagal syncope; orthostatic hypotension), WHO (rheumatic heart disease fact sheet), MedlinePlus (fainting).",
+    hashtags="#stroke #strokeawareness #heartdisease #anatomy #medicalstudent #nursing",
+    shorts=[("Is This a Stroke? Face, Arm, Speech", "One side of the face droops, one arm drifts down, the words come out slurred. Nearly 2 million brain cells can die every minute. So what does FAST tell you to do? 🧠"),
+            ("Can a Sore Throat Damage Your Heart?", "Untreated strep throat can lead to rheumatic fever, which can scar the heart valves. It affects about 40 million people worldwide. So how does a sore throat reach the heart? ❤️")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
