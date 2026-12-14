@@ -1748,7 +1748,8 @@
     "text": "BACK AGAIN?",
     "highlight": "AGAIN?",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/M5cgqMHtXX4.jpg"
+    "image": "branding/health-support-studio/thumbs/M5cgqMHtXX4.jpg",
+    "done": true
   },
   {
     "youtube_id": "3yGhLtXvPR0",
@@ -1757,7 +1758,8 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/M5cgqMHtXX4.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   },
   {
     "youtube_id": "fN8aQTC4pZo",
@@ -1767,7 +1769,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/clock.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "EnPqlW3JanU",
@@ -1777,6 +1780,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/phone_call.png",
     "vertical": true,
     "variant": 2,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
