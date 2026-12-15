@@ -3356,5 +3356,20 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-16T16:00:00Z"
+  },
+  {
+    "date": "2026-12-15T09:24:54",
+    "topic": "Shoveling snow and heart attacks: who is at risk and how to stay safe",
+    "requested_topic": "Shoveling snow and heart attacks: who is at risk and how to stay safe",
+    "title": "Shoveling Snow and Your Heart: Who Is at Risk?",
+    "style": "Warning Signs",
+    "script_file": "092-snow-shoveling-heart-attack.yaml",
+    "planned_publish_at": "2026-12-17T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "fBbsU9xisAM",
+    "short_youtube_id": "VFJa98J6Xv8",
+    "short2_youtube_id": "n5zh2bZ31T0",
+    "short3_youtube_id": "OzQ-dyJ_ScA",
+    "preview": "previews/fBbsU9xisAM.mp4"
   }
 ]
