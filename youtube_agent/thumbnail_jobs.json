@@ -1788,7 +1788,8 @@
     "text": "CALL 911 FIRST",
     "highlight": "911",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/fBbsU9xisAM.jpg"
+    "image": "branding/health-support-studio/thumbs/fBbsU9xisAM.jpg",
+    "done": true
   },
   {
     "youtube_id": "VFJa98J6Xv8",
@@ -1797,7 +1798,8 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/fBbsU9xisAM.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   },
   {
     "youtube_id": "n5zh2bZ31T0",
@@ -1807,7 +1809,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/phone_call.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "OzQ-dyJ_ScA",
@@ -1817,6 +1820,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/ambulance.png",
     "vertical": true,
     "variant": 2,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
