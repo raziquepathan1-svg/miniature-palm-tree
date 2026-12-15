@@ -1782,5 +1782,41 @@
     "variant": 2,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "fBbsU9xisAM",
+    "text": "CALL 911 FIRST",
+    "highlight": "911",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/fBbsU9xisAM.jpg"
+  },
+  {
+    "youtube_id": "VFJa98J6Xv8",
+    "text": "SUDDEN STRAIN",
+    "highlight": "STRAIN",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/fBbsU9xisAM.jpg",
+    "vertical": true,
+    "variant": 0
+  },
+  {
+    "youtube_id": "n5zh2bZ31T0",
+    "text": "DON'T GUESS",
+    "highlight": "GUESS",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/phone_call.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "OzQ-dyJ_ScA",
+    "text": "WHO'S AT RISK",
+    "highlight": "RISK",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/ambulance.png",
+    "vertical": true,
+    "variant": 2,
+    "scene": true
   }
 ]

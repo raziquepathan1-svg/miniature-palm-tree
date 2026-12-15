@@ -3557,5 +3557,65 @@
       "HealthEducation"
     ],
     "done": true
+  },
+  {
+    "youtube_id": "fBbsU9xisAM",
+    "title": "Shoveling Snow and Your Heart: Who Is at Risk?",
+    "description_top": "Shoveling snow and your heart: who is at risk? Cold air and sudden hard work can strain the heart, and heavy shoveling sends people to the emergency room every winter.\nHeart attack warning signs, including in women, why to call 911 and not drive yourself, who is at higher risk, and how to shovel more safely. Based on AHA, CDC and Mayo Clinic guidance.",
+    "pin_question": "Do you shovel your own driveway, or does someone help? Have you ever felt winded halfway through? Share below.",
+    "packages": [
+      {
+        "title": "Shoveling Snow and Your Heart: Who Is at Risk?",
+        "thumbnail_text": "CALL 911 FIRST",
+        "thumbnail_highlight": "911"
+      },
+      {
+        "title": "Can Shoveling Snow Cause a Heart Attack?",
+        "thumbnail_text": "WARM UP?",
+        "thumbnail_highlight": "WARM"
+      },
+      {
+        "title": "Chest Pain While Shoveling: Muscle or Heart?",
+        "thumbnail_text": "DON'T GUESS",
+        "thumbnail_highlight": "GUESS"
+      },
+      {
+        "title": "How to Shovel Snow Safely If You Have a Heart Condition",
+        "thumbnail_text": "PUSH, DON'T LIFT",
+        "thumbnail_highlight": "PUSH"
+      },
+      {
+        "title": "Heart Attack Signs in Winter: What to Watch For",
+        "thumbnail_text": "WOMEN TOO",
+        "thumbnail_highlight": "WOMEN"
+      }
+    ],
+    "chosen": {
+      "title": "Shoveling Snow and Your Heart: Who Is at Risk?",
+      "thumbnail_text": "CALL 911 FIRST",
+      "thumbnail_highlight": "911"
+    },
+    "tags": [
+      "snow shoveling heart attack",
+      "shoveling snow and heart",
+      "heart attack warning signs",
+      "heart attack symptoms in women",
+      "winter heart health",
+      "cold weather and heart attack",
+      "how to shovel snow safely",
+      "chest pain when shoveling",
+      "call 911 for chest pain",
+      "heart disease risk",
+      "winter safety tips",
+      "health education"
+    ],
+    "social_keywords": "snow shoveling · heart attack · chest pain · winter safety · heart health",
+    "social_hashtags": [
+      "SnowShoveling",
+      "HeartAttack",
+      "HeartHealth",
+      "WinterSafety",
+      "HealthEducation"
+    ]
   }
 ]
