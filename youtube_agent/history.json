@@ -3370,6 +3370,47 @@
     "short_youtube_id": "VFJa98J6Xv8",
     "short2_youtube_id": "n5zh2bZ31T0",
     "short3_youtube_id": "OzQ-dyJ_ScA",
-    "preview": "previews/fBbsU9xisAM.mp4"
+    "preview": "previews/fBbsU9xisAM.mp4",
+    "pin_question": "Do you shovel your own driveway, or does someone help? Have you ever felt winded halfway through? Share below.",
+    "packages": [
+      {
+        "title": "Shoveling Snow and Your Heart: Who Is at Risk?",
+        "thumbnail_text": "CALL 911 FIRST",
+        "thumbnail_highlight": "911"
+      },
+      {
+        "title": "Can Shoveling Snow Cause a Heart Attack?",
+        "thumbnail_text": "WARM UP?",
+        "thumbnail_highlight": "WARM"
+      },
+      {
+        "title": "Chest Pain While Shoveling: Muscle or Heart?",
+        "thumbnail_text": "DON'T GUESS",
+        "thumbnail_highlight": "GUESS"
+      },
+      {
+        "title": "How to Shovel Snow Safely If You Have a Heart Condition",
+        "thumbnail_text": "PUSH, DON'T LIFT",
+        "thumbnail_highlight": "PUSH"
+      },
+      {
+        "title": "Heart Attack Signs in Winter: What to Watch For",
+        "thumbnail_text": "WOMEN TOO",
+        "thumbnail_highlight": "WOMEN"
+      }
+    ],
+    "chosen": {
+      "title": "Shoveling Snow and Your Heart: Who Is at Risk?",
+      "thumbnail_text": "CALL 911 FIRST",
+      "thumbnail_highlight": "911"
+    },
+    "social_keywords": "snow shoveling · heart attack · chest pain · winter safety · heart health",
+    "social_hashtags": [
+      "SnowShoveling",
+      "HeartAttack",
+      "HeartHealth",
+      "WinterSafety",
+      "HealthEducation"
+    ]
   }
 ]
