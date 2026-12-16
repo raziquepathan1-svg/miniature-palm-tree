@@ -983,8 +983,12 @@
     "id": "UgzEb2MiN498IDCQNnJ4AaABAg",
     "v": 2
   },
+  "p_MokAbWOEE": {
+    "id": "UgzZU22ENBr0jbXjZ4V4AaABAg",
+    "v": 2
+  },
   "_budget": {
-    "day": "2026-12-15",
-    "used": 3
+    "day": "2026-12-16",
+    "used": 1
   }
 }
