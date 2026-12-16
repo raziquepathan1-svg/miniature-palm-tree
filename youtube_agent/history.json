@@ -3412,5 +3412,20 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-17T16:00:00Z"
+  },
+  {
+    "date": "2026-12-16T09:25:56",
+    "topic": "A cough that will not go away: common causes and when to worry",
+    "requested_topic": "A cough that will not go away: common causes and when to worry",
+    "title": "A Cough That Will Not Go Away? Causes and Red Flags",
+    "style": "Top Questions",
+    "script_file": "093-chronic-cough-when-to-worry.yaml",
+    "planned_publish_at": "2026-12-18T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "FfPybcLdu5Y",
+    "short_youtube_id": "APIrx9qNDVc",
+    "short2_youtube_id": "yNo0t6GhufM",
+    "short3_youtube_id": "MlVniEhLYRc",
+    "preview": "previews/FfPybcLdu5Y.mp4"
   }
 ]
