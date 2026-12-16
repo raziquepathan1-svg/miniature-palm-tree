@@ -3428,6 +3428,47 @@
     "replaced_ids": [
       "FfPybcLdu5Y"
     ],
-    "publish_at": "2026-12-18T16:00:00Z"
+    "publish_at": "2026-12-18T16:00:00Z",
+    "pin_question": "Have you ever had a cough that just would not go away? What finally helped you, or what did your doctor find? Share below.",
+    "packages": [
+      {
+        "title": "A Cough That Will Not Go Away? Causes and Red Flags",
+        "thumbnail_text": "8 WEEKS?",
+        "thumbnail_highlight": "8"
+      },
+      {
+        "title": "Cough for Weeks? When Is It Time to See a Doctor?",
+        "thumbnail_text": "WHEN TO WORRY",
+        "thumbnail_highlight": "WORRY"
+      },
+      {
+        "title": "Does Green Mucus Mean You Need Antibiotics?",
+        "thumbnail_text": "NOT ALWAYS",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "Why Won't My Cough Go Away? 5 Common Causes",
+        "thumbnail_text": "IT'S NOT THE COLD",
+        "thumbnail_highlight": "NOT"
+      },
+      {
+        "title": "Can Blood Pressure Medicine Cause a Cough?",
+        "thumbnail_text": "ASK FIRST",
+        "thumbnail_highlight": "ASK"
+      }
+    ],
+    "chosen": {
+      "title": "A Cough That Will Not Go Away? Causes and Red Flags",
+      "thumbnail_text": "8 WEEKS?",
+      "thumbnail_highlight": "8"
+    },
+    "social_keywords": "chronic cough · persistent cough · cough causes · postnasal drip · lung health",
+    "social_hashtags": [
+      "Cough",
+      "ChronicCough",
+      "LungHealth",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
