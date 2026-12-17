@@ -3475,7 +3475,7 @@
     "date": "2026-12-17T09:34:19",
     "topic": "Whooping cough (pertussis): symptoms, risks to babies and who needs the vaccine",
     "requested_topic": "Whooping cough (pertussis): symptoms, risks to babies and who needs the vaccine",
-    "title": "Whooping Cough: Early Signs, Baby Risks and Who Needs the Shot",
+    "title": "Whooping Cough: Early Signs, Baby Risks and the Shot",
     "style": "Warning Signs",
     "script_file": "094-whooping-cough-pertussis.yaml",
     "planned_publish_at": "2026-12-19T16:00:00Z",
@@ -3484,6 +3484,47 @@
     "short_youtube_id": "3H0ezFQheZc",
     "short2_youtube_id": "_1oMVPXcSOU",
     "short3_youtube_id": "m9RUekOQx1A",
-    "preview": "previews/hronPn8YPnU.mp4"
+    "preview": "previews/hronPn8YPnU.mp4",
+    "pin_question": "Did anyone in your family get a Tdap booster before a new baby arrived? What did your doctor tell you? Share below.",
+    "packages": [
+      {
+        "title": "Whooping Cough: Early Signs, Baby Risks and the Shot",
+        "thumbnail_text": "NOT A COLD",
+        "thumbnail_highlight": "COLD"
+      },
+      {
+        "title": "Is Whooping Cough Only for Kids? Signs Adults Miss",
+        "thumbnail_text": "TEENS TOO",
+        "thumbnail_highlight": "TEENS"
+      },
+      {
+        "title": "Whooping Cough in Babies: Signs to Call 911",
+        "thumbnail_text": "NO COUGH?",
+        "thumbnail_highlight": "NO"
+      },
+      {
+        "title": "Does the Whooping Cough Shot Wear Off?",
+        "thumbnail_text": "BOOSTER TIME",
+        "thumbnail_highlight": "BOOSTER"
+      },
+      {
+        "title": "Tdap in Pregnancy: Why It Protects Your Baby",
+        "thumbnail_text": "WEEK 27-36",
+        "thumbnail_highlight": "27-36"
+      }
+    ],
+    "chosen": {
+      "title": "Whooping Cough: Early Signs, Baby Risks and the Shot",
+      "thumbnail_text": "NOT A COLD",
+      "thumbnail_highlight": "COLD"
+    },
+    "social_keywords": "whooping cough · pertussis · Tdap · babies · vaccine",
+    "social_hashtags": [
+      "WhoopingCough",
+      "Pertussis",
+      "Tdap",
+      "BabyHealth",
+      "HealthEducation"
+    ]
   }
 ]
