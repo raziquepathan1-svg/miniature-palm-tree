@@ -3470,5 +3470,20 @@
       "HealthTips",
       "HealthEducation"
     ]
+  },
+  {
+    "date": "2026-12-17T09:34:19",
+    "topic": "Whooping cough (pertussis): symptoms, risks to babies and who needs the vaccine",
+    "requested_topic": "Whooping cough (pertussis): symptoms, risks to babies and who needs the vaccine",
+    "title": "Whooping Cough: Early Signs, Baby Risks and Who Needs the Shot",
+    "style": "Warning Signs",
+    "script_file": "094-whooping-cough-pertussis.yaml",
+    "planned_publish_at": "2026-12-19T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "hronPn8YPnU",
+    "short_youtube_id": "3H0ezFQheZc",
+    "short2_youtube_id": "_1oMVPXcSOU",
+    "short3_youtube_id": "m9RUekOQx1A",
+    "preview": "previews/hronPn8YPnU.mp4"
   }
 ]
