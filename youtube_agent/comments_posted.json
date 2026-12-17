@@ -1003,8 +1003,12 @@
     "id": "UgxcP9uAsc1xh_6JTe54AaABAg",
     "v": 2
   },
+  "fBbsU9xisAM": {
+    "id": "UgyXU5WtKCeXCUE2sIB4AaABAg",
+    "v": 2
+  },
   "_budget": {
     "day": "2026-12-17",
-    "used": 0
+    "used": 1
   }
 }
