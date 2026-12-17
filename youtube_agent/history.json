@@ -3478,8 +3478,7 @@
     "title": "Whooping Cough: Early Signs, Baby Risks and the Shot",
     "style": "Warning Signs",
     "script_file": "094-whooping-cough-pertussis.yaml",
-    "planned_publish_at": "2026-12-19T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "hronPn8YPnU",
     "short_youtube_id": "3H0ezFQheZc",
     "short2_youtube_id": "_1oMVPXcSOU",
@@ -3525,6 +3524,7 @@
       "Tdap",
       "BabyHealth",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-19T16:00:00Z"
   }
 ]
