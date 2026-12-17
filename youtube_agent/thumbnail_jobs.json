@@ -1862,5 +1862,41 @@
     "variant": 2,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "hronPn8YPnU",
+    "text": "NOT A COLD",
+    "highlight": "COLD",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/hronPn8YPnU.jpg"
+  },
+  {
+    "youtube_id": "3H0ezFQheZc",
+    "text": "SILENT SIGN",
+    "highlight": "SILENT",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/hronPn8YPnU.jpg",
+    "vertical": true,
+    "variant": 0
+  },
+  {
+    "youtube_id": "_1oMVPXcSOU",
+    "text": "BOOSTER TIME",
+    "highlight": "BOOSTER",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/clock.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "m9RUekOQx1A",
+    "text": "TEENS TOO",
+    "highlight": "TEENS",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/germ.png",
+    "vertical": true,
+    "variant": 2,
+    "scene": true
   }
 ]

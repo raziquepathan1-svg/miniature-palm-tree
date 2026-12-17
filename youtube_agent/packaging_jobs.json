@@ -3680,5 +3680,66 @@
       "HealthEducation"
     ],
     "done": true
+  },
+  {
+    "youtube_id": "hronPn8YPnU",
+    "title": "Whooping Cough: Early Signs, Baby Risks and the Shot",
+    "description_top": "Whooping cough (pertussis): early signs, why babies are at risk, and who needs the vaccine. It starts like a cold, but it can turn into weeks of severe coughing and can be dangerous for babies.\nWhooping cough symptoms and stages, signs in babies, Tdap during pregnancy, why protection fades, treatment, and when to call your doctor or go to the ER, based on CDC and NIH guidance.",
+    "pin_question": "Did anyone in your family get a Tdap booster before a new baby arrived? What did your doctor tell you? Share below.",
+    "packages": [
+      {
+        "title": "Whooping Cough: Early Signs, Baby Risks and the Shot",
+        "thumbnail_text": "NOT A COLD",
+        "thumbnail_highlight": "COLD"
+      },
+      {
+        "title": "Is Whooping Cough Only for Kids? Signs Adults Miss",
+        "thumbnail_text": "TEENS TOO",
+        "thumbnail_highlight": "TEENS"
+      },
+      {
+        "title": "Whooping Cough in Babies: Signs to Call 911",
+        "thumbnail_text": "NO COUGH?",
+        "thumbnail_highlight": "NO"
+      },
+      {
+        "title": "Does the Whooping Cough Shot Wear Off?",
+        "thumbnail_text": "BOOSTER TIME",
+        "thumbnail_highlight": "BOOSTER"
+      },
+      {
+        "title": "Tdap in Pregnancy: Why It Protects Your Baby",
+        "thumbnail_text": "WEEK 27-36",
+        "thumbnail_highlight": "27-36"
+      }
+    ],
+    "chosen": {
+      "title": "Whooping Cough: Early Signs, Baby Risks and the Shot",
+      "thumbnail_text": "NOT A COLD",
+      "thumbnail_highlight": "COLD"
+    },
+    "tags": [
+      "whooping cough",
+      "pertussis",
+      "whooping cough symptoms",
+      "whooping cough in babies",
+      "whooping cough vaccine",
+      "tdap vaccine",
+      "tdap during pregnancy",
+      "dtap vaccine",
+      "100 day cough",
+      "is whooping cough contagious",
+      "whooping cough in adults",
+      "whooping cough treatment",
+      "health education"
+    ],
+    "social_keywords": "whooping cough · pertussis · Tdap · babies · vaccine",
+    "social_hashtags": [
+      "WhoopingCough",
+      "Pertussis",
+      "Tdap",
+      "BabyHealth",
+      "HealthEducation"
+    ]
   }
 ]
