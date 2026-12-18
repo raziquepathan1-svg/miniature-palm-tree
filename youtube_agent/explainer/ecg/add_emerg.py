@@ -81,6 +81,28 @@ CFG = {
     hashtags="#stroke #strokeawareness #heartdisease #anatomy #medicalstudent #nursing",
     shorts=[("Is This a Stroke? Face, Arm, Speech", "One side of the face droops, one arm drifts down, the words come out slurred. Nearly 2 million brain cells can die every minute. So what does FAST tell you to do? 🧠"),
             ("Can a Sore Throat Damage Your Heart?", "Untreated strep throat can lead to rheumatic fever, which can scar the heart valves. It affects about 40 million people worldwide. So how does a sore throat reach the heart? ❤️")]),
+ "resp1": dict(
+    day=dt.date(2026, 12, 19),
+    title="Respiratory System Anatomy: Where Does Each Breath Go?",
+    key="Respiratory system anatomy • Parts of the respiratory system • Nose to lungs: trachea, bronchi and alveoli",
+    about=("The anatomy of the respiratory (breathing) system, following one breath from the nose to the air sacs. Upper airway: nose and nasal cavity (septum, "
+           "turbinates/conchae, warming, moistening and filtering air, smell), the four pairs of paranasal sinuses (frontal, maxillary, ethmoid, sphenoid) and sinusitis, "
+           "the pharynx (nasopharynx, oropharynx, laryngopharynx; air and food share it), the epiglottis and swallowing (food down the wrong pipe vs choking), the larynx "
+           "(thyroid cartilage / Adam's apple, cricoid cartilage, hyoid bone) and the vocal folds (how voice and pitch are made). Lower airway: the trachea (16 to 20 C-shaped "
+           "cartilage rings; why inhaled objects usually go to the right main bronchus), cilia, goblet cells and the mucus escalator (and what smoke does to it), the bronchial "
+           "tree (main, lobar, segmental bronchi, bronchioles with smooth muscle, asthma), the alveoli (one-cell-thick walls, capillaries, surfactant). The lungs: right lung 3 "
+           "lobes, left lung 2 lobes and the cardiac notch, hilum, apex and base, rib cage and mediastinum, the pleura (visceral, parietal, pleural fluid, pleurisy) and the "
+           "diaphragm (phrenic nerve, intercostal muscles). Plus how to protect your lungs and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "The breathing system: big map"), ("nose", "Nose, sinuses + throat"), ("epiglottis", "Epiglottis, voice box + vocal cords"),
+              ("trachea", "Windpipe, cilia + bronchial tree"), ("alveoli", "Air sacs, lungs, pleura + diaphragm"), ("journey", "One breath, protection + when to get help")],
+    nxt="Next: respiratory physiology, how a breath works and how oxygen enters the blood.",
+    system="Respiratory system on The Anatomy Unfolded: anatomy → physiology → diseases → emergencies.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (The Respiratory System: organs and structures, the lungs), NIH NHLBI (how the lungs work; respiratory system), MedlinePlus (sinusitis; hoarseness; choking; cough), CDC (sinus infection; smoking and the lungs; when to get help for a cough), Mayo Clinic (pleurisy), Cleveland Clinic (pharynx; larynx; trachea).",
+    hashtags="#respiratorysystem #anatomy #lungs #medicalstudent #nursing #physiology",
+    shorts=[("Why Does Food Go Down the Wrong Pipe?", "You take a sip of water and suddenly you are coughing hard. Air and food share the same tube in your throat. So what stops food from falling into your lungs every time you swallow? 🫁"),
+            ("Why Is Your Left Lung Smaller?", "Your right lung has three lobes, your left lung only two, and the left one even has a curved notch cut into it. So what is taking up that space in your chest? 🫁")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
@@ -92,10 +114,10 @@ for s in SCR:
         t += w.getnframes() / w.getframerate()
 stamp = lambda x: f"{int(x) // 60}:{int(x) % 60:02d}"
 chap = "\n".join(f"{stamp(0 if n == 0 else start[i])} {name}" for n, (i, name) in enumerate(c["chapters"]))
-FOOT = f"""Cardiovascular system on The Anatomy Unfolded: anatomy → physiology → diseases → emergencies.
+FOOT = f"""{c.get('system', 'Cardiovascular system on The Anatomy Unfolded: anatomy → physiology → diseases → emergencies.')}
 {c['nxt']}
 
-{FOOT_TAIL}
+{c.get('tail', FOOT_TAIL)}
 {c['sources']}
 
 {c['hashtags']}"""
@@ -106,7 +128,7 @@ shutil.copy(OUT / f"{EID}_thumb.jpg", REPO / f"{EID}_thumb.jpg")
 iso = lambda hh: dt.datetime.combine(c["day"], dt.time(*hh), dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 q.append({"id": EID, "kind": "video", "file": f"{EID}.mp4", "thumbnail": f"{EID}_thumb.jpg", "title": c["title"],
           "description": f"{c['key']}\n\n{c['about']}\n\nCHAPTERS\n{chap}\n\n{FOOT}", "tags": [EID, "the anatomy unfolded"],
-          "playlist": "Cardiovascular System", "publish_at": iso((10, 0)), "youtube_id": None})
+          "playlist": c.get("playlist", "Cardiovascular System"), "publish_at": iso((10, 0)), "youtube_id": None})
 for k, (title, cap) in enumerate(c["shorts"]):
     f = f"{EID}_short{k + 1}.mp4"
     shutil.copy(OUT / f, REPO / f)

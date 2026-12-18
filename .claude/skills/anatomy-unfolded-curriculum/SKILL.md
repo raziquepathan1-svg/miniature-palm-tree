@@ -72,3 +72,21 @@ For EVERY system, before moving to the next system:
 Cardiovascular final plan: C1-C6 done; C7 cardiac cycle/output/ECG/nerve control; C8 arteries+veins map, pulse points,
 fetal circulation, BP hormones, edema; C9 common diseases (stroke FAST, PAD, rheumatic heart disease, fainting/low BP);
 C10 CPR + AED. Then Respiratory.
+Respiratory final plan (owner, 18 Dec 2026: "you are the professor... you choose what to teach MBBS, B.Sc. Nursing and science
+students"; OpenStax A&P 2e ch. 22 + Guyton-level essentials, 9 videos):
+ R1 Anatomy: nose, nasal cavity, paranasal sinuses, pharynx, epiglottis, larynx + vocal folds, trachea, cilia/mucus escalator,
+    bronchial tree, alveoli + capillaries, lungs (lobes, fissures, cardiac notch, hilum), thoracic cage, pleura + cavity, diaphragm
+ R2 Pulmonary ventilation + mechanics: Boyle's law, muscles of inspiration/expiration, atmospheric/intrapulmonary/intrapleural
+    pressures, compliance, surfactant, airway resistance, why a pneumothorax collapses the lung
+ R3 Lung volumes + capacities: TV, IRV, ERV, RV, VC, FRC, TLC, spirometry (FEV1/FVC, obstructive vs restrictive),
+    dead space, minute vs alveolar ventilation
+ R4 Gas exchange: partial pressures (Dalton, Henry), respiratory membrane, external respiration, V/Q matching,
+    internal (tissue) respiration
+ R5 Gas transport: hemoglobin, O2-Hb dissociation curve + shifts (Bohr), CO2 transport (bicarbonate, chloride shift,
+    Haldane), CO poisoning, hypoxia types, respiratory acidosis/alkalosis
+ R6 Control of breathing: medullary + pontine centers, central + peripheral chemoreceptors, CO2 as the main driver,
+    reflexes (cough, sneeze, Hering-Breuer), exercise + high altitude
+ R7 Common diseases I: asthma, COPD, pneumonia (older videos asthma/copd/pneu are linked or remade with labels)
+ R8 Common diseases II: tuberculosis (common in India), lung cancer, obstructive sleep apnea, pneumothorax, pulmonary embolism
+ R9 Emergencies: choking first aid (adult, child, infant), asthma attack + inhaler/spacer technique, pulse oximeter +
+    oxygen saturation, when to call the emergency number. Then Nervous system.
