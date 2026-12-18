@@ -3742,5 +3742,66 @@
       "HealthEducation"
     ],
     "done": true
+  },
+  {
+    "youtube_id": "crndQcJncQY",
+    "title": "Allergies or a Cold? 5 Clues and What Actually Helps",
+    "description_top": "Allergies or a cold? A runny nose, sneezing and a stuffy head can be either, but the clues and the treatment are different. Learn the five clues that tell them apart.\nAllergy vs cold symptoms, common triggers, what helps (antihistamines, nasal sprays, saline rinse), why decongestant sprays should only be used for a few days, and the warning signs of a sinus infection, asthma or a serious allergic reaction, based on CDC, NIH and Mayo Clinic guidance.",
+    "pin_question": "Which season is the hardest for your nose, spring, summer, fall or winter? What helps you most? Share below.",
+    "packages": [
+      {
+        "title": "Allergies or a Cold? 5 Clues and What Actually Helps",
+        "thumbnail_text": "ITCHY EYES?",
+        "thumbnail_highlight": "ITCHY"
+      },
+      {
+        "title": "Is It Allergies or a Cold? How to Tell the Difference",
+        "thumbnail_text": "NO FEVER?",
+        "thumbnail_highlight": "FEVER"
+      },
+      {
+        "title": "Do Decongestant Nasal Sprays Really Work?",
+        "thumbnail_text": "3 DAYS MAX",
+        "thumbnail_highlight": "3"
+      },
+      {
+        "title": "Can Local Honey Cure Your Allergies?",
+        "thumbnail_text": "JUST A MYTH",
+        "thumbnail_highlight": "MYTH"
+      },
+      {
+        "title": "Can You Get Allergies as an Adult?",
+        "thumbnail_text": "ANY AGE",
+        "thumbnail_highlight": "ANY"
+      }
+    ],
+    "chosen": {
+      "title": "Allergies or a Cold? 5 Clues and What Actually Helps",
+      "thumbnail_text": "ITCHY EYES?",
+      "thumbnail_highlight": "ITCHY"
+    },
+    "tags": [
+      "allergies or cold",
+      "allergies vs cold",
+      "seasonal allergies",
+      "hay fever",
+      "allergy symptoms",
+      "how to tell allergies from a cold",
+      "allergy medicine",
+      "antihistamine",
+      "nasal spray for allergies",
+      "nasal saline rinse",
+      "is local honey good for allergies",
+      "sinus infection vs allergies",
+      "health education"
+    ],
+    "social_keywords": "allergies or cold · allergy symptoms · cold symptoms · antihistamine · nasal spray",
+    "social_hashtags": [
+      "Allergies",
+      "ColdAndFlu",
+      "AllergySeason",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
