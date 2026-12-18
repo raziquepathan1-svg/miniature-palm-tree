@@ -3526,5 +3526,20 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-19T16:00:00Z"
+  },
+  {
+    "date": "2026-12-18T10:13:29",
+    "topic": "Allergies or a cold? How to tell, what helps, and when to see a doctor",
+    "requested_topic": "Allergies or a cold? How to tell, what helps, and when to see a doctor",
+    "title": "Allergies or a Cold? 5 Clues and What Actually Helps",
+    "style": "Top Questions",
+    "script_file": "090-allergies-vs-cold.yaml",
+    "planned_publish_at": "2026-12-20T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "crndQcJncQY",
+    "short_youtube_id": "xU0_zSzeWQc",
+    "short2_youtube_id": "TRyIbbu7jD0",
+    "short3_youtube_id": "m6ORcIxXTLk",
+    "preview": "previews/crndQcJncQY.mp4"
   }
 ]
