@@ -1908,7 +1908,8 @@
     "text": "ITCHY EYES?",
     "highlight": "ITCHY",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/crndQcJncQY.jpg"
+    "image": "branding/health-support-studio/thumbs/crndQcJncQY.jpg",
+    "done": true
   },
   {
     "youtube_id": "xU0_zSzeWQc",
@@ -1917,7 +1918,8 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/crndQcJncQY.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   },
   {
     "youtube_id": "TRyIbbu7jD0",
@@ -1927,7 +1929,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/clock.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "m6ORcIxXTLk",
@@ -1937,6 +1940,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/lungs.png",
     "vertical": true,
     "variant": 2,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
