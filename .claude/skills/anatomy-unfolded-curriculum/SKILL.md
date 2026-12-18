@@ -72,21 +72,31 @@ For EVERY system, before moving to the next system:
 Cardiovascular final plan: C1-C6 done; C7 cardiac cycle/output/ECG/nerve control; C8 arteries+veins map, pulse points,
 fetal circulation, BP hormones, edema; C9 common diseases (stroke FAST, PAD, rheumatic heart disease, fainting/low BP);
 C10 CPR + AED. Then Respiratory.
-Respiratory final plan (owner, 18 Dec 2026: "you are the professor... you choose what to teach MBBS, B.Sc. Nursing and science
-students"; OpenStax A&P 2e ch. 22 + Guyton-level essentials, 9 videos):
- R1 Anatomy: nose, nasal cavity, paranasal sinuses, pharynx, epiglottis, larynx + vocal folds, trachea, cilia/mucus escalator,
-    bronchial tree, alveoli + capillaries, lungs (lobes, fissures, cardiac notch, hilum), thoracic cage, pleura + cavity, diaphragm
- R2 Pulmonary ventilation + mechanics: Boyle's law, muscles of inspiration/expiration, atmospheric/intrapulmonary/intrapleural
-    pressures, compliance, surfactant, airway resistance, why a pneumothorax collapses the lung
- R3 Lung volumes + capacities: TV, IRV, ERV, RV, VC, FRC, TLC, spirometry (FEV1/FVC, obstructive vs restrictive),
-    dead space, minute vs alveolar ventilation
- R4 Gas exchange: partial pressures (Dalton, Henry), respiratory membrane, external respiration, V/Q matching,
-    internal (tissue) respiration
- R5 Gas transport: hemoglobin, O2-Hb dissociation curve + shifts (Bohr), CO2 transport (bicarbonate, chloride shift,
-    Haldane), CO poisoning, hypoxia types, respiratory acidosis/alkalosis
- R6 Control of breathing: medullary + pontine centers, central + peripheral chemoreceptors, CO2 as the main driver,
-    reflexes (cough, sneeze, Hering-Breuer), exercise + high altitude
- R7 Common diseases I: asthma, COPD, pneumonia (older videos asthma/copd/pneu are linked or remade with labels)
- R8 Common diseases II: tuberculosis (common in India), lung cancer, obstructive sleep apnea, pneumothorax, pulmonary embolism
- R9 Emergencies: choking first aid (adult, child, infant), asthma attack + inhaler/spacer technique, pulse oximeter +
-    oxygen saturation, when to call the emergency number. Then Nervous system.
+Respiratory final plan (REVISED owner, 18 Dec 2026: "one video for one part of respiratory system" + real zooming).
+R1 (Knb5n1ihQgA, 19 Dec) stays as the system OVERVIEW / intro. Then ONE VIDEO PER PART (~6-9 min each, OpenStax A&P 2e ch. 22):
+ Anatomy, one part per video (each: location on the body map -> zoom in -> structure -> histology/cells -> what goes wrong):
+  RA1 Nose + nasal cavity + paranasal sinuses (conchae, meatuses, olfactory area, sinusitis)
+  RA2 Pharynx (naso/oro/laryngopharynx, tonsils/adenoids, Eustachian tube)
+  RA3 Epiglottis (swallow reflex, choking, epiglottitis)
+  RA4 Larynx + vocal cords (cartilages, true/false folds, glottis, laryngitis)
+  RA5 Trachea (C-rings, trachealis, carina, mucosa)
+  RA6 Bronchial tree (main -> lobar -> segmental -> bronchioles, why food goes right, asthma narrowing)
+  RA7 Alveoli + pulmonary capillaries (type I/II cells, surfactant, macrophages, respiratory membrane)
+  RA8 Lungs (lobes, fissures, cardiac notch, hilum, segments)
+  RA9 Thoracic cage (ribs, sternum, intercostal muscles, rib fracture)
+  RA10 Pleura + pleural cavity (visceral/parietal, fluid, pleurisy, effusion, pneumothorax)
+  RA11 Diaphragm (dome, phrenic nerve C3-5, openings, hiccups, hernia)
+ Physiology, one topic per video:
+  RP1 Pulmonary ventilation (Boyle's law, inspiration/expiration muscles)
+  RP2 Airway conditioning (warm, humidify, filter)
+  RP3 Mucociliary clearance (mucus escalator, smoking damage)
+  RP4 Phonation (how voice is made)
+  RP5 Mechanics: pressures, compliance, resistance, surfactant
+  RP6 Lung volumes + capacities + spirometry
+  RP7 External respiration (partial pressures, respiratory membrane)
+  RP8 Gas transport (hemoglobin, O2 curve, CO2 / bicarbonate)
+  RP9 V/Q matching
+  RP10 Internal (tissue) respiration
+  RP11 Neural + chemical control of breathing
+ Then diseases (asthma, COPD, pneumonia, TB, lung cancer, OSA, pneumothorax, PE) and emergencies (choking, inhaler, pulse
+ oximeter, when to call the emergency number), then Nervous system.

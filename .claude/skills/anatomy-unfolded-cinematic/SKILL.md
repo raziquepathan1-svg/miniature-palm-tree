@@ -102,3 +102,11 @@ C7 went out for review with plain fades + a 1-2 frame flash at every picture cha
 - captions.burn() runs ecg/qc.py on every finished video and REFUSES (raises) if any flash/glitch is found.
 - Before sending ANY video to the owner: run qc.py, watch the transitions, and check every rule in this file
   (zoom dives, live motion, labels with pointers, word captions, labels never cut off by the camera).
+
+## REAL ZOOM IN EVERY SCENE (owner complaint 18 Dec 2026: "in videos you are not zooming", after R1)
+R1 only pushed 1.06x inside scenes and dived only at picture changes - that reads as NO zoom. From RA1 on, per scene:
+- open wide (body map / whole organ), glow + label the part, then g.focus(t, part, z>=1.8) -> zoom_through into the next
+  close-up picture (each part video needs a zoom LADDER of 4-6 pictures: body -> region -> organ cut-away -> part -> tissue -> cells).
+- at least one magnifier circle (inset) per scene that pops out of the named part, then the camera dives into it.
+- labels go on AFTER the camera settles (never cropped); a zoom move at least every 10-15 s.
+
