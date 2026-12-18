@@ -110,3 +110,7 @@ R1 only pushed 1.06x inside scenes and dived only at picture changes - that read
 - at least one magnifier circle (inset) per scene that pops out of the named part, then the camera dives into it.
 - labels go on AFTER the camera settles (never cropped); a zoom move at least every 10-15 s.
 
+- IMPLEMENTED in ecg/osm_rs1.py (RS1 nose, 18 Dec): part() = dive into each named part (z 2.0-2.6) then label after the
+  zoom-out; mag() = magnifier circle out of the part + camera dive into it; prep() whitens paper backgrounds and trims margins;
+  B.BS = 2.0 + 2x picture canvas for sharp deep zooms; check_zoom() STOPS the render if any scene lacks a >=1.8x zoom or a
+  magnifier. Copy osm_rs1.py for every new part video. Calibrate part coordinates on a 100 px grid of each picture first.

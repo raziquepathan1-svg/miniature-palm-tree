@@ -103,6 +103,26 @@ CFG = {
     hashtags="#respiratorysystem #anatomy #lungs #medicalstudent #nursing #physiology",
     shorts=[("Why Does Food Go Down the Wrong Pipe?", "You take a sip of water and suddenly you are coughing hard. Air and food share the same tube in your throat. So what stops food from falling into your lungs every time you swallow? 🫁"),
             ("Why Is Your Left Lung Smaller?", "Your right lung has three lobes, your left lung only two, and the left one even has a curved notch cut into it. So what is taking up that space in your chest? 🫁")]),
+ "rs1": dict(
+    day=dt.date(2026, 12, 19),
+    title="What Does Your Nose Really Do to Every Breath?",
+    key="Nose anatomy and function • Nasal cavity, conchae and paranasal sinuses • How the nose warms, filters and smells air",
+    about=("Respiratory system, part 1: the nose, anatomy first, then physiology. Anatomy: nasal bones and cartilage, nostrils (nares) and alae, the nasal cavity, "
+           "vestibule, the superior, middle and inferior nasal conchae (turbinates) and meatuses, the palate and choanae, the nasal septum (bone and cartilage), the rich "
+           "blood supply on the front of the septum (why most nosebleeds start there), the olfactory nerve through the bone plate to the olfactory bulb, the four pairs of "
+           "paranasal sinuses (frontal, ethmoid, sphenoid, maxillary) and their drainage openings, and the lining: ciliated cells, goblet cells and mucus. Physiology: "
+           "filtering, warming and humidifying air, why the conchae make air swirl, how smell works, mucociliary clearance (you swallow nasal mucus all day), nose vs mouth "
+           "breathing. Problems: sinusitis and nosebleed first aid, and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "Your hidden heater and air filter"), ("external", "Anatomy: bone, cartilage + nasal cavity"), ("blood", "Blood vessels, nerves + sinuses"),
+              ("lining", "Cilia, goblet cells + mucus"), ("filter", "Physiology: filter, warm, smell, clean"), ("sinusitis", "Sinusitis, nosebleeds + when to get help")],
+    nxt="Next: the pharynx, where air and food share the same tube.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (22.1 Organs and Structures of the Respiratory System), MedlinePlus (nosebleed; sinusitis; smell), CDC (sinus infection: when to see a doctor), Mayo Clinic (nosebleeds: first aid; sinusitis), Cleveland Clinic (nasal cavity; turbinates; paranasal sinuses).",
+    hashtags="#nose #respiratorysystem #anatomy #physiology #medicalstudent #nursing",
+    shorts=[("Why Do Most Nosebleeds Start at the Front?", "Most nosebleeds start at the very front of your nose. Branches from several arteries meet in a dense network right there, close to the surface. 🩸"),
+            ("Where Does Your Nose Mucus Go?", "You swallow the mucus from your nose all day and never notice. Tiny cilia sweep it to your throat, and stomach acid destroys most of the trapped germs. 👃")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
