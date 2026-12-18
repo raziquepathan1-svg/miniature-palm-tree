@@ -3534,8 +3534,7 @@
     "title": "Allergies or a Cold? 5 Clues and What Actually Helps",
     "style": "Top Questions",
     "script_file": "090-allergies-vs-cold.yaml",
-    "planned_publish_at": "2026-12-20T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "crndQcJncQY",
     "short_youtube_id": "xU0_zSzeWQc",
     "short2_youtube_id": "TRyIbbu7jD0",
@@ -3581,6 +3580,7 @@
       "AllergySeason",
       "HealthTips",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-20T16:00:00Z"
   }
 ]
