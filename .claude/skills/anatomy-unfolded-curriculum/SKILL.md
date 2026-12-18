@@ -72,31 +72,26 @@ For EVERY system, before moving to the next system:
 Cardiovascular final plan: C1-C6 done; C7 cardiac cycle/output/ECG/nerve control; C8 arteries+veins map, pulse points,
 fetal circulation, BP hormones, edema; C9 common diseases (stroke FAST, PAD, rheumatic heart disease, fainting/low BP);
 C10 CPR + AED. Then Respiratory.
-Respiratory final plan (REVISED owner, 18 Dec 2026: "one video for one part of respiratory system" + real zooming).
-R1 (Knb5n1ihQgA, 19 Dec) stays as the system OVERVIEW / intro. Then ONE VIDEO PER PART (~6-9 min each, OpenStax A&P 2e ch. 22):
- Anatomy, one part per video (each: location on the body map -> zoom in -> structure -> histology/cells -> what goes wrong):
-  RA1 Nose + nasal cavity + paranasal sinuses (conchae, meatuses, olfactory area, sinusitis)
-  RA2 Pharynx (naso/oro/laryngopharynx, tonsils/adenoids, Eustachian tube)
-  RA3 Epiglottis (swallow reflex, choking, epiglottitis)
-  RA4 Larynx + vocal cords (cartilages, true/false folds, glottis, laryngitis)
-  RA5 Trachea (C-rings, trachealis, carina, mucosa)
-  RA6 Bronchial tree (main -> lobar -> segmental -> bronchioles, why food goes right, asthma narrowing)
-  RA7 Alveoli + pulmonary capillaries (type I/II cells, surfactant, macrophages, respiratory membrane)
-  RA8 Lungs (lobes, fissures, cardiac notch, hilum, segments)
-  RA9 Thoracic cage (ribs, sternum, intercostal muscles, rib fracture)
-  RA10 Pleura + pleural cavity (visceral/parietal, fluid, pleurisy, effusion, pneumothorax)
-  RA11 Diaphragm (dome, phrenic nerve C3-5, openings, hiccups, hernia)
- Physiology, one topic per video:
-  RP1 Pulmonary ventilation (Boyle's law, inspiration/expiration muscles)
-  RP2 Airway conditioning (warm, humidify, filter)
-  RP3 Mucociliary clearance (mucus escalator, smoking damage)
-  RP4 Phonation (how voice is made)
-  RP5 Mechanics: pressures, compliance, resistance, surfactant
-  RP6 Lung volumes + capacities + spirometry
-  RP7 External respiration (partial pressures, respiratory membrane)
-  RP8 Gas transport (hemoglobin, O2 curve, CO2 / bicarbonate)
-  RP9 V/Q matching
-  RP10 Internal (tissue) respiration
-  RP11 Neural + chemical control of breathing
- Then diseases (asthma, COPD, pneumonia, TB, lung cancer, OSA, pneumothorax, PE) and emergencies (choking, inhaler, pulse
- oximeter, when to call the emergency number), then Nervous system.
+Respiratory final plan (REVISED AGAIN owner, 18 Dec 2026): R1 overview PULLED (deleted). ONE VIDEO PER PART, and each video
+covers that part's ANATOMY first, then its PHYSIOLOGY. Owner example: "trachea -> its anatomy, how it is built, what muscles
+work, shape, length, everything about trachea, and after that its physiology, how it works".
+Every video = (1) location on the body + zoom in, (2) ANATOMY: shape, size/length, parts, layers/wall, cartilage/bone,
+muscles, nerves + blood supply, relations, histology/cells, (3) PHYSIOLOGY: how it works step by step, (4) what goes wrong
++ when to see a doctor vs call the emergency number. ~8-10 min, zoom ladder of 12-16 owner pictures per video.
+ RS1 Nose, nasal cavity + paranasal sinuses -> air conditioning (filter/warm/humidify), smell, sinus drainage, voice resonance
+ RS2 Pharynx (naso/oro/laryngo, tonsils, Eustachian tube) -> shared air/food path, immune guard, ear pressure
+ RS3 Epiglottis -> swallow reflex, airway protection, cough, choking
+ RS4 Larynx + vocal cords (cartilages, muscles, folds, glottis) -> phonation, pitch/volume, airway guard
+ RS5 Trachea (10-12 cm, ~2 cm wide, 16-20 C-rings, trachealis, mucosa, carina) -> airway, mucociliary escalator, cough
+ RS6 Bronchial tree (main -> lobar -> segmental -> bronchioles, smooth muscle) -> conducting vs respiratory zone, airway
+     resistance, dead space, bronchoconstriction/dilation
+ RS7 Alveoli + pulmonary capillaries (type I/II, macrophages, membrane) -> external respiration, partial pressures,
+     surfactant, V/Q matching
+ RS8 Lungs (lobes, fissures, cardiac notch, hilum, segments) -> compliance, lung volumes + capacities, spirometry
+ RS9 Thoracic cage + intercostal muscles -> pump-handle/bucket-handle movement, forced breathing, accessory muscles
+ RS10 Pleura + pleural cavity -> intrapleural pressure, why lungs stay open, pneumothorax, effusion
+ RS11 Diaphragm (dome, openings, phrenic nerve C3-5) -> pulmonary ventilation, Boyle's law, pressures, hiccups
+ RS12 Blood + hemoglobin -> gas transport (O2 curve, CO2/bicarbonate), internal (tissue) respiration
+ RS13 Brainstem breathing centers + chemoreceptors -> neural + chemical control of breathing
+ Then diseases (asthma, COPD, pneumonia, TB, lung cancer, OSA, PE) and emergencies (choking, inhaler, pulse oximeter),
+ then Nervous system - same rule: one video per organ/part, anatomy then physiology.
