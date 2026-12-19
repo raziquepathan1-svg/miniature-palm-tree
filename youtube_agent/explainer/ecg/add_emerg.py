@@ -143,6 +143,26 @@ CFG = {
     hashtags="#pharynx #respiratorysystem #anatomy #physiology #medicalstudent #nursing",
     shorts=[("Why Doesn't Food Go Into Your Lungs?", "Air and food share one tube in your throat. So why doesn't food fall into your lungs? A leaf of cartilage called the epiglottis folds down every time you swallow. 🫁"),
             ("Why Do Some People Stop Breathing in Sleep?", "In obstructive sleep apnea, relaxed throat muscles let the airway narrow or close during sleep, again and again. Loud snoring and daytime tiredness are common signs. 😴")]),
+ "rs3": dict(
+    day=dt.date(2026, 12, 21),
+    title="What Stops Food From Going Down the Wrong Pipe?",
+    key="Epiglottis anatomy and function • What the epiglottis does when you swallow • Epiglottitis warning signs",
+    about=("Respiratory system, part 3: the epiglottis, anatomy first, then physiology. Anatomy: where it sits (behind the base of the tongue, at the top of the larynx), "
+           "its leaf shape with a free upper edge and a narrow stalk attached to the inside of the thyroid cartilage, the cricoid cartilage and hyoid bone nearby, "
+           "why it is made of elastic cartilage (the same kind as the outer ear), the valleculae, the aryepiglottic folds around the laryngeal inlet, and its lining "
+           "(stratified squamous on the front, ciliated respiratory lining lower on the back). Physiology: upright for breathing; during swallowing the larynx lifts, "
+           "the epiglottis folds down over the airway, the vocal cords close and breathing pauses; the cough reflex as the backup. Problems: epiglottitis (now rare in "
+           "children since the Hib vaccine), its warning signs and the tripod position, and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "A tiny flap with one job"), ("shape", "Anatomy: shape + attachments"), ("cartilage", "Elastic cartilage, folds + lining"),
+              ("breathing", "Physiology: breathing + swallowing"), ("epiglottitis", "Epiglottitis warning signs"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: the larynx, your voice box.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (22.1 Organs and Structures of the Respiratory System; 4.3 Connective Tissue: elastic cartilage; 23.3 The Mouth, Pharynx, and Esophagus), Cleveland Clinic (epiglottis), MedlinePlus (epiglottitis; choking), Mayo Clinic (epiglottitis; dysphagia), CDC (Hib vaccine).",
+    hashtags="#epiglottis #respiratorysystem #anatomy #physiology #medicalstudent #nursing",
+    shorts=[("Why Do You Cough When Food Goes the Wrong Way?", "A crumb slips past the epiglottis and touches the very sensitive lining of the larynx. The cough reflex fires: vocal cords close, pressure builds, and a burst of air blasts it out. 🫁"),
+            ("Why Would Someone Lean Forward to Breathe?", "In epiglottitis the epiglottis swells and can block the airway. Leaning forward can make breathing easier. Drooling, a muffled voice and noisy breathing mean call your local emergency number. 🚨")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
