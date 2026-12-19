@@ -3596,6 +3596,47 @@
     "short_youtube_id": "yV-OYlqdpO8",
     "short2_youtube_id": "lEHLnT8BDrw",
     "short3_youtube_id": "J_T-mGdYz20",
-    "preview": "previews/grndTsgg0JQ.mp4"
+    "preview": "previews/grndTsgg0JQ.mp4",
+    "pin_question": "What is the worst kitchen burn you have had, and what did you do first? Share below.",
+    "packages": [
+      {
+        "title": "Burns First Aid: Stop Using Ice (Do This Instead)",
+        "thumbnail_text": "20 MINUTES",
+        "thumbnail_highlight": "20"
+      },
+      {
+        "title": "How to Treat a Burn at Home: First Aid Steps",
+        "thumbnail_text": "COOL WATER",
+        "thumbnail_highlight": "COOL"
+      },
+      {
+        "title": "Should You Put Butter on a Burn?",
+        "thumbnail_text": "NEVER DO THIS",
+        "thumbnail_highlight": "NEVER"
+      },
+      {
+        "title": "Burn Blister: Should You Pop It?",
+        "thumbnail_text": "LEAVE IT",
+        "thumbnail_highlight": "LEAVE"
+      },
+      {
+        "title": "When Is a Burn an Emergency? Call 911 Signs",
+        "thumbnail_text": "WHITE SKIN?",
+        "thumbnail_highlight": "WHITE"
+      }
+    ],
+    "chosen": {
+      "title": "Burns First Aid: Stop Using Ice (Do This Instead)",
+      "thumbnail_text": "20 MINUTES",
+      "thumbnail_highlight": "20"
+    },
+    "social_keywords": "burn first aid · how to treat a burn · stop using ice · blister · when to call 911",
+    "social_hashtags": [
+      "FirstAid",
+      "Burns",
+      "HomeSafety",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
