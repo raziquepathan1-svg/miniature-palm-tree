@@ -1,0 +1,249 @@
+queue_topic: 'Ebola outbreak 2026 update: cases, vaccine status and real risk'
+style: Top Questions
+sources:
+- 'CDC, Ebola Outbreak: Current Situation: https://www.cdc.gov/ebola/situation-summary/index.html'
+- 'CDC, About the Current Ebola Outbreak: https://cdc.gov/ebola/situation-summary/about-current-outbreak.html'
+- 'CDC Travelers Health, Ebola Bundibugyo Virus Disease in the DRC and Uganda: https://wwwnc.cdc.gov/travel/notices/level2/ebola-drc-uganda'
+- 'WHO, Experts advise on candidate treatments and vaccines for Bundibugyo virus disease: https://who.int/news/item/28-05-2026-experts-convened-by-who-advise-on-candidate-treatments-and-vaccines-for-ebola-disease-caused-by-bundibugyo-virus'
+- 'WHO, Ebola disease fact sheet: https://www.who.int/news-room/fact-sheets/detail/ebola-disease'
+plan:
+  topic: 'Ebola outbreak 2026 update: cases, vaccine status and real risk'
+  title: 'Ebola Outbreak 2026: Latest Update, Cases and Real Risk'
+  description: 'The Ebola outbreak in Central Africa is still growing, with more than thirteen thousand confirmed cases.
+    Here is the latest update, what is known about vaccines and treatments, how Ebola really spreads, the early symptoms,
+    and why the risk for most people in the United States is low, based on the CDC, the WHO and the ECDC.
+
+
+    In this video:
+
+    • The latest numbers and where the outbreak is
+
+    • Is there a vaccine or treatment?
+
+    • How Ebola spreads (and how it does not)
+
+    • Symptoms and what travelers should do
+
+    • Where to get reliable updates
+
+
+    If you have traveled to an affected area and get a fever, call your doctor or health department first.
+
+
+    #Ebola #Outbreak #PublicHealth #HealthNews #HealthEducation'
+  tags:
+  - ebola outbreak 2026
+  - ebola 2026
+  - ebola update
+  - ebola outbreak
+  - ebola cases
+  - ebola vaccine
+  - bundibugyo virus
+  - how does ebola spread
+  - ebola symptoms
+  - is ebola airborne
+  - ebola risk united states
+  - ebola congo
+  - health news
+  - health education
+  thumbnail_text: NO VACCINE YET
+  thumbnail_highlight: 'NO'
+  thumbnail_photo_query: doctor protective gear
+  playlist: Infections & Vaccines
+  short_title: 'Ebola vaccine: is there one yet? #Shorts'
+  short_caption: 'Ebola cases have passed thirteen thousand. Is there a vaccine yet? Here is what is true. Educational
+    only, not medical advice. #Ebola #HealthNews #PublicHealth #HealthEducation'
+  scenes:
+  - layout: title
+    heading: 'Ebola Outbreak: The Latest'
+    points:
+    - What is true right now
+    footage_query: news world map
+    narration: 'In Central Africa, confirmed Ebola cases have now passed thirteen thousand, and many people are asking:
+      is there a vaccine, could it reach me, and what should I do? In the next few minutes you will get calm, clear
+      answers from the CDC, the World Health Organization and European health officials.'
+  - layout: big_number
+    heading: The Latest Numbers
+    points:
+    - 13,000+
+    - Confirmed cases in the DRC
+    footage_query: doctor reading lab results
+    narration: Here is where things stand. By mid December, European health officials counted more than thirteen
+      thousand confirmed cases in the Democratic Republic of the Congo, and more than six thousand five hundred deaths.
+      The hardest hit area is Ituri province in the east of the country. The outbreak is the second largest Ebola
+      outbreak ever recorded, according to the CDC.
+  - layout: bullets
+    heading: Where Is It Now?
+    points:
+    - Most cases are in the DRC
+    - Uganda declared over
+    - Nigeria declared free in December
+    - Officials still watch closely
+    footage_query: map africa health workers
+    narration: Most cases are in the Democratic Republic of the Congo. Uganda has been declared over, and Nigeria
+      was declared free of Ebola in early December after forty two days with no new cases. That is good news, but
+      health officials are still watching closely, because Ebola can cross borders with travelers.
+  - layout: bullets
+    heading: What Is Bundibugyo Ebola?
+    points:
+    - A type of Ebola virus
+    - Spreads like other Ebola
+    - Often serious without care
+    - Early hospital care helps
+    footage_query: virus microscope illustration
+    narration: This outbreak is caused by the Bundibugyo virus, one of the viruses that cause Ebola disease. It
+      spreads the same way as other Ebola viruses and can be very serious. The most important thing is getting care
+      early, in a hospital, with fluids and support for the body.
+  - layout: bullets
+    heading: Vaccines and Treatments
+    points:
+    - None approved for this virus yet
+    - Several are in trials
+    - Experts back testing now
+    - Results are expected later
+    footage_query: scientist laboratory research
+    narration: What about vaccines and medicines? The World Health Organization says no vaccine or treatment is
+      approved yet for Bundibugyo virus disease. But experts have chosen several candidates to test in clinical
+      trials, including antibody medicines, an antiviral drug, and new vaccines. Early results are expected in the
+      coming months.
+  - layout: myth_fact
+    heading: A Vaccine Is Ready
+    points:
+    - There is an approved vaccine for this outbreak
+    - Not yet, trials are under way
+    footage_query: syringe vaccine vial
+    narration: 'Myth: there is already an approved vaccine for this outbreak. Fact: not yet. There is a licensed
+      vaccine for a different Ebola virus, but whether it works against Bundibugyo is still being tested. Several
+      other vaccines are in trials. Until the results are in, protection depends on avoiding contact with the virus
+      and on fast care.'
+  - layout: bullets
+    heading: How Ebola Spreads
+    points:
+    - Blood and body fluids
+    - Of someone who is sick
+    - Or who died of Ebola
+    - Through broken skin, eyes, nose, mouth
+    footage_query: hospital hand hygiene gloves
+    narration: How does Ebola spread? Through direct contact with the blood or body fluids of a person who is sick
+      with Ebola, or who has died from it. That includes vomit, diarrhea, urine, saliva, sweat and blood, getting
+      into broken skin or into the eyes, nose or mouth. It can also spread through needles or bedding soiled with
+      these fluids.
+  - layout: myth_fact
+    heading: Ebola Spreads Through the Air
+    points:
+    - You catch it by breathing near someone
+    - It is not airborne
+    footage_query: people walking city street
+    narration: 'Myth: you can catch Ebola from the air, just by breathing near someone. Fact: Ebola does not spread
+      through the air, and not through casual contact, like passing someone in the street. It spreads through close
+      contact with the body fluids of someone who is already sick. A person with Ebola cannot spread it until symptoms
+      start. That is why health workers and family caregivers are most at risk.'
+  - layout: bullets
+    heading: Early Symptoms
+    points:
+    - Fever
+    - Aches and weakness
+    - Headache
+    - Sore throat
+    footage_query: person sick in bed fever
+    narration: 'Symptoms usually appear between two and twenty one days after contact with the virus. The first
+      signs are like many other illnesses: fever, muscle aches, severe tiredness or weakness, headache and a sore
+      throat. That is why recent travel to an affected area is such an important clue for doctors.'
+  - layout: warning
+    heading: When to Call First
+    points:
+    - Fever after travel to the area
+    - Vomiting, diarrhea, bleeding
+    - Call ahead before going in
+    - Tell them where you traveled
+    footage_query: ambulance emergency night
+    narration: If you have been in an affected area in the last twenty one days and you get a fever, call a doctor
+      or your local health department first, and tell them exactly where you traveled, before you go in. That way
+      they can protect you and others. Later signs can include vomiting, diarrhea, stomach pain and unexplained
+      bleeding or bruising, and they need care right away.
+  - layout: big_number
+    heading: Risk in the United States
+    points:
+    - Low
+    - No US cases from this outbreak
+    footage_query: airport travelers terminal
+    narration: What about the United States? The CDC says no Ebola cases have been confirmed in the United States
+      from this outbreak, and it rates the overall risk to the American public and travelers as low. Since May,
+      travelers from affected countries have been sent through designated airports for health screening, and US
+      hospitals have plans to care for patients safely.
+  - layout: bullets
+    heading: If You Travel There
+    points:
+    - Check CDC travel notices
+    - Avoid sick people
+    - Do not touch blood or body fluids
+    - Watch your health 21 days after
+    footage_query: passport travel planning
+    narration: If you must travel to an affected area, check the CDC travel notice first. While you are there,
+      avoid contact with sick people, with blood and body fluids, and with bodies of people who have died, and wash
+      your hands often. After you come back, watch your health and check your temperature for twenty one days. Most
+      fevers will turn out to be something else, but call first so they know.
+  - layout: myth_fact
+    heading: Masks Protect You From Ebola
+    points:
+    - A mask in public keeps you safe
+    - Avoiding contact is what matters
+    footage_query: hand sanitizer bottle
+    narration: 'Myth: wearing a mask in public protects you from Ebola. Fact: because Ebola is not airborne, a mask
+      in public is not what keeps you safe. Avoiding contact with body fluids and washing your hands is what matters.
+      Health workers wear full protective gear because they touch patients directly.'
+  - layout: bullets
+    heading: Get Reliable Updates
+    points:
+    - CDC situation summary
+    - World Health Organization
+    - Your local health department
+    - Think before you share
+    footage_query: person reading phone news
+    narration: In every outbreak, rumors spread faster than the virus. For the latest numbers and advice, use official
+      sources, like the CDC situation summary page, the World Health Organization, and your local health department.
+      Numbers change from day to day, and different sources can differ by a few hundred cases depending on the date,
+      so check the date on any figure you see. And think twice before sharing a scary post.
+  - layout: outro
+    heading: Remember
+    points:
+    - Still growing, risk in the US is low
+    - Not airborne, no spread before symptoms
+    - 'Travel + fever: call first'
+    footage_query: family together home
+    narration: 'Remember: the outbreak is still growing, but the risk for most people in the United States is low.
+      Ebola is not airborne, and people do not spread it before symptoms. No vaccine is approved yet for this virus,
+      so avoiding contact matters most. If you traveled to an affected area and get a fever, call ahead first. Share
+      this with someone who is worried. This video is for education only, not medical advice.'
+  short_scenes:
+  - layout: title
+    heading: Is There an Ebola Vaccine?
+    points:
+    - Cases passed 13,000
+    footage_query: news world map
+    narration: Ebola cases have passed thirteen thousand. Is there a vaccine for this outbreak?
+  - layout: bullets
+    heading: No Approved Vaccine Yet
+    points:
+    - None approved for this virus
+    - Several are in trials
+    - Risk in the US is low
+    footage_query: syringe vaccine vial
+    narration: Not yet. No vaccine or treatment is approved for this virus, called Bundibugyo. Several vaccines and
+      treatments are being tested, and the World Health Organization expects early results in the coming months.
+      Meanwhile, the CDC says the risk to the American public is low.
+  - layout: outro
+    heading: Full Video
+    points:
+    - On YouTube
+    footage_query: family together home
+    narration: Get the latest numbers, the signs, and what travelers should do in our full video, on the Health Support
+      Studio YouTube channel.
+  topic: 'Ebola outbreak 2026 update: cases, vaccine status and real risk'
+story:
+  headline: "Short answer: the Ebola outbreak is still growing, but the risk to most people in the United States is low."
+  open: Imagine Maria. She just saw a headline that Ebola cases have passed thirteen thousand, and her sister is about to fly home from a trip abroad. By the end of this video, you will know if Maria should worry, and what she should do.
+  twist: Remember Maria? Here is the twist. Ebola is not airborne, and people do not spread it before symptoms, so passing someone in an airport is not the risk. Close contact with a sick person's body fluids is.
+  end: So what should Maria do? Get her updates from the CDC and the World Health Organization, ask her sister to check the travel notice, and watch her own health for twenty one days if she was in an affected area. And if a fever starts, call a doctor first and say where she traveled.
+  short_cliff: Ebola cases have now passed thirteen thousand. Is there a vaccine yet?
+  reel_answer: 'The answer: not yet. No vaccine or treatment is approved for this virus, but several are in trials, and the CDC says the risk in the US is low.'
