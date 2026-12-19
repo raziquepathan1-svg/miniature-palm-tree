@@ -3590,8 +3590,7 @@
     "title": "Burns First Aid: Stop Using Ice (Do This Instead)",
     "style": "Explainer",
     "script_file": "055-burns-first-aid.yaml",
-    "planned_publish_at": "2026-12-21T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "grndTsgg0JQ",
     "short_youtube_id": "yV-OYlqdpO8",
     "short2_youtube_id": "lEHLnT8BDrw",
@@ -3637,6 +3636,7 @@
       "HomeSafety",
       "HealthTips",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-21T16:00:00Z"
   }
 ]
