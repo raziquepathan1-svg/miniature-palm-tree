@@ -42,6 +42,8 @@ def apply(plan, story: dict | None = None) -> None:
     story = story or {}
     REEL_ANSWER = (story.get("reel_answer") or "").strip() if story.get("short_cliff") else ""
     scenes = plan.scenes
+    if story.get("headline") and scenes:  # Dec 19 (channel audit): the direct answer in the first seconds, before the hook
+        _add(scenes[0], story["headline"].strip(), before=True)
     if len(scenes) >= 5:
         middle = list(range(1, len(scenes) - 1))
         myths = [i for i in middle if scenes[i].layout == "myth_fact" and scenes[i].points]
