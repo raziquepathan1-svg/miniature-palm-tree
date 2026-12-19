@@ -3582,5 +3582,20 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-20T16:00:00Z"
+  },
+  {
+    "date": "2026-12-19T10:17:01",
+    "topic": "Burns first aid: what to do and what not to do",
+    "requested_topic": "Burns first aid: what to do and what not to do",
+    "title": "Burns First Aid: Stop Using Ice (Do This Instead)",
+    "style": "Explainer",
+    "script_file": "055-burns-first-aid.yaml",
+    "planned_publish_at": "2026-12-21T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "grndTsgg0JQ",
+    "short_youtube_id": "yV-OYlqdpO8",
+    "short2_youtube_id": "lEHLnT8BDrw",
+    "short3_youtube_id": "J_T-mGdYz20",
+    "preview": "previews/grndTsgg0JQ.mp4"
   }
 ]
