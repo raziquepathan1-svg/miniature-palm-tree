@@ -144,7 +144,7 @@ CFG = {
     shorts=[("Why Doesn't Food Go Into Your Lungs?", "Air and food share one tube in your throat. So why doesn't food fall into your lungs? A leaf of cartilage called the epiglottis folds down every time you swallow. 🫁"),
             ("Why Do Some People Stop Breathing in Sleep?", "In obstructive sleep apnea, relaxed throat muscles let the airway narrow or close during sleep, again and again. Loud snoring and daytime tiredness are common signs. 😴")]),
  "rs3": dict(
-    day=dt.date(2026, 12, 21),
+    day=dt.date(2026, 12, 21), intro=0,
     title="What Stops Food From Going Down the Wrong Pipe?",
     key="Epiglottis anatomy and function • What the epiglottis does when you swallow • Epiglottitis warning signs",
     about=("Respiratory system, part 3: the epiglottis, anatomy first, then physiology. Anatomy: where it sits (behind the base of the tongue, at the top of the larynx), "
@@ -166,7 +166,7 @@ CFG = {
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
-INTRO = 3.6
+INTRO = c.get("intro", 3.6)
 start, t = {}, INTRO
 for s in SCR:
     start[s["id"]] = t

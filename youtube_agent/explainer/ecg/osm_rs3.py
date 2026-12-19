@@ -514,7 +514,7 @@ if __name__ == "__main__":
             make_short(int(a[1]))
     else:
         bd, sc = build()
-        f = NU.render_board(bd, sc, EID, intro=True)
+        f = NU.render_board(bd, sc, EID, intro=False)  # no logo intro: hook in the first second (CLAUDE.md)
         import captions
-        captions.burn(f, OUT / f"final_{EID}.mp4", EP)
+        captions.burn(f, OUT / f"final_{EID}.mp4", EP, intro=0)
         print("done ->", OUT / f"final_{EID}.mp4")
