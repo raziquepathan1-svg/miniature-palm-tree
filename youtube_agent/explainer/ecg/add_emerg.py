@@ -123,6 +123,26 @@ CFG = {
     hashtags="#nose #respiratorysystem #anatomy #physiology #medicalstudent #nursing",
     shorts=[("Why Do Most Nosebleeds Start at the Front?", "Most nosebleeds start at the very front of your nose. Branches from several arteries meet in a dense network right there, close to the surface. 🩸"),
             ("Where Does Your Nose Mucus Go?", "You swallow the mucus from your nose all day and never notice. Tiny cilia sweep it to your throat, and stomach acid destroys most of the trapped germs. 👃")]),
+ "rs2": dict(
+    day=dt.date(2026, 12, 20),
+    title="How Does Your Throat Keep Food Out of Your Lungs?",
+    key="Pharynx anatomy and function • Nasopharynx, oropharynx and laryngopharynx • How swallowing protects your airway",
+    about=("Respiratory system, part 2: the pharynx (throat), anatomy first, then physiology. Anatomy: where the pharynx sits, its length (about 5 inches / 13 cm), "
+           "its three parts: the nasopharynx with the adenoid (pharyngeal tonsil), the auditory (eustachian) tube openings and the soft palate and uvula; the oropharynx "
+           "with the palatine and lingual tonsils; the laryngopharynx where the larynx and esophagus split, with the epiglottis between them. The muscles: superior, middle "
+           "and inferior constrictors and the stylopharyngeus, palatopharyngeus and salpingopharyngeus. The lining (ciliated above, stratified squamous below) and the ring "
+           "of tonsils. Physiology: breathing, ear pressure (why ears pop), and the swallowing reflex: soft palate seals the nose, larynx lifts, epiglottis folds down, "
+           "constrictors squeeze food into the esophagus. Problems: sore throat and strep throat, obstructive sleep apnea, and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "Air and food share one tube"), ("tube", "Anatomy: the three parts"), ("constrict", "Muscles, lining + tonsils"),
+              ("breathing", "Physiology: breathing + swallowing"), ("sore", "Sore throat + sleep apnea"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: the epiglottis, the guard at the crossroads.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (22.1 Organs and Structures of the Respiratory System; 23.3 The Mouth, Pharynx, and Esophagus), Cleveland Clinic (pharynx), CDC (strep throat; sore throat), Mayo Clinic (sore throat; obstructive sleep apnea), MedlinePlus (eustachian tube; choking).",
+    hashtags="#pharynx #respiratorysystem #anatomy #physiology #medicalstudent #nursing",
+    shorts=[("Why Doesn't Food Go Into Your Lungs?", "Air and food share one tube in your throat. So why doesn't food fall into your lungs? A leaf of cartilage called the epiglottis folds down every time you swallow. 🫁"),
+            ("Why Do Some People Stop Breathing in Sleep?", "In obstructive sleep apnea, relaxed throat muscles let the airway narrow or close during sleep, again and again. Loud snoring and daytime tiredness are common signs. 😴")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
