@@ -3804,5 +3804,68 @@
       "HealthEducation"
     ],
     "done": true
+  },
+  {
+    "youtube_id": "grndTsgg0JQ",
+    "title": "Burns First Aid: Stop Using Ice (Do This Instead)",
+    "description_top": "Burns first aid: stop using ice and do this instead. What you do in the first few minutes after a burn makes a big difference.\nHow to treat a burn, first, second and third-degree burns, why cool running water for about 20 minutes works, the myths about ice, butter and popping blisters, when to call 911, and chemical and electrical burns, based on Mayo Clinic, CDC and AAD guidance.",
+    "pin_question": "What is the worst kitchen burn you have had, and what did you do first? Share below.",
+    "packages": [
+      {
+        "title": "Burns First Aid: Stop Using Ice (Do This Instead)",
+        "thumbnail_text": "20 MINUTES",
+        "thumbnail_highlight": "20"
+      },
+      {
+        "title": "How to Treat a Burn at Home: First Aid Steps",
+        "thumbnail_text": "COOL WATER",
+        "thumbnail_highlight": "COOL"
+      },
+      {
+        "title": "Should You Put Butter on a Burn?",
+        "thumbnail_text": "NEVER DO THIS",
+        "thumbnail_highlight": "NEVER"
+      },
+      {
+        "title": "Burn Blister: Should You Pop It?",
+        "thumbnail_text": "LEAVE IT",
+        "thumbnail_highlight": "LEAVE"
+      },
+      {
+        "title": "When Is a Burn an Emergency? Call 911 Signs",
+        "thumbnail_text": "WHITE SKIN?",
+        "thumbnail_highlight": "WHITE"
+      }
+    ],
+    "chosen": {
+      "title": "Burns First Aid: Stop Using Ice (Do This Instead)",
+      "thumbnail_text": "20 MINUTES",
+      "thumbnail_highlight": "20"
+    },
+    "tags": [
+      "burn first aid",
+      "how to treat a burn",
+      "burns",
+      "second degree burn",
+      "scald",
+      "burn blister",
+      "chemical burn",
+      "sunburn relief",
+      "kitchen safety",
+      "first aid",
+      "health education",
+      "burn blister treatment",
+      "cool a burn with water",
+      "is butter good for burns",
+      "when to call 911 for a burn"
+    ],
+    "social_keywords": "burn first aid · how to treat a burn · stop using ice · blister · when to call 911",
+    "social_hashtags": [
+      "FirstAid",
+      "Burns",
+      "HomeSafety",
+      "HealthTips",
+      "HealthEducation"
+    ]
   }
 ]
