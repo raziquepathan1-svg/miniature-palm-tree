@@ -96,3 +96,5 @@
 | 2026-12-19 | t1t75LSBh8w | Why Do Most Nosebleeds Start at the Front? | Y-1k7BmNv3w | What Does Your Nose Really Do to Every Breath? |
 | 2026-12-20 | IjdsMBezUEA | Why Doesn't Food Go Into Your Lungs? | eGJBBdKElDA | How Does Your Throat Keep Food Out of Your Lungs? |
 | 2026-12-20 | NS6WTHWN92o | Why Do Some People Stop Breathing in Sleep? | eGJBBdKElDA | How Does Your Throat Keep Food Out of Your Lungs? |
+| 2026-12-21 | EtFvM8n2OfI | Why Do You Cough When Food Goes the Wrong Way? | 5yQDJ_BIlAg | What Stops Food From Going Down the Wrong Pipe? |
+| 2026-12-21 | GywMkM44i5U | Why Would Someone Lean Forward to Breathe? | 5yQDJ_BIlAg | What Stops Food From Going Down the Wrong Pipe? |
