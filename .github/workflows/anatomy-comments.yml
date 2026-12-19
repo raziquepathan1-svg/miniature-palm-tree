@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "comment | inbox | reply | stats"
+        description: "comment | inbox | reply | stats | retitle"
         default: comment
 
 permissions:
@@ -29,6 +29,8 @@ jobs:
           sparse-checkout: |
             youtube_agent
             explainer_queue/queue.json
+            explainer_queue/retitle_jobs.json
+            explainer_queue/retitle_done.json
             explainer_queue/comments_posted.json
             explainer_queue/comment_inbox.json
             explainer_queue/reply_jobs.json
@@ -52,7 +54,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          for f in explainer_queue/comments_posted.json explainer_queue/comment_inbox.json explainer_queue/reply_jobs.json explainer_queue/comments_replied.json; do [ -f "$f" ] && git add -f "$f"; done
+          for f in explainer_queue/comments_posted.json explainer_queue/comment_inbox.json explainer_queue/reply_jobs.json explainer_queue/comments_replied.json explainer_queue/retitle_done.json; do [ -f "$f" ] && git add -f "$f"; done
           git diff --cached --quiet && exit 0
           git commit -q -m "Record Anatomy Unfolded comments [skip ci]"
           for i in 1 2 3 4; do git push -q && break || { sleep $((2**i)); git pull -q --rebase; }; done

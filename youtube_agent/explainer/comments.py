@@ -180,10 +180,37 @@ def stats():
         print("ANALYTICS NOT AVAILABLE on this login:", str(e)[:200])
 
 
+def retitle():
+    """Owner (19 Dec 2026): rename weak titles from explainer_queue/retitle_jobs.json {youtube_id: new title}.
+    Old titles are saved in retitle_done.json so any change can be undone; description, tags and category are kept."""
+    jobs_f, done_f = QDIR / "retitle_jobs.json", QDIR / "retitle_done.json"
+    jobs = json.loads(jobs_f.read_text()) if jobs_f.exists() else {}
+    done = json.loads(done_f.read_text()) if done_f.exists() else {}
+    yt = build("youtube", "v3", credentials=_credentials(), cache_discovery=False)
+    for vid, title in jobs.items():
+        if done.get(vid, {}).get("new") == title:
+            continue
+        items = yt.videos().list(part="snippet", id=vid).execute().get("items", [])
+        if not items:
+            print("not found", vid); continue
+        sn = items[0]["snippet"]
+        old = sn["title"]
+        body = {"id": vid, "snippet": {"title": title, "description": sn.get("description", ""), "categoryId": sn["categoryId"],
+                                       "tags": sn.get("tags", []), "defaultLanguage": sn.get("defaultLanguage", "en")}}
+        if not sn.get("defaultLanguage"):
+            body["snippet"].pop("defaultLanguage")
+        yt.videos().update(part="snippet", body=body).execute()
+        done[vid] = {"old": done.get(vid, {}).get("old", old), "new": title}
+        print(f"{vid}: {old}  ->  {title}")
+        done_f.write_text(json.dumps(done, indent=1, ensure_ascii=False))
+
+
 if __name__ == "__main__":
     mode = sys.argv[1]
     if mode == "scopes":
         scopes()
+    elif mode == "retitle":
+        retitle()
     elif mode == "stats":
         stats()
     elif mode == "comment":
