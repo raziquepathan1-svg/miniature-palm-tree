@@ -1,20 +1,74 @@
 [
- {"id":"hook","text":"Every time you swallow, a tiny flap in your throat has less than a second to make the right move. If it fails, food heads straight for your lungs. It is smaller than your thumb, and you have never felt it. Today we zoom into one part only. The epiglottis. First how it is built, then exactly how it works."},
- {"id":"map","text":"Here is where it sits. Behind the base of your tongue, at the top of the voice box, there is a small leaf of cartilage. That is the epiglottis. It stands at the crossroads, where the airway goes forward and the food pipe goes back. Let's zoom in."},
- {"id":"close","text":"Up close, you can see its position. The tongue is in front of it. The opening of the larynx, the airway, is right below it. And the esophagus, the food pipe, is just behind. Most of the time it stands upright, like an open door, so air can pass."},
- {"id":"shape","text":"Now the epiglottis on its own. It is shaped like a leaf. A wide, rounded upper edge that moves freely, and a narrow stalk at the bottom. The front surface faces the tongue. The back surface faces the airway. And it is covered by a moist mucous membrane."},
- {"id":"attach","text":"So what holds it in place? Its stalk is attached to the inside of the thyroid cartilage. That is the shield shaped cartilage of your voice box, the one that forms the Adam's apple. Below it is the ring shaped cricoid cartilage. And above the larynx floats the hyoid bone, held by muscles and ligaments."},
- {"id":"cartilage","text":"Let's zoom into what it is made of. Elastic cartilage. Cartilage cells sit in tiny pockets, surrounded by a dense web of elastic fibers. The same kind of cartilage shapes the outer part of your ear. These fibers are the secret of the epiglottis."},
- {"id":"bend","text":"Because elastic cartilage can bend, and then spring back to its shape. Watch. The epiglottis tips backward and down, and when the swallow is over, it rises again. Thousands of times a day, for your whole life, without wearing out."},
- {"id":"vallecula","text":"Now look down from above. Between the base of the tongue and the epiglottis are two small pockets, called the valleculae. They can catch a little food or saliva before you swallow. Behind the epiglottis is the opening of the larynx, and deep inside you can see the vocal cords."},
- {"id":"entrance","text":"From each side of the epiglottis, a fold of tissue runs backward to two small cartilages at the back. These are the aryepiglottic folds. Together with the epiglottis, they form a ring around the entrance of the airway. And in the middle is the glottis, the gap between the vocal cords."},
- {"id":"lining","text":"One more zoom, into the lining. On the front surface, where food rubs past, the cells are flat and stacked in layers, like tough tiles. Lower on the back surface, facing the airway, the lining has tall cells with tiny hairs called cilia, and mucus to trap dust. That was the anatomy. Now, the physiology."},
- {"id":"breathing","text":"Job one, letting air in. When you breathe, the epiglottis stands upright. Air from the nose flows down the throat, past the epiglottis, into the larynx and the trachea. The door stays open about twenty thousand times a day, every time you take a breath."},
- {"id":"swallow","text":"Job two, protecting the airway when you swallow. Your tongue pushes a ball of food back into the throat. That starts a reflex. The larynx lifts up and forward, under the base of the tongue. You can feel it, put your fingers on your throat and swallow."},
- {"id":"swallow2","text":"As the larynx lifts, the epiglottis swings down and covers the opening of the airway, like a lid. The vocal cords also close underneath it, and breathing pauses. The food slides over the top of the epiglottis into the esophagus. Then the lid opens again, and you breathe."},
- {"id":"cough","text":"But what if a crumb slips past? The lining of the larynx is very sensitive. The moment something touches it, the cough reflex fires. You take in air, the vocal cords close, pressure builds, and then a strong burst of air blasts the crumb back out. That is why food going down the wrong way makes you cough so hard."},
- {"id":"epiglottitis","text":"So what goes wrong? The most serious problem is epiglottitis. The epiglottis becomes infected and swells, and it can quickly block the airway. In the past it mostly struck young children, caused by a bacterium called Hib. Since the Hib vaccine, it is rare in children, and now it is seen more often in adults."},
- {"id":"tripod","text":"Signs come on fast. A severe sore throat, fever, pain when swallowing, and drooling. A muffled voice, and a high pitched sound when breathing in. People often sit up and lean forward, like this, because it is easier to breathe. Epiglottitis is a medical emergency."},
- {"id":"warning","text":"When should you call your doctor? If you often cough or choke while eating or drinking, if food feels stuck, or if swallowing is painful for more than a few days. And when is it an emergency? Drooling with trouble swallowing, a muffled voice or noisy breathing, or someone who is choking and cannot speak, cough or breathe. Call your local emergency number right away."},
- {"id":"recap","text":"So, the epiglottis. A leaf of elastic cartilage, attached to the thyroid cartilage, standing guard over the airway. It stays open for breathing, and folds down like a lid when you swallow. And if it ever fails, your cough is the backup. Next, we zoom into what sits right below it. The larynx, your voice box."}
+ {
+  "id": "hook",
+  "text": "Every time you swallow, a tiny flap in your throat has less than a second to make the right move. If it fails, food heads straight for your lungs. Meet the epiglottis. First, how this little leaf is built, and what it is made of. Then, the lid it closes every single time you swallow. The cough that rescues you when it fails. And the one warning sign that means call for help, right away."
+ },
+ {
+  "id": "map",
+  "text": "Here is where it sits. Behind the base of your tongue, at the top of the voice box, there is a small leaf of cartilage. That is the epiglottis. It stands at the crossroads, where the airway goes forward and the food pipe goes back. Let's zoom in."
+ },
+ {
+  "id": "close",
+  "text": "Up close, you can see its position. The tongue is in front of it. The opening of the larynx, the airway, is right below it. And the esophagus, the food pipe, is just behind. Most of the time it stands upright, like an open door, so air can pass."
+ },
+ {
+  "id": "shape",
+  "text": "Now the epiglottis on its own. It is shaped like a leaf. A wide, rounded upper edge that moves freely, and a narrow stalk at the bottom. The front surface faces the tongue. The back surface faces the airway. And it is covered by a moist mucous membrane."
+ },
+ {
+  "id": "attach",
+  "text": "So what holds it in place? Its stalk is attached to the inside of the thyroid cartilage. That is the shield shaped cartilage of your voice box, the one that forms the Adam's apple. Below it is the ring shaped cricoid cartilage. And above the larynx floats the hyoid bone, held by muscles and ligaments."
+ },
+ {
+  "id": "cartilage",
+  "text": "Let's zoom into what it is made of. Elastic cartilage. Cartilage cells sit in tiny pockets, surrounded by a dense web of elastic fibers. The same kind of cartilage shapes the outer part of your ear. These fibers are the secret of the epiglottis."
+ },
+ {
+  "id": "bend",
+  "text": "Because elastic cartilage can bend, and then spring back to its shape. Watch. The epiglottis tips backward and down, and when the swallow is over, it rises again. Thousands of times a day, for your whole life, without wearing out."
+ },
+ {
+  "id": "vallecula",
+  "text": "Now look down from above. Between the base of the tongue and the epiglottis are two small pockets, called the valleculae. They can catch a little food or saliva before you swallow. Behind the epiglottis is the opening of the larynx, and deep inside you can see the vocal cords."
+ },
+ {
+  "id": "entrance",
+  "text": "From each side of the epiglottis, a fold of tissue runs backward to two small cartilages at the back. These are the aryepiglottic folds. Together with the epiglottis, they form a ring around the entrance of the airway. And in the middle is the glottis, the gap between the vocal cords."
+ },
+ {
+  "id": "lining",
+  "text": "One more zoom, into the lining. On the front surface, where food rubs past, the cells are flat and stacked in layers, like tough tiles. Lower on the back surface, facing the airway, the lining has tall cells with tiny hairs called cilia, and mucus to trap dust. That was the anatomy. Now, the physiology."
+ },
+ {
+  "id": "breathing",
+  "text": "Job one, letting air in. When you breathe, the epiglottis stands upright. Air from the nose flows down the throat, past the epiglottis, into the larynx and the trachea. The door stays open about twenty thousand times a day, every time you take a breath."
+ },
+ {
+  "id": "swallow",
+  "text": "Job two, protecting the airway when you swallow. Your tongue pushes a ball of food back into the throat. That starts a reflex. The larynx lifts up and forward, under the base of the tongue. You can feel it, put your fingers on your throat and swallow."
+ },
+ {
+  "id": "swallow2",
+  "text": "As the larynx lifts, the epiglottis swings down and covers the opening of the airway, like a lid. The vocal cords also close underneath it, and breathing pauses. The food slides over the top of the epiglottis into the esophagus. Then the lid opens again, and you breathe."
+ },
+ {
+  "id": "cough",
+  "text": "But what if a crumb slips past? The lining of the larynx is very sensitive. The moment something touches it, the cough reflex fires. You take in air, the vocal cords close, pressure builds, and then a strong burst of air blasts the crumb back out. That is why food going down the wrong way makes you cough so hard."
+ },
+ {
+  "id": "epiglottitis",
+  "text": "So what goes wrong? The most serious problem is epiglottitis. The epiglottis becomes infected and swells, and it can quickly block the airway. In the past it mostly struck young children, caused by a bacterium called Hib. Since the Hib vaccine, it is rare in children, and now it is seen more often in adults."
+ },
+ {
+  "id": "tripod",
+  "text": "Signs come on fast. A severe sore throat, fever, pain when swallowing, and drooling. A muffled voice, and a high pitched sound when breathing in. People often sit up and lean forward, like this, because it is easier to breathe. Epiglottitis is a medical emergency."
+ },
+ {
+  "id": "warning",
+  "text": "When should you call your doctor? If you often cough or choke while eating or drinking, if food feels stuck, or if swallowing is painful for more than a few days. And when is it an emergency? Drooling with trouble swallowing, a muffled voice or noisy breathing, or someone who is choking and cannot speak, cough or breathe. Call your local emergency number right away."
+ },
+ {
+  "id": "recap",
+  "text": "So, the epiglottis. A leaf of elastic cartilage, attached to the thyroid cartilage, standing guard over the airway. It stays open for breathing, and folds down like a lid when you swallow. And if it ever fails, your cough is the backup. Next, we zoom into what sits right below it. The larynx, your voice box."
+ }
 ]

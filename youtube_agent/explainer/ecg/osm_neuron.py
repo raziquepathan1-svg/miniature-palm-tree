@@ -417,7 +417,32 @@ def build_short(n):
     return bd, sc
 
 
-def render_board(bd, sc, name, intro=False):
+STING = 2.0   # owner (19 Dec 2026): COLD OPEN - hook + preview first, then a 2 s logo, then the lesson
+
+
+def sting_frames(last):
+    """2 s logo sting after the hook: soft crossfade from the last hook frame, logo reveal, fade to the board."""
+    import render_ecg as RE
+    n = int(round(STING * 30))
+    for f in range(n):
+        fr = RE.intro_frame(RE.INTRO_DUR - STING + f / 30)
+        a = min(1.0, f / 9)
+        yield Image.blend(last, fr, a) if a < 1 else fr
+
+
+def sting_audio(path):
+    import render_ecg as RE
+    import wave as W_
+    tmp = Path(str(path) + ".full.wav")
+    RE.intro_audio(tmp)
+    with W_.open(str(tmp)) as w:
+        sr = w.getframerate(); raw = w.readframes(w.getnframes())
+    keep = int(STING * sr) * 2
+    with W_.open(str(path), "wb") as w:
+        w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(raw[-keep:])
+
+
+def render_board(bd, sc, name, intro=False, sting_after=None):
     import render_ecg as RE
     vid = OUT / f"{name}_video_only.mp4"
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", "1920x1080", "-r", "30", "-i", "-",
@@ -425,8 +450,13 @@ def render_board(bd, sc, name, intro=False):
     if intro:
         for f in range(int(round(RE.INTRO_DUR * 30))):
             ff.stdin.write(RE.intro_frame(f / 30).tobytes())
+    cut = int(round((sc[sting_after].start + sc[sting_after].dur) * 30)) if sting_after else -1
     for f in range(int(bd.total * 30)):
-        ff.stdin.write(OF.credit(bd.frame(f / 30)).tobytes())
+        if f == cut:
+            for fr in sting_frames(last):
+                ff.stdin.write(fr.tobytes())
+        last = OF.credit(bd.frame(f / 30))
+        ff.stdin.write(last.tobytes())
     ff.stdin.close()
     ff.wait()
     lst = OUT / f"{name}_audio.txt"
@@ -436,6 +466,9 @@ def render_board(bd, sc, name, intro=False):
             fh.write(f"file '{OUT / 'chime_intro.wav'}'\n")
         for s in sc.values():
             fh.write(f"file '{s.audio}'\n")
+            if s.id == sting_after:
+                sting_audio(OUT / "sting.wav")
+                fh.write(f"file '{OUT / 'sting.wav'}'\n")
     wav = OUT / f"{name}.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "pcm_s16le", str(wav)], check=True)
     final = OUT / f"{name}_board.mp4"

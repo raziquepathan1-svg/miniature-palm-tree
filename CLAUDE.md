@@ -14,7 +14,7 @@
 - Don't explore the repo to get oriented; use this file
 - Short answers; show only changed lines
 ## Content rules
-- Hook in first 3s, no logo/intro; pattern interrupt every 10-15s; curiosity loop
+- Hook in first 3s, never a logo before it; Anatomy: cold open (hook + preview, then 2 s logo); pattern interrupt every 10-15s; curiosity loop
 - Titles: problem first + info gap; thumbnail text 2-4 words, never repeats title
 - Shorts end on a cliffhanger and link to the long video
 - Packaging: 3 titles, thumbnail concept, 150-word SEO description with chapters, 15 tags

@@ -36,7 +36,7 @@ At the end of every video plan, automatically generate:
 # OWNER DECISION 1 Nov 2026 (overrides the Sound Design section above)
 The owner listened to the sample with synthesized SFX + music and said "the sound is not good, remove sound".
 => Videos are NARRATION ONLY: no pops, scratches, whooshes, heartbeat/flow/hum effects or background music.
-Logo intro: KEEP the 3.6 s logo intro with one smooth soft swell (no bell) (owner override, 2 Nov 2026, see anatomy-unfolded-recommendation). Still write [SOUND DESIGN] as "Narration only" in plans unless the owner asks again.
+OWNER DECISION (19 Dec 2026, replaces the 2 Nov logo-first rule): COLD OPEN on every long video - the hook + a quick preview of the best moments (fast zoom-through cuts, each line a tease, never an agenda list) FIRST, then the 2 s logo sting with the soft swell (osm_neuron.render_board(sting_after="hook"), captions gap, add_emerg intro=0 + sting), then the lesson. Never a logo before the hook. No greetings. Shorts show the whole uncropped board.
 Loudness: normalize the final mix (ffmpeg loudnorm I=-16, TP=-1.5).
 
 # Implementation notes (keep consistent with the other anatomy-unfolded skills)

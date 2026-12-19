@@ -144,7 +144,7 @@ CFG = {
     shorts=[("Why Doesn't Food Go Into Your Lungs?", "Air and food share one tube in your throat. So why doesn't food fall into your lungs? A leaf of cartilage called the epiglottis folds down every time you swallow. 🫁"),
             ("Why Do Some People Stop Breathing in Sleep?", "In obstructive sleep apnea, relaxed throat muscles let the airway narrow or close during sleep, again and again. Loud snoring and daytime tiredness are common signs. 😴")]),
  "rs3": dict(
-    day=dt.date(2026, 12, 21), intro=0,
+    day=dt.date(2026, 12, 21), intro=0, sting=("hook", 2.0),
     title="What Stops Food From Going Down the Wrong Pipe?",
     key="Epiglottis anatomy and function • What the epiglottis does when you swallow • Epiglottitis warning signs",
     about=("Respiratory system, part 3: the epiglottis, anatomy first, then physiology. Anatomy: where it sits (behind the base of the tongue, at the top of the larynx), "
@@ -172,6 +172,8 @@ for s in SCR:
     start[s["id"]] = t
     with wave.open(str(HERE.parent / EID / "audio" / f"{s['id']}.wav")) as w:
         t += w.getnframes() / w.getframerate()
+    if c.get("sting") and s["id"] == c["sting"][0]:
+        t += c["sting"][1]          # cold-open logo after the hook
 stamp = lambda x: f"{int(x) // 60}:{int(x) % 60:02d}"
 chap = "\n".join(f"{stamp(0 if n == 0 else start[i])} {name}" for n, (i, name) in enumerate(c["chapters"]))
 FOOT = f"""{c.get('system', 'Cardiovascular system on The Anatomy Unfolded: anatomy → physiology → diseases → emergencies.')}

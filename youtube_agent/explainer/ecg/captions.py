@@ -38,7 +38,7 @@ def _ts(t):
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-def build_ass(ep_dir, intro=3.6, W=1920, H=1080, size=58, margin=70):
+def build_ass(ep_dir, intro=3.6, W=1920, H=1080, size=58, margin=70, gap=None):
     ep = Path(ep_dir); scr = json.load(open(ep / "script.json"))
     head = f"""[Script Info]
 ScriptType: v4.00+
@@ -72,12 +72,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     txt = " ".join(("{\\c&H46D2FF&}" + x + "{\\c&HFFFFFF&}") if k == j else x for k, x in enumerate(grp))
                     ev.append(f"Dialogue: 0,{_ts(t0 + st)},{_ts(t0 + en)},C,,0,0,0,,{txt}")
         t0 += dur
+        if gap and s["id"] == gap[0]:
+            t0 += gap[1]          # cold-open logo sting after this scene
     return head + "\n".join(ev) + "\n"
 
 
-def burn(video_in, video_out, ep_dir, intro=3.6):
+def burn(video_in, video_out, ep_dir, intro=3.6, gap=None):
     ass = Path(video_out).with_suffix(".ass")
-    ass.write_text(build_ass(ep_dir, intro))
+    ass.write_text(build_ass(ep_dir, intro, gap=gap))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(video_in), "-vf", f"ass={ass}",
                     "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "copy", "-movflags", "+faststart", str(video_out)], check=True)
     import qc                                    # never deliver a video with a flash/glitch (owner, 3 Dec 2026)

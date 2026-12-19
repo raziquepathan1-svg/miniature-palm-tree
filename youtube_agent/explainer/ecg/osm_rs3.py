@@ -176,21 +176,30 @@ def build(check=True):
     FOOD = (220, 150, 70)
     LEAF = (70, 150, 90)
 
-    # ================= HOOK  (p16)
+    # ================= HOOK + PREVIEW  (cold open, owner 19 Dec 2026: hook, quick preview, THEN the 2 s logo)
     s = sc["hook"]; p = mk(16)
     new(16, 0.0, 0.4)
     g.say("< 1 SECOND", LX, 170, 48, WARN, s.t("second") - 0.2)
     g.say("one wrong move -> LUNGS", LX, 250, 34, MAROON, s.t("lungs") - 0.2)
-    flow([p(x, y) for x, y in ((150, 220), (300, 200), (450, 230), (510, 320), (490, 450), (470, 600))], 0.4, s.start + s.dur - 1.5)
-    mag(16, (500, 390), p(500, 390), s.t("thumb"), LEAF, half=90)
-    g.say("TODAY: THE EPIGLOTTIS", LX, 600, 40, PURPLE, s.t("epiglottis") - 0.2)
-    g.say("1  how it is BUILT", LX, 700, 34, BLUE_T, s.t("built") - 0.2)
-    g.say("2  how it WORKS", LX, 770, 34, GREEN_T, s.t("works") - 0.2)
-    close(s, p(480, 440))
+    flow([p(x, y) for x, y in ((150, 220), (300, 200), (450, 230), (510, 320), (490, 450), (470, 600))], 0.4, s.t("meet"))
+    mag(16, (500, 390), p(500, 390), s.t("fails"), LEAF, half=90, hold=1.6)
+    g.say("THE EPIGLOTTIS", LX, 400, 44, PURPLE, s.t("epiglottis") - 0.2)
+    # preview: fast zoom-through cuts to the best moments of this video
+    for n, cue, nxt, label, col in ((4, "first", mk(4)(580, 410), "1  how it is BUILT", BLUE_T),
+                                    (12, "then", mk(12)(520, 430), "2  the LID it closes", GREEN_T),
+                                    (13, "cough", mk(13)(560, 220), "3  the COUGH rescue", AIR),
+                                    (15, "warning", mk(15)(530, 130), "4  the WARNING sign", WARN)):
+        new(n, s.t(cue) - 0.4)
+        g.say(label, LX, 200, 40, col, s.t(cue) + 0.3)
+        g.last_part = nxt
+    drift(s)
+    g.clear(s.start + s.dur - 0.7)                      # clean frame before the logo
 
     # ================= MAP  (p01)
     s = sc["map"]; p = mk(1)
+    g.auto_zoom, _az = False, g.auto_zoom
     new(1, s.start)
+    g.auto_zoom = _az
     part("behind the TONGUE", p(470, 455), 220, s.t("behind"), MAROON, 30, z=2.1, hold=1.2)
     mag(1, (475, 470), p(475, 470), s.t("epiglottis"), LEAF, half=80, hold=1.8)
     g.say("THE EPIGLOTTIS", LX, 330, 40, GREEN_T, s.t("epiglottis") + 1.0)
@@ -514,7 +523,7 @@ if __name__ == "__main__":
             make_short(int(a[1]))
     else:
         bd, sc = build()
-        f = NU.render_board(bd, sc, EID, intro=False)  # no logo intro: hook in the first second (CLAUDE.md)
+        f = NU.render_board(bd, sc, EID, sting_after="hook")  # cold open: hook + preview, then the 2 s logo
         import captions
-        captions.burn(f, OUT / f"final_{EID}.mp4", EP, intro=0)
+        captions.burn(f, OUT / f"final_{EID}.mp4", EP, intro=0, gap=("hook", NU.STING))
         print("done ->", OUT / f"final_{EID}.mp4")
