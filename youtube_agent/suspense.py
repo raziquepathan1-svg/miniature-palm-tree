@@ -50,8 +50,8 @@ def apply(plan, story: dict | None = None) -> None:
         warns = [i for i in middle if scenes[i].layout == "warning"]
 
         # 2. the hand-written story first (the case is set up before the open loop is promised)
-        if story.get("open"):
-            _add(scenes[0], story["open"].strip())
+        if story.get("open"):  # Dec 19 (retention data: half the viewers left in the first 30 s): after the first page
+            _add(scenes[1], story["open"].strip())
         if story.get("twist") and len(scenes) >= 6:  # on the page it talks about, else the middle page
             tw = _words(story["twist"])
             best = max(middle, key=lambda i: (len(tw & _words(f"{scenes[i].heading} {scenes[i].narration}")),
@@ -72,7 +72,7 @@ def apply(plan, story: dict | None = None) -> None:
                         "True or false? Stay with me to find out.")
             else:
                 loop = "And stay with me: later I'll show you the signs that mean you need help fast."
-            _add(scenes[0], loop)
+            _add(scenes[1], loop)
             if scenes[saved].layout == "myth_fact":
                 _add(scenes[saved], "Now, the one I promised at the start.", before=True)
 

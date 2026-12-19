@@ -643,7 +643,9 @@ def upload_second_short(plan, video_id: str, video_cfg: dict, config: dict, chan
     end_scene = Scene(layout="title", heading=end_head, points=[end_point], footage_query=scene.footage_query,
                       narration=teaser)
     print(f"    Making Short {slot}: {title}")
-    raw = visuals.build_video(SimpleNamespace(scenes=visuals.split_for_shorts([hook_scene, body, end_scene],
+    # Dec 19 (68 percent swiped away): a myth page starts straight on "Myth: ... Fact: ...", no title card first
+    lead = [] if scene.layout == "myth_fact" else [hook_scene]
+    raw = visuals.build_video(SimpleNamespace(scenes=visuals.split_for_shorts(lead + [body, end_scene],
                                                                               plan.topic),
                                               short_scenes=[], topic=plan.topic),
                               _shorts_cfg(video_cfg), config.get("voice", {}), channel_name,
@@ -669,7 +671,7 @@ def upload_second_short(plan, video_id: str, video_cfg: dict, config: dict, chan
         social_dir = workdir / "social"
         if slot == 2 and social_dir.is_dir():
             reel_body = scene.model_copy(update={"narration": f"{narration} {growth.REEL_FOLLOW}"})
-            reel = visuals.build_video(SimpleNamespace(scenes=visuals.split_for_shorts([hook_scene, reel_body],
+            reel = visuals.build_video(SimpleNamespace(scenes=visuals.split_for_shorts(lead + [reel_body],
                                                                                        plan.topic),
                                                        short_scenes=[], topic=plan.topic),
                                        _reel_cfg(_shorts_cfg(video_cfg)), config.get("voice", {}),
