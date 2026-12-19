@@ -138,10 +138,54 @@ def scopes():
     print("COMMENTS ALLOWED" if ok else "COMMENTS NOT ALLOWED: the token lacks youtube.force-ssl (make a new one with all 3 scopes)")
 
 
+def stats():
+    """Read-only: subscribers, total views and every upload's views/likes/comments, plus Analytics if the login allows it."""
+    import re
+    yt = build("youtube", "v3", credentials=_credentials(), cache_discovery=False)
+    ch = yt.channels().list(part="statistics,contentDetails,snippet", mine=True).execute()["items"][0]
+    st = ch["statistics"]
+    print(f"CHANNEL {ch['snippet']['title']}: {st.get('subscriberCount')} subscribers, {st.get('viewCount')} views, {st.get('videoCount')} videos")
+    up, ids, tok = ch["contentDetails"]["relatedPlaylists"]["uploads"], [], None
+    while True:
+        r = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50, pageToken=tok).execute()
+        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    rows = []
+    for k in range(0, len(ids), 50):
+        for v in yt.videos().list(part="snippet,statistics,contentDetails,status", id=",".join(ids[k:k + 50])).execute()["items"]:
+            d = v["contentDetails"]["duration"]
+            sec = sum(int(n or 0) * m for n, m in zip(re.match(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", d).groups(), (3600, 60, 1)))
+            s_ = v["statistics"]
+            rows.append((v["snippet"]["publishedAt"][:10], v["status"]["privacyStatus"], sec, int(s_.get("viewCount", 0)),
+                         int(s_.get("likeCount", 0)), int(s_.get("commentCount", 0)), v["id"], v["snippet"]["title"][:70]))
+    rows.sort()
+    print("date       status   len  views likes comm id          title")
+    for r_ in rows:
+        print(f"{r_[0]} {r_[1][:7]:7} {r_[2]:4} {r_[3]:6} {r_[4]:5} {r_[5]:4} {r_[6]} {r_[7]}")
+    try:
+        ya = build("youtubeAnalytics", "v2", credentials=_credentials(), cache_discovery=False)
+        end, start = dt.date.today().isoformat(), (dt.date.today() - dt.timedelta(days=90)).isoformat()
+        q = lambda **kw: ya.reports().query(ids="channel==MINE", startDate=start, endDate=end, **kw).execute()
+        r = q(metrics="views,estimatedMinutesWatched,averageViewDuration,averageViewPercentage,subscribersGained,subscribersLost")
+        print("ANALYTICS 90d", r["columnHeaders"] and [c["name"] for c in r["columnHeaders"]], r.get("rows"))
+        r = q(metrics="views,averageViewPercentage,subscribersGained", dimensions="video", sort="-views", maxResults=30)
+        print("TOP VIDEOS (video, views, avg%, subs):"); [print("  ", x) for x in r.get("rows", [])]
+        r = q(metrics="views", dimensions="insightTrafficSourceType", sort="-views")
+        print("TRAFFIC SOURCES:", r.get("rows"))
+        r = q(metrics="views", dimensions="country", sort="-views", maxResults=8)
+        print("COUNTRIES:", r.get("rows"))
+    except Exception as e:
+        print("ANALYTICS NOT AVAILABLE on this login:", str(e)[:200])
+
+
 if __name__ == "__main__":
     mode = sys.argv[1]
     if mode == "scopes":
         scopes()
+    elif mode == "stats":
+        stats()
     elif mode == "comment":
         comment()
     else:

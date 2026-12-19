@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "comment | inbox | reply"
+        description: "comment | inbox | reply | stats"
         default: comment
 
 permissions:
