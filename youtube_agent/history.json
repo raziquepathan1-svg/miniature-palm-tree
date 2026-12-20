@@ -3646,8 +3646,7 @@
     "title": "Ebola Outbreak 2026: Latest Update, Cases and Real Risk",
     "style": "Top Questions",
     "script_file": "126-ebola-outbreak-update-dec-2026.yaml",
-    "planned_publish_at": "2026-12-22T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "jLFZSIWE-bk",
     "short_youtube_id": "Vv3PZRDb68w",
     "short2_youtube_id": "Rhg8Dqk5sPw",
@@ -3692,6 +3691,7 @@
       "PublicHealth",
       "HealthNews",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-22T16:00:00Z"
   }
 ]
