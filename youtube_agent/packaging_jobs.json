@@ -3873,5 +3873,68 @@
     "youtube_id": "VhcbgmCIRXE",
     "title": "Medication List: What to Write and Where to Keep It",
     "done": true
+  },
+  {
+    "youtube_id": "jLFZSIWE-bk",
+    "title": "Ebola Outbreak 2026: Latest Update, Cases and Real Risk",
+    "description_top": "Ebola outbreak 2026 update: more than 13,000 confirmed cases, and people are asking if there is a vaccine and how big the risk is. Here is the latest, in plain words.\nWhere the outbreak is now, why no vaccine or treatment is approved yet for Bundibugyo virus, how Ebola really spreads (it is not airborne), the early symptoms, what travelers should do, and why the CDC rates the risk to the United States as low. Based on CDC, WHO and ECDC information.",
+    "pin_question": "Have you been following the Ebola news? What question do you still have about it? Share below.",
+    "packages": [
+      {
+        "title": "Ebola Outbreak 2026: Latest Update, Cases and Real Risk",
+        "thumbnail_text": "NO VACCINE YET",
+        "thumbnail_highlight": "NO"
+      },
+      {
+        "title": "Ebola 2026: Is There a Vaccine Yet?",
+        "thumbnail_text": "13,000+ CASES",
+        "thumbnail_highlight": "13,000+"
+      },
+      {
+        "title": "Is Ebola Airborne? What the CDC Says",
+        "thumbnail_text": "CLOSE CONTACT",
+        "thumbnail_highlight": "CLOSE"
+      },
+      {
+        "title": "Ebola Symptoms and What to Do After Travel",
+        "thumbnail_text": "FEVER? CALL FIRST",
+        "thumbnail_highlight": "CALL"
+      },
+      {
+        "title": "Is Ebola a Risk in the US? CDC Update",
+        "thumbnail_text": "VERY LOW",
+        "thumbnail_highlight": "LOW"
+      }
+    ],
+    "chosen": {
+      "title": "Ebola Outbreak 2026: Latest Update, Cases and Real Risk",
+      "thumbnail_text": "NO VACCINE YET",
+      "thumbnail_highlight": "NO"
+    },
+    "tags": [
+      "ebola outbreak 2026",
+      "ebola 2026",
+      "ebola update",
+      "ebola outbreak",
+      "ebola cases",
+      "ebola vaccine",
+      "bundibugyo virus",
+      "how does ebola spread",
+      "ebola symptoms",
+      "is ebola airborne",
+      "ebola risk united states",
+      "ebola congo",
+      "health news",
+      "health education",
+      "ebola outbreak update"
+    ],
+    "social_keywords": "ebola outbreak 2026 · ebola update · ebola vaccine · is ebola airborne · ebola risk",
+    "social_hashtags": [
+      "Ebola",
+      "Outbreak",
+      "PublicHealth",
+      "HealthNews",
+      "HealthEducation"
+    ]
   }
 ]
