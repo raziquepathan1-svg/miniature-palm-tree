@@ -3706,6 +3706,47 @@
     "youtube_id": "R3CiWwGglrI",
     "short_youtube_id": "AbkOOqypZVs",
     "short2_youtube_id": "5So0Q2c8a20",
-    "preview": "previews/R3CiWwGglrI.mp4"
+    "preview": "previews/R3CiWwGglrI.mp4",
+    "pin_question": "Has anyone in your family had a concussion from sports or a fall? What helped them recover? Share below.",
+    "packages": [
+      {
+        "title": "Concussion Signs: What to Do After a Hit to the Head",
+        "thumbnail_text": "NO BLACKOUT?",
+        "thumbnail_highlight": "BLACKOUT?"
+      },
+      {
+        "title": "Do You Have to Pass Out to Have a Concussion?",
+        "thumbnail_text": "NO BLACKOUT",
+        "thumbnail_highlight": "BLACKOUT"
+      },
+      {
+        "title": "Should You Wake Someone With a Concussion?",
+        "thumbnail_text": "SLEEP IS FINE",
+        "thumbnail_highlight": "FINE"
+      },
+      {
+        "title": "Concussion Danger Signs: When to Go to the ER",
+        "thumbnail_text": "ONE PUPIL BIGGER",
+        "thumbnail_highlight": "PUPIL"
+      },
+      {
+        "title": "Hit Your Head? Signs You Should Not Ignore",
+        "thumbnail_text": "CHECK TODAY",
+        "thumbnail_highlight": "CHECK"
+      }
+    ],
+    "chosen": {
+      "title": "Concussion Signs: What to Do After a Hit to the Head",
+      "thumbnail_text": "NO BLACKOUT?",
+      "thumbnail_highlight": "BLACKOUT?"
+    },
+    "social_keywords": "concussion signs · head injury · concussion in kids · when to go to the ER · return to play",
+    "social_hashtags": [
+      "Concussion",
+      "HeadInjury",
+      "FirstAid",
+      "KidsHealth",
+      "HealthEducation"
+    ]
   }
 ]
