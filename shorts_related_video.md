@@ -98,3 +98,5 @@
 | 2026-12-20 | NS6WTHWN92o | Why Do Some People Stop Breathing in Sleep? | eGJBBdKElDA | How Does Your Throat Keep Food Out of Your Lungs? |
 | 2026-12-21 | EtFvM8n2OfI | Why Do You Cough When Food Goes the Wrong Way? | 5yQDJ_BIlAg | What Stops Food From Going Down the Wrong Pipe? |
 | 2026-12-21 | GywMkM44i5U | Why Would Someone Lean Forward to Breathe? | 5yQDJ_BIlAg | What Stops Food From Going Down the Wrong Pipe? |
+| 2026-12-22 | w5vqJGyUqj8 | Why Does Your Voice Nerve Go Into Your Chest? | Urlrcv1mVNc | How Does Your Throat Make Your Voice? |
+| 2026-12-22 | Xgod4Zzjqqk | Why Does Your Voice Go Hoarse With a Cold? | Urlrcv1mVNc | How Does Your Throat Make Your Voice? |
