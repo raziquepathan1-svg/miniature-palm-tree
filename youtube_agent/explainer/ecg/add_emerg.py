@@ -183,6 +183,26 @@ CFG = {
     hashtags="#larynx #vocalcords #respiratorysystem #anatomy #physiology #medicalstudent",
     shorts=[("Why Does Your Voice Nerve Go Into Your Chest?", "The recurrent laryngeal nerve runs down into the chest, loops under the aorta on the left, then climbs back up to move your vocal cords. Damage can make the voice weak and hoarse. 🫁"),
             ("Why Does Your Voice Go Hoarse With a Cold?", "Laryngitis: the vocal cords swell and turn red, so they cannot vibrate smoothly. It usually gets better in a week or two with rest. Hoarse more than two weeks? See your doctor. Trouble breathing is an emergency. 🚨")]),
+    "rs5": dict(
+    day=dt.date(2026, 12, 23), intro=0, sting=("hook", 2.0),
+    title="Why Doesn't Your Windpipe Ever Collapse?",
+    key="Trachea anatomy and function • How the windpipe cleans the air you breathe • Croup and windpipe warning signs",
+    about=("Respiratory system, part 5: the trachea, your windpipe, anatomy first, then physiology. Anatomy: where it sits (below the larynx, in front of the "
+           "esophagus, down into the chest), its size (about 10-12 cm long and 2 cm wide), the 16-20 C-shaped hyaline cartilage rings and the connective tissue "
+           "between them, the open back closed by the trachealis muscle, the layers of its wall, the ciliated lining with goblet cells, the carina and the two main "
+           "bronchi (the right one wider, shorter and more vertical). Physiology: a clear path for air, trapping dust and germs in mucus, the mucociliary escalator, "
+           "the cough, and how the soft back wall lets the esophagus expand when you swallow. Problems: croup in young children, how smoking damages the cilia, "
+           "inhaled objects in the right bronchus, and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "One tube for every breath"), ("rings", "Anatomy: C-shaped cartilage rings"), ("wall", "Wall, lining, carina + bronchi"),
+              ("airflow", "Physiology: airflow, cleaning + cough"), ("croup", "Croup, smoking + inhaled objects"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: the bronchial tree.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (22.1 Organs and Structures of the Respiratory System: the trachea), Cleveland Clinic (trachea), Mayo Clinic (croup), CDC (health effects of smoking), MedlinePlus (foreign object inhaled; cough).",
+    hashtags="#trachea #windpipe #respiratorysystem #anatomy #physiology #medicalstudent",
+    shorts=[("Why Do Inhaled Peanuts End Up in the Right Lung?", "The windpipe splits into two main bronchi. The right one is wider, shorter and more vertical, so inhaled objects often fall down that side. Coughing, wheezing or trouble breathing need help fast. 🫁"),
+            ("Why Does Croup Make a Barking Cough?", "Croup is usually a virus that swells the airway just below the vocal cords in young children. Noisy breathing at rest, drooling or blue lips mean call your local emergency number. 🚨")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
