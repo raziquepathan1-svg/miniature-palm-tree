@@ -47,8 +47,9 @@ FOUNDATION (first): F1 The cell - parts and their work | F2 Inside the nucleus: 
 Then systems, organ by organ (each organ: location+outside, inside, cells+tissues, physiology, diseases, prevention).
 
 # System plan (order)
-1 Cardiovascular  2 Respiratory  3 Nervous (+ special senses)  4 Digestive  5 Urinary  6 Endocrine  7 Immune/Lymphatic
-8 Musculoskeletal  9 Integumentary (skin)  10 Reproductive.
+1 Cardiovascular  2 Respiratory  3 Musculoskeletal (skeleton first)  4 Nervous (+ special senses)  5 Digestive  6 Urinary
+7 Endocrine  8 Immune/Lymphatic  9 Integumentary (skin)  10 Reproductive.
+(Owner, 21 Dec 2026: "Move skeleton up after respiratory" - skeleton starts right after Respiratory is finished.)
 Cardiovascular series (first):
  Anatomy:    1 Where is the heart? location + outside parts | 2 Inside the heart: 4 chambers + 4 valves | 3 Heart wall + coronary arteries
              4 Blood vessels: arteries, veins, capillaries | 5 Main arteries and veins of the body (aorta and its branches, venae cavae)
