@@ -246,3 +246,9 @@ Fresh start Oct 30. Every Reel: 1.5s teaser, hook text 0–2.4s, slow motion on 
 - #141 ../countries/Morocco-inspired_menswear_fashio…_5437fe0c.mp4
 - #137 ../countries/Man_modeling_Turkish_menswear_ou…_e70c5c6d.mp4
 - #137 Turkey: AI-made captions at top of frame ("Aegean summer", "evening") blurred
+
+## Hero Reels (cinematic, silent, no text)
+## hero01_kashmir_snow — Kashmir snow road + balcony (Dec 21)
+- hero/kashmir_road.mp4 (wide back view → cut to medium side profile, hides AI hood glitch at ~4.5s → close-up)
+- hero/kashmir_balcony.mp4 (wide → medium leaning → close-up smile)
+- tools/cinematic.py: slow motion 0.6-0.8x, virtual push-ins / punch-in crops for angle changes, cool film grade + grain, no audio track
