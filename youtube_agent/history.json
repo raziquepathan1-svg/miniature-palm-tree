@@ -3693,5 +3693,19 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-22T16:00:00Z"
+  },
+  {
+    "date": "2026-12-21T09:46:53",
+    "topic": "Concussion: signs, what to do, and when to go to the ER",
+    "requested_topic": "Concussion: signs, what to do, and when to go to the ER",
+    "title": "Concussion Signs: What to Do After a Hit to the Head",
+    "style": "Warning Signs",
+    "script_file": "095-concussion-signs.yaml",
+    "planned_publish_at": "2026-12-23T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "R3CiWwGglrI",
+    "short_youtube_id": "AbkOOqypZVs",
+    "short2_youtube_id": "5So0Q2c8a20",
+    "preview": "previews/R3CiWwGglrI.mp4"
   }
 ]
