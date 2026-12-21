@@ -2065,7 +2065,8 @@
     "text": "NO BLACKOUT?",
     "highlight": "BLACKOUT?",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/R3CiWwGglrI.jpg"
+    "image": "branding/health-support-studio/thumbs/R3CiWwGglrI.jpg",
+    "done": true
   },
   {
     "youtube_id": "AbkOOqypZVs",
@@ -2074,7 +2075,8 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/R3CiWwGglrI.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   },
   {
     "youtube_id": "5So0Q2c8a20",
@@ -2084,6 +2086,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/clock.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
