@@ -3701,8 +3701,7 @@
     "title": "Concussion Signs: What to Do After a Hit to the Head",
     "style": "Warning Signs",
     "script_file": "095-concussion-signs.yaml",
-    "planned_publish_at": "2026-12-23T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "R3CiWwGglrI",
     "short_youtube_id": "AbkOOqypZVs",
     "short2_youtube_id": "5So0Q2c8a20",
@@ -3747,6 +3746,7 @@
       "FirstAid",
       "KidsHealth",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-23T16:00:00Z"
   }
 ]
