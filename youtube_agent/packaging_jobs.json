@@ -3937,5 +3937,68 @@
       "HealthEducation"
     ],
     "done": true
+  },
+  {
+    "youtube_id": "R3CiWwGglrI",
+    "title": "Concussion Signs: What to Do After a Hit to the Head",
+    "description_top": "Concussion signs: what to do after a hit to the head. A concussion is a brain injury, and you do not have to pass out to have one. Learn the signs in adults and children.\nCommon concussion symptoms, what to do right away, the danger signs that mean go to the ER, whether you should wake someone up, and how to return to school and sports safely, based on CDC and NIH guidance.",
+    "pin_question": "Has anyone in your family had a concussion from sports or a fall? What helped them recover? Share below.",
+    "packages": [
+      {
+        "title": "Concussion Signs: What to Do After a Hit to the Head",
+        "thumbnail_text": "NO BLACKOUT?",
+        "thumbnail_highlight": "BLACKOUT?"
+      },
+      {
+        "title": "Do You Have to Pass Out to Have a Concussion?",
+        "thumbnail_text": "NO BLACKOUT",
+        "thumbnail_highlight": "BLACKOUT"
+      },
+      {
+        "title": "Should You Wake Someone With a Concussion?",
+        "thumbnail_text": "SLEEP IS FINE",
+        "thumbnail_highlight": "FINE"
+      },
+      {
+        "title": "Concussion Danger Signs: When to Go to the ER",
+        "thumbnail_text": "ONE PUPIL BIGGER",
+        "thumbnail_highlight": "PUPIL"
+      },
+      {
+        "title": "Hit Your Head? Signs You Should Not Ignore",
+        "thumbnail_text": "CHECK TODAY",
+        "thumbnail_highlight": "CHECK"
+      }
+    ],
+    "chosen": {
+      "title": "Concussion Signs: What to Do After a Hit to the Head",
+      "thumbnail_text": "NO BLACKOUT?",
+      "thumbnail_highlight": "BLACKOUT?"
+    },
+    "tags": [
+      "concussion",
+      "concussion symptoms",
+      "concussion signs",
+      "what to do after a concussion",
+      "head injury",
+      "concussion in kids",
+      "concussion in athletes",
+      "concussion recovery",
+      "when to go to the er for a head injury",
+      "do you have to pass out to have a concussion",
+      "return to play after concussion",
+      "second impact",
+      "health education",
+      "head injury symptoms",
+      "concussion in adults"
+    ],
+    "social_keywords": "concussion signs · head injury · concussion in kids · when to go to the ER · return to play",
+    "social_hashtags": [
+      "Concussion",
+      "HeadInjury",
+      "FirstAid",
+      "KidsHealth",
+      "HealthEducation"
+    ]
   }
 ]

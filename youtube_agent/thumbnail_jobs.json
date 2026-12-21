@@ -2059,5 +2059,31 @@
     "variant": 1,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "R3CiWwGglrI",
+    "text": "NO BLACKOUT?",
+    "highlight": "BLACKOUT?",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/R3CiWwGglrI.jpg"
+  },
+  {
+    "youtube_id": "AbkOOqypZVs",
+    "text": "CHECK TODAY",
+    "highlight": "CHECK",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/R3CiWwGglrI.jpg",
+    "vertical": true,
+    "variant": 0
+  },
+  {
+    "youtube_id": "5So0Q2c8a20",
+    "text": "SLEEP IS FINE",
+    "highlight": "FINE",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/clock.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
   }
 ]
