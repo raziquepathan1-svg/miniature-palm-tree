@@ -1,27 +1,30 @@
-CHANNEL Healthsupport Studio: subscribers=69 views=8169 videos=257
+CHANNEL Healthsupport Studio: subscribers=69 views=8360 videos=265
 date       priv dur        views likes comm id          title
-2026-12-19 publ PT38S          3     0    1 MlVniEhLYRc Green Mucus Means Antibiotics? #Shorts
+2026-12-21 publ PT36S          8     1    0 m6ORcIxXTLk Can Adults Get Allergies? #Shorts
+2026-12-20 publ PT5M27S        2     0    2 crndQcJncQY Allergies or a Cold? 5 Clues and What Actually Helps
+2026-12-20 publ PT43S          3     0    1 xU0_zSzeWQc Allergies or a cold? One big clue #Shorts
+2026-12-20 publ PT38S          0     0    1 TRyIbbu7jD0 Decongestant Sprays Daily? #Shorts
+2026-12-20 publ PT33S         15     0    1 m9RUekOQx1A Whooping cough: Only a Childhood Disease? #Shorts
+2026-12-20 priv PT6M6S         0     0    0 jLFZSIWE-bk Ebola Outbreak 2026: Latest Update, Cases and Real Risk
+2026-12-20 priv PT39S          0     0    0 Vv3PZRDb68w Ebola vaccine: is there one yet? #Shorts
+2026-12-20 priv PT35S          0     0    0 Rhg8Dqk5sPw Ebola Spreads Through the Air? #Shorts
+2026-12-19 publ PT5M19S        2     0    2 hronPn8YPnU Whooping Cough: Early Signs, Baby Risks and the Shot
+2026-12-19 publ PT40S         53     0    1 3H0ezFQheZc Whooping cough: why babies are at risk #Shorts
+2026-12-19 publ PT39S         10     0    1 _1oMVPXcSOU Whooping cough: Does Protection Last Forever? #Shorts
+2026-12-19 publ PT38S         16     0    1 MlVniEhLYRc Green Mucus Means Antibiotics? #Shorts
 2026-12-19 priv PT5M41S        0     0    0 grndTsgg0JQ Burns First Aid: Stop Using Ice (Do This Instead)
 2026-12-19 priv PT35S          0     0    0 lEHLnT8BDrw Butter Soothes Burns? #Shorts
 2026-12-19 priv PT34S          0     0    0 J_T-mGdYz20 Burns first aid: Pop the Blisters? #Shorts
 2026-12-19 priv PT33S          0     0    0 yV-OYlqdpO8 Burned yourself? Don't use ice #Shorts
-2026-12-18 publ PT4M53S       10     1    3 HfM-wyYXyJk A Cough That Will Not Go Away? Causes and Red Flags
-2026-12-18 publ PT41S          9     0    1 yNo0t6GhufM Cough medicine cures a long cough? #Shorts
-2026-12-18 publ PT40S          4     0    1 APIrx9qNDVc Cough for weeks? Do not ignore it #Shorts
+2026-12-18 publ PT4M53S       18     1    3 HfM-wyYXyJk A Cough That Will Not Go Away? Causes and Red Flags
+2026-12-18 publ PT41S         15     0    1 yNo0t6GhufM Cough medicine cures a long cough? #Shorts
+2026-12-18 publ PT40S          8     0    1 APIrx9qNDVc Cough for weeks? Do not ignore it #Shorts
 2026-12-18 publ PT33S          1     0    1 OzQ-dyJ_ScA Only for Older Adults? #Shorts
-2026-12-18 priv PT5M27S        0     0    0 crndQcJncQY Allergies or a Cold? 5 Clues and What Actually Helps
-2026-12-18 priv PT43S          0     0    0 xU0_zSzeWQc Allergies or a cold? One big clue #Shorts
-2026-12-18 priv PT38S          0     0    0 TRyIbbu7jD0 Decongestant Sprays Daily? #Shorts
-2026-12-18 priv PT36S          0     0    0 m6ORcIxXTLk Can Adults Get Allergies? #Shorts
 2026-12-17 publ PT4M46S        1     1    2 fBbsU9xisAM Shoveling Snow and Your Heart: Who Is at Risk?
 2026-12-17 publ PT41S          0     0    1 VFJa98J6Xv8 Shoveling snow and your heart #Shorts
-2026-12-17 publ PT37S         18     0    1 n5zh2bZ31T0 Chest pain after shoveling is muscle strain? #Shorts
+2026-12-17 publ PT37S         37     0    1 n5zh2bZ31T0 Chest pain after shoveling is muscle strain? #Shorts
 2026-12-17 publ PT34S          4     0    1 EnPqlW3JanU Seasonal depression: Just Being Lazy? #Shorts
-2026-12-17 priv PT5M19S        0     0    0 hronPn8YPnU Whooping Cough: Early Signs, Baby Risks and the Shot
-2026-12-17 priv PT40S          0     0    0 3H0ezFQheZc Whooping cough: why babies are at risk #Shorts
-2026-12-17 priv PT39S          0     0    0 _1oMVPXcSOU Whooping cough: Does Protection Last Forever? #Shorts
-2026-12-17 priv PT33S          0     0    0 m9RUekOQx1A Whooping cough: Only a Childhood Disease? #Shorts
-2026-12-16 publ PT4M59S        1     0    2 M5cgqMHtXX4 Winter Blues or Seasonal Depression? Signs and What Helps
+2026-12-16 publ PT4M59S        2     0    2 M5cgqMHtXX4 Winter Blues or Seasonal Depression? Signs and What Helps
 2026-12-16 publ PT40S          1     0    1 3yGhLtXvPR0 Sad every winter? It could be SAD #Shorts
 2026-12-16 publ PT38S          6     0    1 fN8aQTC4pZo Seasonal depression: SAD only happens in winter? #Shorts
 2026-12-16 publ PT36S          5     0    1 p_MokAbWOEE Antibiotics Every Time? #Shorts
@@ -29,27 +32,27 @@ date       priv dur        views likes comm id          title
 2026-12-15 publ PT40S         37     0    1 cRwIYurozgE Child pulling their ear? What to do #Shorts
 2026-12-15 publ PT39S         69     1    1 VI5OeHSgpe4 Swimming and baths cause ear infections? #Shorts
 2026-12-15 publ PT38S         38     0    1 MSu-nyTR0Q0 Pink eye: Antibiotic Drops Every Time? #Shorts
-2026-12-14 publ PT5M33S        1     0    1 9QS_hmgwbww Pink Eye: Do You Need Antibiotic Drops?
+2026-12-14 publ PT5M33S        2     0    1 9QS_hmgwbww Pink Eye: Do You Need Antibiotic Drops?
 2026-12-14 publ PT41S        235     4    1 0XnsofXkjbY Pink eye: do you need antibiotic drops? #Shorts
 2026-12-14 publ PT37S         80     0    1 zsf85YFTh2w Pink eye: You catch it by looking at an eye? #Shorts
-2026-12-14 publ PT34S         20     0    1 HIgE6c7dJAo Antibiotics for Every Sore Throat? #Shorts
-2026-12-13 publ PT5M21S        4     0    2 ZJYIdnYatSk Is It Strep Throat or Just a Cold?
+2026-12-14 publ PT34S         21     0    1 HIgE6c7dJAo Antibiotics for Every Sore Throat? #Shorts
+2026-12-13 publ PT5M21S        5     0    2 ZJYIdnYatSk Is It Strep Throat or Just a Cold?
 2026-12-13 publ PT39S         13     0    1 5Iett7wbTnc Strep throat: Stop When You Feel Better? #Shorts
-2026-12-13 publ PT38S         75     0    1 ZO_Tckd5t_o Sore throat: cold or strep? #Shorts
+2026-12-13 publ PT38S         76     0    1 ZO_Tckd5t_o Sore throat: cold or strep? #Shorts
 2026-12-13 publ PT36S         10     0    1 HnvpZW0VWj4 Norovirus: Do Antibiotics Help? #Shorts
-2026-12-12 publ PT6M7S         6     0    2 0burGL21vlg How Long Does the Stomach Flu Last?
+2026-12-12 publ PT6M7S         9     0    2 0burGL21vlg How Long Does the Stomach Flu Last?
 2026-12-12 publ PT41S         10     1    1 bf-W4v5yo6Y Hepatitis C: Treatment Is Unaffordable? #Shorts
 2026-12-12 publ PT40S         43     1    1 kdoXuCDE5kM Stomach flu: hand sanitizer is not enough #Shorts
 2026-12-12 publ PT39S         18     1    1 32AdTl-boJk Norovirus: Hand Sanitizer Is Enough? #Shorts
 2026-12-11 publ PT6M26S        4     0    2 GzjkiVKAT3o Is Hepatitis C Curable?
 2026-12-11 publ PT37S         14     0    1 rckGUOGwg8E Hepatitis C is lifelong? #Shorts
 2026-12-11 publ PT36S         27     0    1 61UiAPVIaGY No Rash Means No Lyme? #Shorts
-2026-12-11 publ PT32S        100     0    1 d4Ipf-JufN4 Hepatitis C: a silent virus you can cure #Shorts
+2026-12-11 publ PT32S        101     0    1 d4Ipf-JufN4 Hepatitis C: a silent virus you can cure #Shorts
 2026-12-10 publ PT5M49S        3     0    2 LSEwaT2ry6g Tick Bite: When Should You Worry?
 2026-12-10 publ PT37S          2     0    1 E-SOk7F3fY0 Use a match or petroleum jelly? #Shorts
 2026-12-10 publ PT34S         41     1    1 rDX3gNkIs3Y Found a tick? Remove it the right way #Shorts
 2026-12-10 publ PT34S          5     0    1 9cWW5tteAdE Is It Okay to Talk About Depression? #Shorts
-2026-12-10 publ PT34S          5     0    1 9cWW5tteAdE Is It Okay to Talk About Depression? #Shorts
+2026-12-09 publ PT6M7S         2     1    1 R6y3EdZva78 Is It Depression or Just a Bad Week?
 2026-12-09 publ PT36S          8     0    1 K7DibYvBHLU Does Treatment Really Work for Depression? #Shorts
 2026-12-09 publ PT33S         17     0    1 ASD8zMKwTr4 Depression signs most people miss #Shorts
 2026-12-08 publ PT39S         10     0    1 Xikv8skbW7Y Beer Flushes Out Stones? #Shorts
@@ -61,7 +64,7 @@ date       priv dur        views likes comm id          title
 2026-12-06 publ PT37S          8     0    1 98D0ArUQWKQ Wine Is Safe for Gout? #Shorts
 2026-12-06 publ PT35S         38     0    1 Ek_x3GglBNk Big toe on fire at night? It could be gout #Shorts
 2026-12-06 publ PT33S         20     0    1 V0hZrIBbA9c COPD: Just a Smoker's Cough? #Shorts
-2026-12-05 publ PT6M10S        3     0    2 FRYmj5hvbhI Is a Daily Cough Normal for Smokers?
+2026-12-05 publ PT6M10S        4     0    2 FRYmj5hvbhI Is a Daily Cough Normal for Smokers?
 2026-12-05 publ PT38S         36     0    1 M6aFhewVy2I That smoker's cough could be COPD #Shorts
 2026-12-05 publ PT38S         16     0    1 McWwawBSWfs COPD: Too Late to Quit? #Shorts
 2026-12-05 publ PT36S          8     0    1 Xx55cVnBG_c Does one layer of sunscreen last all day? #Shorts
@@ -80,7 +83,7 @@ date       priv dur        views likes comm id          title
 2026-12-01 publ PT40S          9     0    1 QXm-ynj7VJE Which line on a medicine box matters most? #Shorts
 2026-12-01 publ PT37S         15     0    1 oh4-BgBmSZI Are herbal products always safe with medicine? #Shorts
 2026-12-01 publ PT36S          0     0    1 zcGlefmArMY Do your doctors know every medicine you take? #Shorts
-2026-11-30 publ PT6M9S         1     0    2 VhcbgmCIRXE Can You Name Every Medicine You Take?
+2026-11-30 publ PT6M9S         1     0    2 VhcbgmCIRXE Medication List: What to Write and Where to Keep It
 2026-11-30 publ PT39S          5     0    1 uOHBI08qmyo The list that could save you in the ER #Shorts
 2026-11-30 publ PT39S          1     0    1 CVn1DU_2sx4 Do vitamins and supplements count as medicine? #Shorts
 2026-11-30 publ PT37S          3     0    1 zy_xFjvaGWQ Lots of water heals kidneys? #Shorts
@@ -122,7 +125,7 @@ date       priv dur        views likes comm id          title
 2026-11-18 publ PT40S          5     0    1 pn4GMQSBKac Only insulin users get low blood sugar? #Shorts
 2026-11-18 publ PT29S         18     0    1 f4phdkD8F6o Is flu just a bad cold in kids? #Shorts
 2026-11-17 publ PT41S          5     0    1 si2Ryr0S2ac Flu in kids: when to go to the ER #Shorts
-2026-11-17 publ PT3M50S       35     1    1 Mo9H_OF0pug Flu in Children 2026: Signs That Mean Go to the ER
+2026-11-17 publ PT3M50S       37     1    1 Mo9H_OF0pug Flu in Children 2026: Signs That Mean Go to the ER
 2026-11-17 publ PT38S         14     0    1 GS_0wLHBqjU Thyroid Explains All Weight Gain? #Shorts
 2026-11-17 publ PT30S          5     0    1 0-8QgqDjWcA Does the Flu Shot Cause Flu? #Shorts
 2026-11-17 publ PT28S         15     0    1 tFcfuXFqcxI Can sleep apnea make you fall asleep driving? #Shorts
@@ -144,9 +147,6 @@ date       priv dur        views likes comm id          title
 2026-11-12 publ PT40S          8     0    1 SzCTpGI0cYc Does avoiding what scares you help anxiety? #Shorts
 2026-11-12 publ PT40S          8     0    1 OiHz9XnBawU RSV is not just a cold #Shorts
 2026-11-11 publ PT6M37S       15     1    1 s6YbiShgJFY RSV in Babies: Breathing Signs and When to Call 911
-2026-11-10 publ PT6M42S        4     0    2 QXcgG4JNqU0 Measles 2026: Why It's Back and What to Know
+2026-11-10 publ PT6M43S        4     0    2 QXcgG4JNqU0 Measles 2026: Why It's Back and What to Know
 2026-11-10 publ PT39S          2     0    1 5tTOj1g2-No Measles: Natural Immunity Is Better? #Shorts
 2026-11-10 publ PT36S         12     0    1 29-46pnLEH8 Measles is back: know the facts #Shorts
-2026-11-10 publ PT32S         16     0    1 9smVdZiPNgw Iron deficiency anemia: Tiredness Is Just Life? #Shorts
-2026-11-09 publ PT29S         54     0    1 BvRV8dI9XR0 Craving ice? It could be low iron #Shorts
-2026-11-09 publ PT28S         26     1    1 7IuLzeEE1OQ Iron Pills Are Always Safe? #Shorts
