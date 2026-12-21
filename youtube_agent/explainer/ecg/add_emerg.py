@@ -163,6 +163,26 @@ CFG = {
     hashtags="#epiglottis #respiratorysystem #anatomy #physiology #medicalstudent #nursing",
     shorts=[("Why Do You Cough When Food Goes the Wrong Way?", "A crumb slips past the epiglottis and touches the very sensitive lining of the larynx. The cough reflex fires: vocal cords close, pressure builds, and a burst of air blasts it out. 🫁"),
             ("Why Would Someone Lean Forward to Breathe?", "In epiglottitis the epiglottis swells and can block the airway. Leaning forward can make breathing easier. Drooling, a muffled voice and noisy breathing mean call your local emergency number. 🚨")]),
+    "rs4": dict(
+    day=dt.date(2026, 12, 22), intro=0, sting=("hook", 2.0),
+    title="How Does Your Throat Make Your Voice?",
+    key="Larynx anatomy and function • How the vocal cords make your voice • Laryngitis and hoarse voice warning signs",
+    about=("Respiratory system, part 4: the larynx, your voice box, anatomy first, then physiology. Anatomy: where it sits (below the tongue and hyoid bone, "
+           "joining the throat to the trachea, in front of the esophagus), its cartilage frame (thyroid cartilage and the Adam's apple, the cricoid ring, the arytenoid "
+           "cartilages, the epiglottis), the inside view (false vocal cords, the ventricle, the true vocal cords and the rima glottidis), the layers of a vocal cord, "
+           "the small muscles that open, close and stretch the cords, and the recurrent laryngeal nerve's detour into the chest. Physiology: breathing, making sound "
+           "(vibration of the cords), pitch and loudness, how the throat, mouth, nose, tongue, teeth and lips shape words, and protecting the airway when you swallow. "
+           "Problems: laryngitis and vocal cord nodules, and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "Two tiny folds that make your voice"), ("frame", "Anatomy: the cartilage frame"), ("inside", "Inside: vocal cords, muscles + nerve"),
+              ("breathing", "Physiology: breathing, voice + pitch"), ("laryngitis", "Laryngitis + vocal cord nodules"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: the trachea, your windpipe.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (22.1 Organs and Structures of the Respiratory System: the larynx), Cleveland Clinic (larynx; vocal cord nodules), Mayo Clinic (laryngitis), MedlinePlus (hoarseness; laryngitis).",
+    hashtags="#larynx #vocalcords #respiratorysystem #anatomy #physiology #medicalstudent",
+    shorts=[("Why Does Your Voice Nerve Go Into Your Chest?", "The recurrent laryngeal nerve runs down into the chest, loops under the aorta on the left, then climbs back up to move your vocal cords. Damage can make the voice weak and hoarse. 🫁"),
+            ("Why Does Your Voice Go Hoarse With a Cold?", "Laryngitis: the vocal cords swell and turn red, so they cannot vibrate smoothly. It usually gets better in a week or two with rest. Hoarse more than two weeks? See your doctor. Trouble breathing is an emergency. 🚨")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
