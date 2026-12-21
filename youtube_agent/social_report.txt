@@ -1,33 +1,33 @@
 FACEBOOK PAGE
   Health Support Studio: followers=0 likes=0
   date        plays   reach   reactions  comments  shares  caption
-  2026-12-14     n/a     n/a        n/a       n/a     n/a  'Most sore throats are viruses, but strep'
-  2026-12-14     n/a     n/a        n/a       n/a     n/a  'Strep throat: Stop When You Feel Better?'
-  2026-12-13     n/a     n/a        n/a       n/a     n/a  'Norovirus spreads fast, and most hand sa'
-  2026-12-13     n/a     n/a        n/a       n/a     n/a  'Norovirus: Hand Sanitizer Is Enough? Mos'
-  2026-12-12     n/a     n/a        n/a       n/a     n/a  'Every adult should be tested for hepatit'
-  2026-12-12     n/a     n/a        n/a       n/a     n/a  'Hepatitis C is lifelong? Most people get'
-  2026-12-11     n/a     n/a        n/a       n/a     n/a  'How to remove a tick, and what to watch '
-  2026-12-11     n/a     n/a        n/a       n/a     n/a  'Use a match or petroleum jelly? Most peo'
-  2026-12-10     n/a     n/a        n/a       n/a     n/a  'Depression: Treatment Does Not Work? Mos'
-  2026-12-08     n/a     n/a        n/a       n/a     n/a  'Beer Flushes Out Stones? Most people get'
-  2026-12-07     n/a     n/a        n/a       n/a     n/a  "Gout isn't just about diet. Here is what"
-  2026-12-06     n/a     n/a        n/a       n/a     n/a  "A cough that never goes away isn't norma"
+  2026-12-21     n/a     n/a        n/a       n/a     n/a  'Itchy eyes point to allergies. Aches and'
+  2026-12-20     n/a     n/a        n/a       n/a     n/a  'Decongestant Sprays Daily? Most people g'
+  2026-12-20     n/a     n/a        n/a       n/a     n/a  'Whooping cough can be dangerous for babi'
+  2026-12-19     n/a     n/a        n/a       n/a     n/a  'Whooping cough: Does Protection Last For'
+  2026-12-19     n/a     n/a        n/a       n/a     n/a  'A cough over eight weeks needs a doctor.'
+  2026-12-18     n/a     n/a        n/a       n/a     n/a  'Cough medicine cures a long cough? Most '
+  2026-12-18     n/a     n/a        n/a       n/a     n/a  'Heavy shoveling can strain the heart. Kn'
+  2026-12-17     n/a     n/a        n/a       n/a     n/a  'Chest pain after shoveling is muscle str'
+  2026-12-17     n/a     n/a        n/a       n/a     n/a  'Seasonal depression is real and treatabl'
+  2026-12-16     n/a     n/a        n/a       n/a     n/a  'Seasonal depression: SAD only happens in'
+  2026-12-16     n/a     n/a        n/a       n/a     n/a  'Swimming and baths cause ear infections?'
+  2026-12-15     n/a     n/a        n/a       n/a     n/a  'Ear infections are common in kids. Here '
 INSTAGRAM
-  @healthsupportstudio1: followers=13 posts=71
+  @healthsupportstudio1: followers=13 posts=83
   date        views   reach   likes  comments  shares  caption
-  2026-12-14     n/a     n/a      2         0     n/a  'Most sore throats are viruses, but strep'
-  2026-12-14     n/a     n/a      0         0     n/a  'Strep throat: Stop When You Feel Better?'
-  2026-12-13     n/a     n/a      0         0     n/a  'Norovirus: Hand Sanitizer Is Enough? Mos'
-  2026-12-12     n/a     n/a      0         0     n/a  'Every adult should be tested for hepatit'
-  2026-12-12     n/a     n/a      1         0     n/a  'Hepatitis C is lifelong? Most people get'
-  2026-12-11     n/a     n/a      0         0     n/a  'How to remove a tick, and what to watch '
-  2026-12-11     n/a     n/a      1         0     n/a  'Use a match or petroleum jelly? Most peo'
-  2026-12-10     n/a     n/a      0         0     n/a  'Depression: Treatment Does Not Work? Mos'
-  2026-12-08     n/a     n/a      2         0     n/a  'Beer Flushes Out Stones? Most people get'
-  2026-12-07     n/a     n/a      1         0     n/a  "Gout isn't just about diet. Here is what"
-  2026-12-05     n/a     n/a      2         0     n/a  'Most people use only half the sunscreen '
-  2026-12-03     n/a     n/a      1         0     n/a  'Where do you keep your medicines? The ba'
+  2026-12-21     n/a     n/a      0         0     n/a  'Itchy eyes point to allergies. Aches and'
+  2026-12-20     n/a     n/a      0         0     n/a  'Decongestant Sprays Daily? Most people g'
+  2026-12-20     n/a     n/a      0         0     n/a  'Whooping cough can be dangerous for babi'
+  2026-12-19     n/a     n/a      0         0     n/a  'Whooping cough: Does Protection Last For'
+  2026-12-19     n/a     n/a      0         0     n/a  'A cough over eight weeks needs a doctor.'
+  2026-12-18     n/a     n/a      1         0     n/a  'Cough medicine cures a long cough? Most '
+  2026-12-18     n/a     n/a      1         0     n/a  'Heavy shoveling can strain the heart. Kn'
+  2026-12-17     n/a     n/a      1         0     n/a  'Chest pain after shoveling is muscle str'
+  2026-12-17     n/a     n/a      1         1     n/a  'Seasonal depression is real and treatabl'
+  2026-12-16     n/a     n/a      0         0     n/a  'Seasonal depression: SAD only happens in'
+  2026-12-16     n/a     n/a      1         0     n/a  'Swimming and baths cause ear infections?'
+  2026-12-16     n/a     n/a      1         0     n/a  'Ear infections are common in kids. Here '
 NOT AVAILABLE FROM META (first error per metric)
   blue_reels_play_count: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
   post_impressions_unique: (#100) The value must be a valid insights metric
