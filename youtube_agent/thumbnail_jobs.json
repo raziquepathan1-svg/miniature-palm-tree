@@ -2094,7 +2094,8 @@
     "text": "TIGHT CHEST?",
     "highlight": "CHEST?",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/Uw23MlAY_pY.jpg"
+    "image": "branding/health-support-studio/thumbs/Uw23MlAY_pY.jpg",
+    "done": true
   },
   {
     "youtube_id": "xbCW-FaVg1U",
@@ -2103,7 +2104,8 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/Uw23MlAY_pY.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   },
   {
     "youtube_id": "A7dUOiW-5ro",
@@ -2113,6 +2115,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/lungs.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
