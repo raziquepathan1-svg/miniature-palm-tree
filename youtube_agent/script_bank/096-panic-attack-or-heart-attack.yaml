@@ -84,7 +84,7 @@ plan:
     - layout: "myth_fact"
       heading: "Can Panic Cause a Heart Attack?"
       points: ["Panic attacks cause heart attacks", "Panic does not harm a healthy heart"]
-      footage_query: "woman calming down breathing"
+      footage_query: "man calming down breathing at home"
       narration: >-
         Myth two: a panic attack can cause a heart attack. Fact: in a person with a healthy heart, a panic attack does not
         cause a heart attack. But if you have heart disease, strong stress can also trigger heart problems, which is another
