@@ -3748,5 +3748,19 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-23T16:00:00Z"
+  },
+  {
+    "date": "2026-12-22T09:45:09",
+    "topic": "Panic attack or heart attack? Signs, clues and what to do",
+    "requested_topic": "Panic attack or heart attack? Signs, clues and what to do",
+    "title": "Panic Attack or Heart Attack? How to Tell and What to Do",
+    "style": "Top Questions",
+    "script_file": "096-panic-attack-or-heart-attack.yaml",
+    "planned_publish_at": "2026-12-24T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "-F2XU6_YjYc",
+    "short_youtube_id": "xbCW-FaVg1U",
+    "short2_youtube_id": "ObAkmOJQ5oY",
+    "preview": "previews/-F2XU6_YjYc.mp4"
   }
 ]
