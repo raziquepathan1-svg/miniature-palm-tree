@@ -3756,8 +3756,7 @@
     "title": "Panic Attack or Heart Attack? How to Tell and What to Do",
     "style": "Top Questions",
     "script_file": "096-panic-attack-or-heart-attack.yaml",
-    "planned_publish_at": "2026-12-24T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "Uw23MlAY_pY",
     "short_youtube_id": "xbCW-FaVg1U",
     "short2_youtube_id": "A7dUOiW-5ro",
@@ -3808,6 +3807,7 @@
       "ChestPain",
       "Anxiety",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-24T16:00:00Z"
   }
 ]
