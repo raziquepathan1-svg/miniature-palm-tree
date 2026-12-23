@@ -67,7 +67,7 @@ plan:
     - layout: "myth_fact"
       heading: "Can You Eat Anything?"
       points: ["Eat anything you want in your window", "Food quality still matters"]
-      footage_query: "healthy meal plate"
+      footage_query: "vegetables salad bowl on table"
       narration: >-
         Myth two: as long as you fast, you can eat whatever you want in your eating window. Fact: what you eat still matters.
         If you fill your window with sweets, fried food, and sugary drinks, you may not lose weight, and you may not feel well.
