@@ -3809,5 +3809,19 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-24T16:00:00Z"
+  },
+  {
+    "date": "2026-12-23T10:07:53",
+    "topic": "Intermittent fasting: what the evidence says, who should avoid it, and common myths",
+    "requested_topic": "Intermittent fasting: what the evidence says, who should avoid it, and common myths",
+    "title": "Intermittent Fasting: What Works, What Is Hype, Who Should Skip It",
+    "style": "Myth vs Fact",
+    "script_file": "103-intermittent-fasting-myths.yaml",
+    "planned_publish_at": "2026-12-25T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "FfzxWkfND4U",
+    "short_youtube_id": "-qyFwuJKrxM",
+    "short2_youtube_id": "hWRyDRyU980",
+    "preview": "previews/FfzxWkfND4U.mp4"
   }
 ]
