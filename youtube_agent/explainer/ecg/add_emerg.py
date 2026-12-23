@@ -235,7 +235,7 @@ CFG = {
            "your doctor vs your local emergency number."),
     chapters=[("hook", "Hundreds of millions of air sacs"), ("sac", "Anatomy: sacs, capillaries + cells"), ("membrane", "The respiratory membrane"),
               ("exchange", "Physiology: gas exchange + surfactant"), ("pneumonia", "Pneumonia, emphysema + premature babies"), ("warning", "When to call a doctor vs emergency")],
-    nxt="Next: the mechanics of breathing.",
+    nxt="Next: the lungs, their lobes and how much air they hold.",
     system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
     playlist="Respiratory System",
     tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
