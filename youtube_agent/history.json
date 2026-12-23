@@ -3814,7 +3814,7 @@
     "date": "2026-12-23T10:07:53",
     "topic": "Intermittent fasting: what the evidence says, who should avoid it, and common myths",
     "requested_topic": "Intermittent fasting: what the evidence says, who should avoid it, and common myths",
-    "title": "Intermittent Fasting: What Works, What Is Hype, Who Should Skip It",
+    "title": "Intermittent Fasting: Does It Work? Who Should Avoid It",
     "style": "Myth vs Fact",
     "script_file": "103-intermittent-fasting-myths.yaml",
     "planned_publish_at": "2026-12-25T16:00:00Z",
@@ -3828,6 +3828,47 @@
     "remade_short_pages": [
       "Can You Eat Anything?"
     ],
-    "shorts_remade": "2026-12-23T10:38:57Z"
+    "shorts_remade": "2026-12-23T10:38:57Z",
+    "pin_question": "Have you ever tried intermittent fasting? What was the hardest part for you? Share below.",
+    "packages": [
+      {
+        "title": "Intermittent Fasting: Does It Work? Who Should Avoid It",
+        "thumbnail_text": "16 HOURS?",
+        "thumbnail_highlight": "16"
+      },
+      {
+        "title": "Intermittent Fasting for Weight Loss: Does It Really Work?",
+        "thumbnail_text": "BETTER THAN DIETING?",
+        "thumbnail_highlight": "DIETING?"
+      },
+      {
+        "title": "Is Skipping Breakfast Bad for You? What Science Says",
+        "thumbnail_text": "MYTH OR FACT",
+        "thumbnail_highlight": "MYTH"
+      },
+      {
+        "title": "Who Should Not Do Intermittent Fasting? 5 Groups",
+        "thumbnail_text": "NOT FOR EVERYONE",
+        "thumbnail_highlight": "EVERYONE"
+      },
+      {
+        "title": "Fasting With Diabetes Medicines: What to Know First",
+        "thumbnail_text": "INSULIN WARNING",
+        "thumbnail_highlight": "INSULIN"
+      }
+    ],
+    "chosen": {
+      "title": "Intermittent Fasting: Does It Work? Who Should Avoid It",
+      "thumbnail_text": "16 HOURS?",
+      "thumbnail_highlight": "16"
+    },
+    "social_keywords": "intermittent fasting · 16:8 fasting · fasting and diabetes · who should not fast · skipping breakfast",
+    "social_hashtags": [
+      "IntermittentFasting",
+      "Fasting",
+      "HealthEducation",
+      "WeightLoss",
+      "Nutrition"
+    ]
   }
 ]
