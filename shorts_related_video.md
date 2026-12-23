@@ -102,3 +102,5 @@
 | 2026-12-22 | Xgod4Zzjqqk | Why Does Your Voice Go Hoarse With a Cold? | Urlrcv1mVNc | How Does Your Throat Make Your Voice? |
 | 2026-12-23 | LvaVtJdJ22E | Why Do Inhaled Peanuts End Up in the Right Lung? | _vYxr1A_MIo | Why Doesn't Your Windpipe Ever Collapse? |
 | 2026-12-23 | NwjEgZkf4Zs | Why Does Croup Make a Barking Cough? | _vYxr1A_MIo | Why Doesn't Your Windpipe Ever Collapse? |
+| 2026-12-24 | F3A0SU9hLJg | What Happens Inside Your Airways in Asthma? | IKXrbuPO0wQ | Why Do Your Lungs Hide an Upside-Down Tree? |
+| 2026-12-24 | vdJyOgsnNVg | How Many Times Does Your Windpipe Split? | IKXrbuPO0wQ | Why Do Your Lungs Hide an Upside-Down Tree? |
