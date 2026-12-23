@@ -3817,8 +3817,7 @@
     "title": "Intermittent Fasting: Does It Work? Who Should Avoid It",
     "style": "Myth vs Fact",
     "script_file": "103-intermittent-fasting-myths.yaml",
-    "planned_publish_at": "2026-12-25T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "OIeMQys-EHo",
     "short_youtube_id": "-qyFwuJKrxM",
     "short2_youtube_id": "JuDQ7f4tgX8",
@@ -3869,6 +3868,7 @@
       "HealthEducation",
       "WeightLoss",
       "Nutrition"
-    ]
+    ],
+    "publish_at": "2026-12-25T16:00:00Z"
   }
 ]
