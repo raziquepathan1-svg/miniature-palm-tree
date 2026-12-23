@@ -7,6 +7,7 @@ New house style (owner, 27 Nov 2026):
 
     python3 osm_cell.py [stills] | short 1|2 [stills]
 """
+import math
 import os
 import subprocess
 import sys
@@ -131,7 +132,8 @@ class Stage:
         vw, vh = 1920 / Z, 1080 / Z
         cx = min(max(pt[0], vw * K / 2), 1920 - vw * K / 2)
         cy = min(max(pt[1], vh * K / 2), 1080 - vh * K / 2)
-        dur = te - ts
+        te = (math.floor(te * 30 + 1e-6) + 0.5) / 30                 # jump half-way between frames: no frame may land in
+        dur = te - ts                                                 # the 1 ms before it (a 1-frame flash, QC 23 Dec)
         self.bd.camera(ts, cx, cy, Z, dur)
         small = self.pop(feather(im, 0.05), cx, cy, w=vw * K, t=ts + 0.2 * dur, dur=0.5 * dur)
         full = self.pop(im, 960, 540, w=1920, t=te - 0.001, dur=0.001)   # fully opaque on the very frame the camera jumps

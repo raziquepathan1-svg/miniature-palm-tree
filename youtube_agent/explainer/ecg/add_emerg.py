@@ -203,6 +203,46 @@ CFG = {
     hashtags="#trachea #windpipe #respiratorysystem #anatomy #physiology #medicalstudent",
     shorts=[("Why Do Inhaled Peanuts End Up in the Right Lung?", "The windpipe splits into two main bronchi. The right one is wider, shorter and more vertical, so inhaled objects often fall down that side. Coughing, wheezing or trouble breathing need help fast. 🫁"),
             ("Why Does Croup Make a Barking Cough?", "Croup is usually a virus that swells the airway just below the vocal cords in young children. Noisy breathing at rest, drooling or blue lips mean call your local emergency number. 🚨")]),
+    "rs6": dict(
+    day=dt.date(2026, 12, 24), intro=0, sting=("hook", 2.0),
+    title="Why Do Your Lungs Hide an Upside-Down Tree?",
+    key="Bronchial tree anatomy and function • Bronchi vs bronchioles explained • What happens to your airways in asthma",
+    about=("Respiratory system, part 6: the bronchial tree, anatomy first, then physiology. Anatomy: the trachea splitting into the right and left main bronchi, "
+           "lobar bronchi (three on the right, two on the left), segmental bronchi and bronchopulmonary segments, about 23 generations of branching, cartilage rings "
+           "turning into plates, the changing lining (cilia, goblet cells, club cells), bronchioles about 1 mm wide with no cartilage, terminal and respiratory "
+           "bronchioles, alveolar ducts and alveoli, and the conducting vs respiratory zone with about 150 mL of dead space. Physiology: smooth muscle controlling "
+           "airway width (bronchodilation and bronchoconstriction), air slowing down as the tree widens, and pulmonary arteries following the airways. Problems: "
+           "asthma, how quick-relief and daily inhalers work, acute and chronic bronchitis, and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "An upside-down tree in your chest"), ("lobar", "Anatomy: main, lobar + segmental bronchi"), ("cartilage", "Walls, lining + bronchioles"),
+              ("muscle", "Physiology: airway muscle, airflow + blood"), ("asthma", "Asthma, inhalers + bronchitis"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: the alveoli.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (22.1 Organs and Structures of the Respiratory System: bronchial tree; 22.3 The Process of Breathing), NIH NHLBI (asthma), NIH StatPearls (physiology, lung), CDC (chest cold / acute bronchitis), Mayo Clinic (bronchitis).",
+    hashtags="#bronchi #lungs #respiratorysystem #anatomy #physiology #medicalstudent",
+    shorts=[("What Happens Inside Your Airways in Asthma?", "In an asthma flare the airway lining swells, the muscle around it tightens and extra mucus fills the space. Trouble speaking or blue lips mean call your local emergency number. 🫁"),
+            ("How Many Times Does Your Windpipe Split?", "About 23 times: one tube becomes two, then four, then eight, ending in more than a thousand tiny branches in each lung that lead to air sacs. 🌳")]),
+    "rs7": dict(
+    day=dt.date(2026, 12, 25), intro=0, sting=("hook", 2.0),
+    title="How Does Oxygen Get Into Your Blood?",
+    key="Alveoli anatomy and function • How gas exchange works in the lungs • What surfactant does",
+    about=("Respiratory system, part 7: the alveoli, anatomy first, then physiology. Anatomy: terminal and respiratory bronchioles, alveolar ducts and alveolar sacs, "
+           "alveoli about 200 micrometers wide with alveolar pores, the capillary network, type I alveolar cells (about 97% of the surface), type II cells making "
+           "surfactant, alveolar macrophages, the respiratory membrane about 0.5 micrometers thick, and a surface of about 70 square meters. Physiology: gas exchange, "
+           "partial pressure gradients (oxygen about 104 mmHg in the alveoli vs about 40 mmHg in arriving blood), red blood cells loading oxygen, surfactant keeping "
+           "alveoli open, and matching air and blood flow. Problems: pneumonia, emphysema (COPD), respiratory distress syndrome in premature babies, and when to call "
+           "your doctor vs your local emergency number."),
+    chapters=[("hook", "Hundreds of millions of air sacs"), ("sac", "Anatomy: sacs, capillaries + cells"), ("membrane", "The respiratory membrane"),
+              ("exchange", "Physiology: gas exchange + surfactant"), ("pneumonia", "Pneumonia, emphysema + premature babies"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: the mechanics of breathing.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (22.1 Organs and Structures of the Respiratory System: alveoli; 22.4 Gas Exchange), NIH NHLBI (pneumonia, COPD, respiratory distress syndrome), NIH StatPearls (physiology, pulmonary), Mayo Clinic (emphysema), MedlinePlus (neonatal respiratory distress syndrome).",
+    hashtags="#alveoli #lungs #respiratorysystem #anatomy #physiology #medicalstudent",
+    shorts=[("How Thin Is the Wall Between Air and Blood?", "About half a micrometer: one flat lung cell, a shared membrane and one capillary cell. That is why oxygen can reach your blood in under a second. 🫁"),
+            ("Why Do Premature Babies Struggle to Breathe?", "Their lungs may not have made enough surfactant yet, so the tiny air sacs collapse after every breath. Doctors can give surfactant and breathing support. 👶")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
