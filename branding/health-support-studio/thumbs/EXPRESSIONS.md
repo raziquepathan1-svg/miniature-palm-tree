@@ -78,3 +78,4 @@ Early catchy look = TIGHT head-and-shoulders framing (his face is big, fills abo
 - croup 119 (prompt given Dec 24): hand cupped behind ear, alarmed listening face, tight framing; glowing red narrowed windpipe + orange cough sound waves behind him
 - stroke 117 (prompt given Dec 24): one hand raised flat, palm toward camera (stop), hard alarmed stare, tight framing; neon glowing brain with a red blocked artery + glowing clock (no numerals) behind him
 - heart attack signs 116 (prompt given Dec 24): hand pressed on his jaw, pained wincing eyes, tight framing (different from 096 hand on chest); neon glowing heart with a red blocked coronary artery and orange pain lines spreading toward arm and jaw
+- food allergies kids 114 (prompt given Dec 24): hand flat over his mouth, wide shocked eyes, tight framing; HUGE neon-glowing peanut, egg and milk drop behind him with red warning glow
