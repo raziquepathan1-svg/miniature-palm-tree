@@ -106,3 +106,5 @@
 | 2026-12-24 | vdJyOgsnNVg | How Many Times Does Your Windpipe Split? | IKXrbuPO0wQ | Why Do Your Lungs Hide an Upside-Down Tree? |
 | 2026-12-25 | eUd72vjybHE | How Thin Is the Wall Between Air and Blood? | eVaE-7ovQXc | How Does Oxygen Get Into Your Blood? |
 | 2026-12-25 | hL-h2Lo3_RU | Why Do Premature Babies Struggle to Breathe? | eVaE-7ovQXc | How Does Oxygen Get Into Your Blood? |
+| 2026-12-26 | 0XE4UJYGT1I | How Much Air Can Your Lungs Really Hold? | -PTTnYKMP1s | Why Is Your Left Lung Smaller Than Your Right? |
+| 2026-12-26 | qginq43-Zas | Do Your Lungs Ever Completely Empty? | -PTTnYKMP1s | Why Is Your Left Lung Smaller Than Your Right? |
