@@ -3870,5 +3870,19 @@
       "Nutrition"
     ],
     "publish_at": "2026-12-25T16:00:00Z"
+  },
+  {
+    "date": "2026-12-24T10:15:04",
+    "topic": "Prediabetes: signs, tests and how to turn it around",
+    "requested_topic": "Prediabetes: signs, tests and how to turn it around",
+    "title": "Prediabetes: Do You Have It? Signs, Tests and How to Reverse It",
+    "style": "Top Questions",
+    "script_file": "097-prediabetes-questions.yaml",
+    "planned_publish_at": "2026-12-26T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "xCFnT2gpxrM",
+    "short_youtube_id": "rVh_jNWxI7U",
+    "short2_youtube_id": "lcpgLISIYNs",
+    "preview": "previews/xCFnT2gpxrM.mp4"
   }
 ]
