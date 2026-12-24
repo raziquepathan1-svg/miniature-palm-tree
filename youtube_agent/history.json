@@ -3875,7 +3875,7 @@
     "date": "2026-12-24T10:15:04",
     "topic": "Prediabetes: signs, tests and how to turn it around",
     "requested_topic": "Prediabetes: signs, tests and how to turn it around",
-    "title": "Prediabetes: Do You Have It? Signs, Tests and How to Reverse It",
+    "title": "Prediabetes Signs: Do You Have It? How to Reverse It",
     "style": "Top Questions",
     "script_file": "097-prediabetes-questions.yaml",
     "planned_publish_at": "2026-12-26T16:00:00Z",
@@ -3885,6 +3885,47 @@
     "short2_youtube_id": "lcpgLISIYNs",
     "replaced_ids": [
       "xCFnT2gpxrM"
+    ],
+    "pin_question": "Has anyone in your family been told they have prediabetes? What small change helped you most? Share below.",
+    "packages": [
+      {
+        "title": "Prediabetes Signs: Do You Have It? How to Reverse It",
+        "thumbnail_text": "NO SYMPTOMS?",
+        "thumbnail_highlight": "SYMPTOMS?"
+      },
+      {
+        "title": "Prediabetes: Can You Reverse It? What Actually Works",
+        "thumbnail_text": "FIXABLE NOW",
+        "thumbnail_highlight": "FIXABLE"
+      },
+      {
+        "title": "Do You Have Prediabetes? 1 in 3 Adults Do",
+        "thumbnail_text": "CHECK A1C",
+        "thumbnail_highlight": "A1C"
+      },
+      {
+        "title": "Prediabetes Test: A1C and Blood Sugar Numbers Explained",
+        "thumbnail_text": "KNOW YOUR NUMBER",
+        "thumbnail_highlight": "NUMBER"
+      },
+      {
+        "title": "Is Prediabetes Serious? What Doctors Want You to Know",
+        "thumbnail_text": "NOT HARMLESS",
+        "thumbnail_highlight": "HARMLESS"
+      }
+    ],
+    "chosen": {
+      "title": "Prediabetes Signs: Do You Have It? How to Reverse It",
+      "thumbnail_text": "NO SYMPTOMS?",
+      "thumbnail_highlight": "SYMPTOMS?"
+    },
+    "social_keywords": "prediabetes · A1C test · reverse prediabetes · blood sugar · diabetes prevention",
+    "social_hashtags": [
+      "Prediabetes",
+      "Diabetes",
+      "BloodSugar",
+      "HealthEducation",
+      "Prevention"
     ]
   }
 ]
