@@ -1,0 +1,18 @@
+[
+ {
+  "id": "case",
+  "text": "How much air can your lungs really hold?"
+ },
+ {
+  "id": "answer",
+  "text": "About six liters in an average adult. But a normal quiet breath moves only about half a liter."
+ },
+ {
+  "id": "why",
+  "text": "The rest is your reserve. A deep breath in adds about three liters, and a hard breath out pushes out about one more."
+ },
+ {
+  "id": "loop",
+  "text": "But your lungs never fully empty. Find out why in our full video."
+ }
+]

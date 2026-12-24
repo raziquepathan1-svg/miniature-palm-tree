@@ -243,6 +243,26 @@ CFG = {
     hashtags="#alveoli #lungs #respiratorysystem #anatomy #physiology #medicalstudent",
     shorts=[("How Thin Is the Wall Between Air and Blood?", "About half a micrometer: one flat lung cell, a shared membrane and one capillary cell. That is why oxygen can reach your blood in under a second. 🫁"),
             ("Why Do Premature Babies Struggle to Breathe?", "Their lungs may not have made enough surfactant yet, so the tiny air sacs collapse after every breath. Doctors can give surfactant and breathing support. 👶")]),
+    "rs8": dict(
+    day=dt.date(2026, 12, 26), intro=0, sting=("hook", 2.0),
+    title="Why Is Your Left Lung Smaller Than Your Right?",
+    key="Lung anatomy: lobes, fissures and the cardiac notch • How much air your lungs hold • What a spirometry test shows",
+    about=("Respiratory system, part 8: the lungs, anatomy first, then physiology. Anatomy: two cone-shaped lungs with the heart between them, the apex above the "
+           "collarbone and the base on the diaphragm, three lobes on the right and two on the left, the oblique and horizontal fissures, the cardiac notch and lingula, "
+           "the hilum (bronchus, pulmonary artery and veins, nerves, lymph vessels), about ten bronchopulmonary segments in each lung, and the light, spongy tissue. "
+           "Physiology: lung compliance, elastic recoil, spirometry, lung volumes (about 0.5 L tidal volume, about 3 L inspiratory reserve, about 1 L expiratory reserve, "
+           "about 1.2 L residual volume, total lung capacity about 6 L). Problems: obstructive disease (COPD, asthma) vs restrictive disease (pulmonary fibrosis), "
+           "smoking, and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "Your lungs are not twins"), ("lobes", "Anatomy: lobes, fissures + cardiac notch"), ("hilum", "Hilum, segments + lung shape"),
+              ("compliance", "Physiology: stretch, recoil + lung volumes"), ("obstructive", "Spirometry: obstructive vs restrictive"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: the rib cage and breathing muscles.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (22.2 The Lungs; 22.3 The Process of Breathing: lung volumes and capacities), NIH NHLBI (COPD, idiopathic pulmonary fibrosis, pulmonary function tests), CDC (smoking and lung health), Mayo Clinic (spirometry), MedlinePlus (pulmonary function tests).",
+    hashtags="#lungs #lunganatomy #respiratorysystem #anatomy #physiology #medicalstudent",
+    shorts=[("How Much Air Can Your Lungs Really Hold?", "About 6 liters in an average adult, yet a normal quiet breath moves only about half a liter. The rest is your reserve. 🫁"),
+            ("Do Your Lungs Ever Completely Empty?", "No. About 1.2 liters always stays inside, even after the hardest breath out. It keeps your tiny air sacs from collapsing. 🫁")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
