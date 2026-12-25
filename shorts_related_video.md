@@ -110,3 +110,5 @@
 | 2026-12-26 | qginq43-Zas | Do Your Lungs Ever Completely Empty? | -PTTnYKMP1s | Why Is Your Left Lung Smaller Than Your Right? |
 | 2026-12-27 | WNwbOVUs4sc | Why Does Your Chest Get Bigger When You Breathe In? | flCZcTVLtFw | Why Do Your Ribs Move When You Breathe? |
 | 2026-12-27 | -zwefzq41Ts | Why Do People Lean on Their Knees When Out of Breath? | flCZcTVLtFw | Why Do Your Ribs Move When You Breathe? |
+| 2026-12-28 | jx1hVgMfT9c | Why Can a Lung Suddenly Collapse? | iU-LEAj-6Xs | What Keeps Your Lungs Stuck to Your Ribs? |
+| 2026-12-28 | F3ipQ02gurk | Why Does Pleurisy Hurt So Much When You Breathe? | iU-LEAj-6Xs | What Keeps Your Lungs Stuck to Your Ribs? |
