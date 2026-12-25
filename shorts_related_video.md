@@ -108,3 +108,5 @@
 | 2026-12-25 | hL-h2Lo3_RU | Why Do Premature Babies Struggle to Breathe? | eVaE-7ovQXc | How Does Oxygen Get Into Your Blood? |
 | 2026-12-26 | 0XE4UJYGT1I | How Much Air Can Your Lungs Really Hold? | -PTTnYKMP1s | Why Is Your Left Lung Smaller Than Your Right? |
 | 2026-12-26 | qginq43-Zas | Do Your Lungs Ever Completely Empty? | -PTTnYKMP1s | Why Is Your Left Lung Smaller Than Your Right? |
+| 2026-12-27 | WNwbOVUs4sc | Why Does Your Chest Get Bigger When You Breathe In? | flCZcTVLtFw | Why Do Your Ribs Move When You Breathe? |
+| 2026-12-27 | -zwefzq41Ts | Why Do People Lean on Their Knees When Out of Breath? | flCZcTVLtFw | Why Do Your Ribs Move When You Breathe? |
