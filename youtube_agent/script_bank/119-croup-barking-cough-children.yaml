@@ -67,7 +67,7 @@ plan:
     - layout: "myth_fact"
       heading: "Steam or Cold Air?"
       points: ["Steam in the bathroom cures croup", "Studies have not shown steam helps"]
-      footage_query: "child bathroom steam shower"
+      footage_query: "steaming kettle on kitchen counter"
       narration: >-
         Myth two: a steamy bathroom cures croup. Fact: many families try it, but studies have not shown that steam or
         humidifiers make croup better, and hot steam can cause burns. Some parents find that stepping outside into cool
