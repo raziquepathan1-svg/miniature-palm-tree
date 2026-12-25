@@ -161,5 +161,75 @@ def post_one(item, queue, posted, token, page_id, ig_user_id, ig_name):
     return bool(rec.get("facebook") and (rec.get("instagram") or not ig_user_id))
 
 
+VIEWS = QDIR / "social_views.json"
+
+
+def _metric(url: str, metric: str, token: str):
+    """One insights metric; returns a number, or None if Meta does not offer it for this post."""
+    try:
+        d = S._check(S.requests.get(url, params={"metric": metric, "access_token": token}, timeout=60))
+        for row in d.get("data", []):
+            vals = row.get("values") or [{}]
+            v = vals[0].get("value", row.get("total_value", {}).get("value"))
+            if isinstance(v, (int, float)):
+                return int(v)
+    except Exception:
+        return None
+    return None
+
+
+def _first(url: str, metrics: list[str], token: str):
+    for m in metrics:
+        v = _metric(url, m, token)
+        if v is not None:
+            return v
+    return None
+
+
+def _fields(obj: str, fields: str, token: str) -> dict:
+    try:
+        return S._check(S.requests.get(f"{S.GRAPH}/{obj}", params={"fields": fields, "access_token": token}, timeout=60))
+    except Exception:
+        return {}
+
+
+def report_views():
+    """Read-only: views/reach for every posted Reel + follower counts. Posts nothing."""
+    page_id, token, ig_user_id = S._env("META_PAGE_ID"), S._env("META_PAGE_TOKEN"), S._env("IG_USER_ID")
+    if not (page_id and token):
+        print("View report skipped: secrets missing.")
+        return
+    token, _ = S.page_token(page_id, token)
+    posted = json.loads(POSTED.read_text()) if POSTED.exists() else {}
+    page = _fields(page_id, "name,followers_count,fan_count", token)
+    ig = _fields(ig_user_id, "username,followers_count,media_count", token) if ig_user_id else {}
+    out = {"checked_at": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
+           "facebook_followers": page.get("followers_count", page.get("fan_count")),
+           "instagram_followers": ig.get("followers_count"), "reels": {}}
+    print(f"\n## Reel views ({out['checked_at']})")
+    print(f"Facebook '{page.get('name')}': {out['facebook_followers']} followers | "
+          f"Instagram @{ig.get('username')}: {out['instagram_followers']} followers, {ig.get('media_count')} posts\n")
+    print("| Reel | FB plays | FB reach | IG views | IG reach | IG likes |")
+    print("|---|---|---|---|---|---|")
+    for rid, rec in sorted(posted.items()):
+        row = {}
+        if rec.get("facebook"):
+            u = f"{S.GRAPH}/{rec['facebook']}/video_insights"
+            row["fb_plays"] = _first(u, ["fb_reels_total_plays", "blue_reels_play_count", "total_video_views"], token)
+            row["fb_reach"] = _first(u, ["post_impressions_unique", "total_video_impressions_unique"], token)
+        if rec.get("instagram"):
+            u = f"{S.GRAPH}/{rec['instagram']}/insights"
+            row["ig_views"] = _first(u, ["views", "plays", "ig_reels_aggregated_all_plays_count"], token)
+            row["ig_reach"] = _first(u, ["reach"], token)
+            row["ig_likes"] = _fields(rec["instagram"], "like_count", token).get("like_count")
+        out["reels"][rid] = row
+        f = lambda k: "-" if row.get(k) is None else row[k]
+        print(f"| {rid} | {f('fb_plays')} | {f('fb_reach')} | {f('ig_views')} | {f('ig_reach')} | {f('ig_likes')} |")
+    VIEWS.write_text(json.dumps(out, indent=1))
+
+
 if __name__ == "__main__":
-    main()
+    if "--views" in sys.argv:
+        report_views()
+    else:
+        main()

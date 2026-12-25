@@ -58,6 +58,7 @@ jobs:
           pip install -q requests google-api-python-client google-auth google-auth-oauthlib
           if [ "${{ inputs.check_only }}" = "true" ]; then python -m youtube_agent.explainer.social_post --check | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; fi
           python -m youtube_agent.explainer.social_post | tee -a "$GITHUB_STEP_SUMMARY"
+          python -m youtube_agent.explainer.social_post --views | tee -a "$GITHUB_STEP_SUMMARY" || echo "(view report failed - posting is unaffected)"
       - name: Remember what was posted
         if: always()
         run: |
@@ -65,6 +66,7 @@ jobs:
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
           [ -f explainer_queue/social_posted.json ] || exit 0
           git add explainer_queue/social_posted.json
+          [ -f explainer_queue/social_views.json ] && git add explainer_queue/social_views.json
           git diff --cached --quiet && exit 0
           git commit -q -m "Record Anatomy Unfolded Reels posted [skip ci]"
           for i in 1 2 3 4; do git push -q && break || { sleep $((2**i)); git pull -q --rebase; }; done
