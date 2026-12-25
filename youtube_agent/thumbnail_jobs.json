@@ -2175,5 +2175,31 @@
     "variant": 1,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "6h4mbxPYpVw",
+    "text": "NOISY BREATHING?",
+    "highlight": "NOISY",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/6h4mbxPYpVw.jpg"
+  },
+  {
+    "youtube_id": "vv7mGN4E7jQ",
+    "text": "NIGHT COUGH?",
+    "highlight": "NIGHT",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/6h4mbxPYpVw.jpg",
+    "vertical": true,
+    "variant": 0
+  },
+  {
+    "youtube_id": "rckb3H5uxyk",
+    "text": "MYTH BUSTED",
+    "highlight": "MYTH",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/water.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
   }
 ]
