@@ -263,6 +263,26 @@ CFG = {
     hashtags="#lungs #lunganatomy #respiratorysystem #anatomy #physiology #medicalstudent",
     shorts=[("How Much Air Can Your Lungs Really Hold?", "About 6 liters in an average adult, yet a normal quiet breath moves only about half a liter. The rest is your reserve. 🫁"),
             ("Do Your Lungs Ever Completely Empty?", "No. About 1.2 liters always stays inside, even after the hardest breath out. It keeps your tiny air sacs from collapsing. 🫁")]),
+    "rs9": dict(
+    day=dt.date(2026, 12, 27), intro=0, sting=("hook", 2.0),
+    title="Why Do Your Ribs Move When You Breathe?",
+    key="Rib cage anatomy: true, false and floating ribs • Intercostal muscles • Pump handle and bucket handle breathing",
+    about=("Respiratory system, part 9: the thoracic cage and breathing muscles, anatomy first, then physiology. Anatomy: 12 pairs of ribs, the sternum "
+           "(manubrium, body, xiphoid process, sternal angle at the second rib), 12 thoracic vertebrae, costal cartilages, true ribs (1-7), false ribs (8-10) and "
+           "floating ribs (11-12), the parts of a typical rib (head, neck, tubercle, shaft, costal groove with vein, artery and nerve), the rib joints with the spine, "
+           "and the external, internal and innermost intercostal muscles. Physiology: pump-handle and bucket-handle rib movement, the diaphragm, passive quiet "
+           "exhalation, forced exhalation with the internal intercostals and abdominal muscles, accessory muscles (sternocleidomastoid, scalenes), the tripod "
+           "position, broken ribs, and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "Your ribs move with every breath"), ("types", "Anatomy: true, false + floating ribs"), ("external", "The intercostal muscles"),
+              ("pump", "Physiology: pump handle + bucket handle"), ("accessory", "Hard breathing + the tripod position"), ("warning", "Broken ribs: doctor vs emergency")],
+    nxt="Next: the pleura, the thin layers that let your lungs glide.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (7.5 The Thoracic Cage; 11.4 Axial Muscles: muscles of breathing; 22.3 The Process of Breathing), MedlinePlus (broken ribs; chest pain), Mayo Clinic (broken ribs), Cleveland Clinic (accessory muscles of respiration).",
+    hashtags="#ribcage #anatomy #respiratorysystem #physiology #medicalstudent",
+    shorts=[("Why Does Your Chest Get Bigger When You Breathe In?", "Your upper ribs lift the breastbone up and forward like a pump handle, and your lower ribs swing out like a bucket handle. Deeper and wider. 🫁"),
+            ("Why Do People Lean on Their Knees When Out of Breath?", "The tripod position braces the shoulders, so neck and chest muscles can pull harder on the ribs for a bigger breath. 🫁")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
