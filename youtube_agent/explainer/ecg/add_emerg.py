@@ -283,6 +283,26 @@ CFG = {
     hashtags="#ribcage #anatomy #respiratorysystem #physiology #medicalstudent",
     shorts=[("Why Does Your Chest Get Bigger When You Breathe In?", "Your upper ribs lift the breastbone up and forward like a pump handle, and your lower ribs swing out like a bucket handle. Deeper and wider. 🫁"),
             ("Why Do People Lean on Their Knees When Out of Breath?", "The tripod position braces the shoulders, so neck and chest muscles can pull harder on the ribs for a bigger breath. 🫁")]),
+    "rs10": dict(
+    day=dt.date(2026, 12, 28), intro=0, sting=("hook", 2.0),
+    title="What Keeps Your Lungs Stuck to Your Ribs?",
+    key="Pleura anatomy: visceral and parietal pleura • How pleural fluid and negative pressure keep your lungs open • Pleurisy, pleural effusion and collapsed lung",
+    about=("Respiratory system, part 10: the pleura, anatomy first, then physiology. Anatomy: the visceral pleura on the lung and the parietal pleura lining the chest "
+           "wall, the pleural cavity and pleural fluid, the four parts of the parietal pleura (costal, diaphragmatic, mediastinal, cervical), the costodiaphragmatic "
+           "recess, the pleural sleeve and pulmonary ligament at the lung root, and why only the parietal pleura feels pain. Physiology: surface tension holding the "
+           "lung to the chest wall, the tug of war between lung recoil and the chest wall, negative intrapleural pressure, and how the lungs follow the ribs and "
+           "diaphragm. Problems: pleurisy, pleural effusion and pneumothorax (collapsed lung), how doctors find them, and when to call your doctor vs your local "
+           "emergency number."),
+    chapters=[("hook", "Your lungs are not glued to your ribs"), ("layers", "Anatomy: visceral + parietal pleura"), ("nerves", "Pain nerves + pleural fluid"),
+              ("slides", "Physiology: surface tension + negative pressure"), ("pleurisy", "Pleurisy, effusion + collapsed lung"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: the diaphragm, your most important breathing muscle.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (22.2 The Lungs: pleura of the lungs; 22.3 The Process of Breathing: intrapleural pressure), MedlinePlus (pleurisy; pleural effusion; collapsed lung), Mayo Clinic (pneumothorax; pleurisy), Cleveland Clinic (pleura; pleural effusion), NIH NHLBI (pleural disorders).",
+    hashtags="#pleura #lungs #respiratorysystem #anatomy #physiology",
+    shorts=[("Why Can a Lung Suddenly Collapse?", "Your lung is held open by negative pressure in the thin space between the two layers of the pleura. If air leaks in, the lung springs inward: a pneumothorax. 🫁"),
+            ("Why Does Pleurisy Hurt So Much When You Breathe?", "Inflamed pleural layers rub like sandpaper, and the outer layer is full of pain nerves, so every breath stabs. 🫁")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
