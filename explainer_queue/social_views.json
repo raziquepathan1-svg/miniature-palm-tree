@@ -1,0 +1,757 @@
+{
+ "checked_at": "2026-12-25T21:12Z",
+ "facebook_followers": 5,
+ "instagram_followers": 10,
+ "reels": {
+  "acls_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "acls_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "arrhythmia_short1": {
+   "fb_plays": null,
+   "fb_reach": null
+  },
+  "arrhythmia_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 3
+  },
+  "asthma_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "asthma_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "autonomic_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "autonomic_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "blood_pressure_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 3
+  },
+  "blood_pressure_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "blood_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "blood_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "blood_vessels_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "blood_vessels_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 5
+  },
+  "bls_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "bls_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "bpress_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "bpress_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "brain_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 3
+  },
+  "brain_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "cell_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "cell_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 3
+  },
+  "copd_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "copd_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 3
+  },
+  "digestive_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "digestive_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "dna_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 3
+  },
+  "dna_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "ear_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 3
+  },
+  "ear_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "endocrine_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "endocrine_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "energy_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "energy_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "eye_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 3
+  },
+  "eye_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "heart1_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart1_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "heart2_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart2_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart3_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart3_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "heart7_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart7_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart8_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart8_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "heart9_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "heart9_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart_anatomy_v2_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 5
+  },
+  "heart_anatomy_v2_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 5
+  },
+  "heart_attack_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 4
+  },
+  "heart_attack_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 3
+  },
+  "heart_electrical_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 4
+  },
+  "heart_electrical_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "heart_failure_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart_failure_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart_physiology_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 5
+  },
+  "heart_physiology_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 4
+  },
+  "heart_valves_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "heart_valves_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "high_blood_pressure_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "high_blood_pressure_short2": {
+   "fb_plays": null,
+   "fb_reach": null
+  },
+  "how_breathing_works_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "how_breathing_works_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "immune_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "immune_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "kidney_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "kidney_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "levels_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "levels_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "lung_anatomy_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "lung_anatomy_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "lymph_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "lymph_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "mitosis_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "mitosis_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "musc_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "musc_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "neuron_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "neuron_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "pneumonia_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "pneumonia_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "repro_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "repro_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "rs1_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "rs1_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "rs2_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "rs2_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "rs3_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "rs3_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "rs4_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "rs4_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "rs5_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "rs5_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "rs6_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "rs6_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "rs7_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "rs7_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "skin_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 2
+  },
+  "skin_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "smelltaste_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "smelltaste_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "spine_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "spine_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "tissue_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "tissue_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 0
+  },
+  "vessels_short1": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  },
+  "vessels_short2": {
+   "fb_plays": null,
+   "fb_reach": null,
+   "ig_views": null,
+   "ig_reach": null,
+   "ig_likes": 1
+  }
+ }
+}
