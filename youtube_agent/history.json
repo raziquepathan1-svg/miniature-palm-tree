@@ -3946,6 +3946,47 @@
     "remade_short_pages": [
       "Steam or Cold Air?"
     ],
-    "shorts_remade": "2026-12-25T10:19:39Z"
+    "shorts_remade": "2026-12-25T10:19:39Z",
+    "pin_question": "Has your child ever had a barking cough in the middle of the night? What helped you stay calm? Share below.",
+    "packages": [
+      {
+        "title": "Croup: Your Child's Barking Cough and What to Do",
+        "thumbnail_text": "NOISY BREATHING?",
+        "thumbnail_highlight": "NOISY"
+      },
+      {
+        "title": "Barking Cough in Toddlers: Is It Croup?",
+        "thumbnail_text": "SEAL SOUND",
+        "thumbnail_highlight": "SEAL"
+      },
+      {
+        "title": "Croup Symptoms: When to Go to the ER",
+        "thumbnail_text": "CALL 911 IF",
+        "thumbnail_highlight": "911"
+      },
+      {
+        "title": "Does Steam Help Croup? What Doctors Say",
+        "thumbnail_text": "SKIP THE STEAM?",
+        "thumbnail_highlight": "STEAM?"
+      },
+      {
+        "title": "How Long Does Croup Last? What to Expect",
+        "thumbnail_text": "WORSE AT NIGHT",
+        "thumbnail_highlight": "NIGHT"
+      }
+    ],
+    "chosen": {
+      "title": "Croup: Your Child's Barking Cough and What to Do",
+      "thumbnail_text": "NOISY BREATHING?",
+      "thumbnail_highlight": "NOISY"
+    },
+    "social_keywords": "croup · barking cough · toddler cough at night · noisy breathing · when to go to the ER",
+    "social_hashtags": [
+      "Croup",
+      "BarkingCough",
+      "ToddlerHealth",
+      "ParentingTips",
+      "HealthEducation"
+    ]
   }
 ]
