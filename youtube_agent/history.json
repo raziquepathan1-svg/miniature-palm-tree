@@ -3937,9 +3937,11 @@
     "script_file": "119-croup-barking-cough-children.yaml",
     "planned_publish_at": "2026-12-27T16:00:00Z",
     "awaiting_approval": true,
-    "youtube_id": "9eR-lZJIwpQ",
+    "youtube_id": "6h4mbxPYpVw",
     "short_youtube_id": "vv7mGN4E7jQ",
     "short2_youtube_id": "1scCgnZWPFI",
-    "preview": "previews/9eR-lZJIwpQ.mp4"
+    "replaced_ids": [
+      "9eR-lZJIwpQ"
+    ]
   }
 ]
