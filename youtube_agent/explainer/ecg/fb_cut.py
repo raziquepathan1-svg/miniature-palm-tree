@@ -3,7 +3,7 @@
 Why: the YouTube Short ends with a YouTube-only card + voice ("subscribe", "today's video at 3:30 PM") that
 Facebook/Instagram viewers cannot act on, and most people watch Reels muted but our Reels had no captions.
 This cut: (1) drops the YouTube ending, (2) burns big captions into the empty space under the picture,
-(3) ends with a short FB/IG-native card + voice: "Follow The Anatomy Unfolded...".
+(3) ends on the cliffhanger: the last "...in our full video" line is cut (owner, 25 Dec), (4) ends with a short FB/IG-native card + voice: "Follow The Anatomy Unfolded...".
     python3 fb_cut.py <queue_id> [<queue_id> ...]     -> explainer_queue/<file stem>_fb.mp4
 """
 import json, re, subprocess, sys, wave
@@ -56,6 +56,24 @@ def wrap(text, n=16):
         else:
             cur = (cur + " " + w).strip()
     return lines + [cur] if cur else lines
+
+
+YT_LINE = re.compile(r"full video|youtube|our channel|subscribe", re.I)
+
+
+def cut_youtube_ending(text, t0, dur):
+    """Owner 25 Dec: FB/IG Reels end on the cliffhanger. Returns the time where the last sentence(s) that point
+    to YouTube ("...in our full video") start, or None if the scene has none."""
+    sents = [s for s in re.split(r"(?<=[.?!])\s+", text.strip()) if s]
+    speech = max(0.5, dur - 0.8 - 0.22 * (len(sents) - 1))
+    tot = sum(len(s) for s in sents)
+    t, starts = t0 + 0.25, []
+    for s in sents:
+        starts.append(t); t += speech * len(s) / tot + 0.22
+    k = len(sents)
+    while k > 1 and YT_LINE.search(sents[k - 1]):
+        k -= 1
+    return starts[k] if k < len(sents) else None
 
 
 def base_png(path):
@@ -113,6 +131,10 @@ def make(qid):
         caps += chunks_for(s["text"], t, d)
         t += d
     board_dur = t
+    cut = cut_youtube_ending(scr[-1]["text"], t - d, d)
+    if cut is not None:     # drop "...in our full video" so the Reel ends on the open question
+        board_dur = cut + 0.15
+        caps = [(x, a, min(b, board_dur)) for x, a, b in caps if a < cut]
     base = TMP / "base.png"
     base_png(base)
     ins, filt, last = ["-i", str(base)], "[0:v][1:v]overlay=0:0[v0]", "v0"

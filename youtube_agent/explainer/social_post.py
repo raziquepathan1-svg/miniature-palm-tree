@@ -46,6 +46,12 @@ def build_captions(item, queue, ig_name):
                                   f"▶️ Full video today at 3:30 PM (India time) on YouTube: {CHANNEL}")
         ig_body = ig_body.replace("Full video on YouTube: The Anatomy Unfolded (link in bio) 👆",
                                   "Full video today at 3:30 PM (India time) on YouTube: The Anatomy Unfolded (link in bio) 👆") + (f"\n👉 Follow @{ig_name} for a new body explainer every day." if ig_name and "Follow" not in body else "")
+    if not item.get("social_caption"):   # owner 25 Dec: Reels stand on their own - no YouTube pointer, a question instead
+        extra = (f"\n\n{item['_cap']}" if item.get("_cap") else "") + "\n\n👇 Did you know this? Tell us in the comments."
+        follow = f"\n👉 Follow @{ig_name} for a new body explainer every day." if ig_name else ""
+        fb_body = body + extra + "\n👉 Follow The Anatomy Unfolded for a new body explainer every day."
+        ig_body = body + extra + follow
+        tags = tags or "#anatomy #physiology #humanbody #medstudent #health"
     fb = f"{fb_body}\n{AI_NOTE}\n\n{tag_line or tags}".strip()
     ig = f"{ig_body}\n{AI_NOTE}\n\n{tag_line or tags}".strip()
     return fb, ig
