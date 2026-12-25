@@ -1,21 +1,26 @@
 FACEBOOK PAGE
   Health Support Studio: followers=0 likes=0
   date        plays   reach   reactions  comments  shares  caption
+  2026-12-25     n/a     n/a        n/a       n/a     n/a  'Panic and heart attacks can feel the sam'
+  2026-12-24     n/a     n/a        n/a       n/a     n/a  'Can Panic Cause a Heart Attack? Most peo'
+  2026-12-24     n/a     n/a        n/a       n/a     n/a  'You do not have to pass out to have a co'
+  2026-12-23     n/a     n/a        n/a       n/a     n/a  'Concussion: Keep Them Awake? Most people'
+  2026-12-23     n/a     n/a        n/a       n/a     n/a  'Ebola cases have passed thirteen thousan'
+  2026-12-22     n/a     n/a        n/a       n/a     n/a  'Ebola Spreads Through the Air? Most peop'
+  2026-12-22     n/a     n/a        n/a       n/a     n/a  'Cool running water is the best first aid'
+  2026-12-21     n/a     n/a        n/a       n/a     n/a  'Butter Soothes Burns? Most people get th'
   2026-12-21     n/a     n/a        n/a       n/a     n/a  'Itchy eyes point to allergies. Aches and'
   2026-12-20     n/a     n/a        n/a       n/a     n/a  'Decongestant Sprays Daily? Most people g'
   2026-12-20     n/a     n/a        n/a       n/a     n/a  'Whooping cough can be dangerous for babi'
   2026-12-19     n/a     n/a        n/a       n/a     n/a  'Whooping cough: Does Protection Last For'
-  2026-12-19     n/a     n/a        n/a       n/a     n/a  'A cough over eight weeks needs a doctor.'
-  2026-12-18     n/a     n/a        n/a       n/a     n/a  'Cough medicine cures a long cough? Most '
-  2026-12-18     n/a     n/a        n/a       n/a     n/a  'Heavy shoveling can strain the heart. Kn'
-  2026-12-17     n/a     n/a        n/a       n/a     n/a  'Chest pain after shoveling is muscle str'
-  2026-12-17     n/a     n/a        n/a       n/a     n/a  'Seasonal depression is real and treatabl'
-  2026-12-16     n/a     n/a        n/a       n/a     n/a  'Seasonal depression: SAD only happens in'
-  2026-12-16     n/a     n/a        n/a       n/a     n/a  'Swimming and baths cause ear infections?'
-  2026-12-15     n/a     n/a        n/a       n/a     n/a  'Ear infections are common in kids. Here '
 INSTAGRAM
-  @healthsupportstudio1: followers=13 posts=83
+  @healthsupportstudio1: followers=13 posts=88
   date        views   reach   likes  comments  shares  caption
+  2026-12-24     n/a     n/a      0         0     n/a  'Can Panic Cause a Heart Attack? Most peo'
+  2026-12-23     n/a     n/a      2         0     n/a  'Concussion: Keep Them Awake? Most people'
+  2026-12-23     n/a     n/a      0         0     n/a  'Ebola cases have passed thirteen thousan'
+  2026-12-22     n/a     n/a      0         0     n/a  'Cool running water is the best first aid'
+  2026-12-21     n/a     n/a      0         0     n/a  'Butter Soothes Burns? Most people get th'
   2026-12-21     n/a     n/a      0         0     n/a  'Itchy eyes point to allergies. Aches and'
   2026-12-20     n/a     n/a      0         0     n/a  'Decongestant Sprays Daily? Most people g'
   2026-12-20     n/a     n/a      0         0     n/a  'Whooping cough can be dangerous for babi'
@@ -23,11 +28,6 @@ INSTAGRAM
   2026-12-19     n/a     n/a      0         0     n/a  'A cough over eight weeks needs a doctor.'
   2026-12-18     n/a     n/a      1         0     n/a  'Cough medicine cures a long cough? Most '
   2026-12-18     n/a     n/a      1         0     n/a  'Heavy shoveling can strain the heart. Kn'
-  2026-12-17     n/a     n/a      1         0     n/a  'Chest pain after shoveling is muscle str'
-  2026-12-17     n/a     n/a      1         1     n/a  'Seasonal depression is real and treatabl'
-  2026-12-16     n/a     n/a      0         0     n/a  'Seasonal depression: SAD only happens in'
-  2026-12-16     n/a     n/a      1         0     n/a  'Swimming and baths cause ear infections?'
-  2026-12-16     n/a     n/a      1         0     n/a  'Ear infections are common in kids. Here '
 NOT AVAILABLE FROM META (first error per metric)
   blue_reels_play_count: (#200) read_insights permission missing (https://developers.facebook.com/docs/permissions/reference/read_insights)
   post_impressions_unique: (#100) The value must be a valid insights metric
