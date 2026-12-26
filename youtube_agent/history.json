@@ -3988,5 +3988,19 @@
       "HealthEducation"
     ],
     "publish_at": "2026-12-27T16:00:00Z"
+  },
+  {
+    "date": "2026-12-26T11:21:12",
+    "topic": "Stroke warning signs: BE FAST and why every minute counts",
+    "requested_topic": "Stroke warning signs: BE FAST and why every minute counts",
+    "title": "Stroke Signs: Learn BE FAST, Every Minute Counts",
+    "style": "Warning Signs",
+    "script_file": "117-stroke-signs-be-fast.yaml",
+    "planned_publish_at": "2026-12-28T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "1IzkB2hp6NA",
+    "short_youtube_id": "Pmjc8VWnEBM",
+    "short2_youtube_id": "LWlx8nMaljE",
+    "preview": "previews/1IzkB2hp6NA.mp4"
   }
 ]
