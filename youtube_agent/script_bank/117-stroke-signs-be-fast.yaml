@@ -27,7 +27,7 @@ plan:
     - layout: "title"
       heading: "Stroke Signs: BE FAST"
       points: ["Every minute counts"]
-      footage_query: "family at dinner table talking"
+      footage_query: "family sitting together on sofa talking"
       narration: >-
         A stroke can strike without warning, at any age. The good news is that quick action can save a life, and save
         a person's ability to speak, move, and live on their own. There is an easy way to remember the signs. It is
@@ -137,7 +137,7 @@ plan:
     - layout: "title"
       heading: "Stroke: BE FAST"
       points: ["Know the signs"]
-      footage_query: "family at dinner table talking"
+      footage_query: "family sitting together on sofa talking"
       narration: >-
         Could you spot a stroke? Remember BE FAST.
     - layout: "warning"
