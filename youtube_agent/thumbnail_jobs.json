@@ -2210,7 +2210,8 @@
     "text": "JAW PAIN?",
     "highlight": "JAW",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/uKK6IwPR3XI.jpg"
+    "image": "branding/health-support-studio/thumbs/uKK6IwPR3XI.jpg",
+    "done": true
   },
   {
     "youtube_id": "EU4QNOqKZoE",
@@ -2219,7 +2220,8 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/uKK6IwPR3XI.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   },
   {
     "youtube_id": "qYr1mvuEXXE",
@@ -2229,6 +2231,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/clock.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
