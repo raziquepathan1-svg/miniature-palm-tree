@@ -112,3 +112,5 @@
 | 2026-12-27 | -zwefzq41Ts | Why Do People Lean on Their Knees When Out of Breath? | flCZcTVLtFw | Why Do Your Ribs Move When You Breathe? |
 | 2026-12-28 | jx1hVgMfT9c | Why Can a Lung Suddenly Collapse? | iU-LEAj-6Xs | What Keeps Your Lungs Stuck to Your Ribs? |
 | 2026-12-28 | F3ipQ02gurk | Why Does Pleurisy Hurt So Much When You Breathe? | iU-LEAj-6Xs | What Keeps Your Lungs Stuck to Your Ribs? |
+| 2026-12-29 | KHoyIGz58sU | Why Do You Get Hiccups? | 3VXhVrXsyw4 | Why Does Your Belly Move When You Breathe? |
+| 2026-12-29 | ZUozXhKfuJo | Why Can Your Shoulder Hurt from Your Diaphragm? | 3VXhVrXsyw4 | Why Does Your Belly Move When You Breathe? |
