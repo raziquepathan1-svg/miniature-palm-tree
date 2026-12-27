@@ -114,3 +114,5 @@
 | 2026-12-28 | F3ipQ02gurk | Why Does Pleurisy Hurt So Much When You Breathe? | iU-LEAj-6Xs | What Keeps Your Lungs Stuck to Your Ribs? |
 | 2026-12-29 | KHoyIGz58sU | Why Do You Get Hiccups? | 3VXhVrXsyw4 | Why Does Your Belly Move When You Breathe? |
 | 2026-12-29 | ZUozXhKfuJo | Why Can Your Shoulder Hurt from Your Diaphragm? | 3VXhVrXsyw4 | Why Does Your Belly Move When You Breathe? |
+| 2026-12-30 | WcEGZtNdluU | Why Is Carbon Monoxide So Dangerous? | gsAB5JC4VuM | How Does Oxygen Get from Your Lungs to Your Toes? |
+| 2026-12-30 | -JsqtytAjtk | What Does the Finger Clip at the Hospital Measure? | gsAB5JC4VuM | How Does Oxygen Get from Your Lungs to Your Toes? |
