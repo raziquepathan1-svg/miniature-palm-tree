@@ -3996,8 +3996,7 @@
     "title": "Stroke Signs: Learn BE FAST, Every Minute Counts",
     "style": "Warning Signs",
     "script_file": "117-stroke-signs-be-fast.yaml",
-    "planned_publish_at": "2026-12-28T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "HQY0LYl-92k",
     "short_youtube_id": "BM9RlnH3EM0",
     "short2_youtube_id": "LWlx8nMaljE",
@@ -4047,7 +4046,8 @@
       "HealthEducation",
       "FirstAid",
       "HeartHealth"
-    ]
+    ],
+    "publish_at": "2026-12-28T16:00:00Z"
   },
   {
     "date": "2026-12-27T11:36:16",
