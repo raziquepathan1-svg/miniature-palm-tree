@@ -2239,7 +2239,8 @@
     "text": "FACE DROOPING?",
     "highlight": "DROOPING?",
     "style": "Explainer",
-    "image": "branding/health-support-studio/thumbs/HQY0LYl-92k.jpg"
+    "image": "branding/health-support-studio/thumbs/HQY0LYl-92k.jpg",
+    "done": true
   },
   {
     "youtube_id": "BM9RlnH3EM0",
@@ -2248,7 +2249,8 @@
     "style": "Explainer",
     "image": "branding/health-support-studio/thumbs/HQY0LYl-92k.jpg",
     "vertical": true,
-    "variant": 0
+    "variant": 0,
+    "done": true
   },
   {
     "youtube_id": "LWlx8nMaljE",
@@ -2258,6 +2260,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/ambulance.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
