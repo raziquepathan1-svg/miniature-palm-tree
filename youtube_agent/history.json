@@ -4014,11 +4014,11 @@
     "title": "Heart Attack Signs: Women Can Feel It Differently",
     "style": "Warning Signs",
     "script_file": "116-heart-attack-signs-women-men.yaml",
-    "planned_publish_at": "2026-12-29T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "uKK6IwPR3XI",
     "short_youtube_id": "EU4QNOqKZoE",
     "short2_youtube_id": "qYr1mvuEXXE",
-    "preview": "previews/uKK6IwPR3XI.mp4"
+    "preview": "previews/uKK6IwPR3XI.mp4",
+    "publish_at": "2026-12-29T16:00:00Z"
   }
 ]
