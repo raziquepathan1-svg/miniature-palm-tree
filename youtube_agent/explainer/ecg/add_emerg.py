@@ -303,6 +303,25 @@ CFG = {
     hashtags="#pleura #lungs #respiratorysystem #anatomy #physiology",
     shorts=[("Why Can a Lung Suddenly Collapse?", "Your lung is held open by negative pressure in the thin space between the two layers of the pleura. If air leaks in, the lung springs inward: a pneumothorax. 🫁"),
             ("Why Does Pleurisy Hurt So Much When You Breathe?", "Inflamed pleural layers rub like sandpaper, and the outer layer is full of pain nerves, so every breath stabs. 🫁")]),
+    "rs11": dict(
+    day=dt.date(2026, 12, 29), intro=0, sting=("hook", 2.0),
+    title="Why Does Your Belly Move When You Breathe?",
+    key="Diaphragm anatomy and function • How the diaphragm makes you breathe • Hiccups, hiatal hernia and shoulder tip pain explained",
+    about=("Respiratory system, part 11: the diaphragm, anatomy first, then physiology. Anatomy: the dome shape, the central tendon, its attachments to the breastbone, "
+           "lower ribs and spine (the crura), its three openings for the inferior vena cava, the esophagus and the aorta, the phrenic nerves from C3 to C5, and why the "
+           "right dome sits higher. Physiology: how contraction flattens the dome so air flows in, why quiet breathing out is passive, why your belly moves, and how the "
+           "diaphragm helps you cough, sneeze and strain. Problems: hiccups, hiatal hernia, diaphragm paralysis and referred shoulder tip pain, and when to call your "
+           "doctor vs your local emergency number."),
+    chapters=[("hook", "One hidden breathing muscle"), ("tendon", "Anatomy: dome, tendon + attachments"), ("openings", "Three openings + the phrenic nerve"),
+              ("contract", "Physiology: how it pulls air in"), ("hiccup", "Hiccups, hiatal hernia + shoulder pain"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: hemoglobin, the molecule that carries your oxygen.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (11.4 Axial muscles: the diaphragm; 22.3 The Process of Breathing), Cleveland Clinic (diaphragm; diaphragm paralysis; referred pain), Mayo Clinic (hiccups; hiatal hernia), MedlinePlus (hiccups; hiatal hernia).",
+    hashtags="#diaphragm #breathing #respiratorysystem #anatomy #physiology",
+    shorts=[("Why Do You Get Hiccups?", "A hiccup is a sudden spasm of the diaphragm. Air rushes in and the vocal cords snap shut: that snap is the hic. 🫁"),
+            ("Why Can Your Shoulder Hurt from Your Diaphragm?", "The phrenic nerve that runs the diaphragm starts in the neck, near the nerves of the shoulder, so the brain can feel diaphragm irritation at the shoulder tip. 🫁")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
