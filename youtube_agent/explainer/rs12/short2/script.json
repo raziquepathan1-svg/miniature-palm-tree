@@ -1,0 +1,18 @@
+[
+ {
+  "id": "case",
+  "text": "What does the finger clip at the hospital measure?"
+ },
+ {
+  "id": "answer",
+  "text": "It is a pulse oximeter. It shines red light through your fingertip."
+ },
+ {
+  "id": "why",
+  "text": "Hemoglobin full of oxygen absorbs that light differently, so the clip estimates how full your blood is. Normal is usually around ninety five percent or higher."
+ },
+ {
+  "id": "loop",
+  "text": "But one gas can fool it completely. Find out which in our full video."
+ }
+]

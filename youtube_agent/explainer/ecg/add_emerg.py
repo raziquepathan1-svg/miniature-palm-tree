@@ -322,6 +322,25 @@ CFG = {
     hashtags="#diaphragm #breathing #respiratorysystem #anatomy #physiology",
     shorts=[("Why Do You Get Hiccups?", "A hiccup is a sudden spasm of the diaphragm. Air rushes in and the vocal cords snap shut: that snap is the hic. 🫁"),
             ("Why Can Your Shoulder Hurt from Your Diaphragm?", "The phrenic nerve that runs the diaphragm starts in the neck, near the nerves of the shoulder, so the brain can feel diaphragm irritation at the shoulder tip. 🫁")]),
+    "rs12": dict(
+    day=dt.date(2026, 12, 30), intro=0, sting=("hook", 2.0),
+    title="How Does Oxygen Get from Your Lungs to Your Toes?",
+    key="How red blood cells carry oxygen • Hemoglobin structure and function explained • Anemia, carbon monoxide and pulse oximeter explained",
+    about=("Respiratory system, part 12: blood and hemoglobin, anatomy first, then physiology. Anatomy: the red blood cell, a flat disc with no nucleus, made in the red "
+           "bone marrow and living about 120 days; hemoglobin, with four protein chains, four heme groups and four iron atoms, carrying four oxygen molecules. Physiology: "
+           "how oxygen loads in the lungs and unloads in the tissues, why busy muscles get more oxygen, how carbon dioxide returns mostly as bicarbonate, and what the "
+           "finger clip pulse oximeter measures. Problems: anemia and iron, carbon monoxide poisoning, cyanosis (blue lips), and when to call your doctor vs your local "
+           "emergency number."),
+    chapters=[("hook", "Trillions of oxygen carriers"), ("cell", "Anatomy: the red blood cell"), ("hemoglobin", "Hemoglobin, heme + iron"),
+              ("loading", "Physiology: loading + unloading oxygen"), ("anemia", "Anemia, carbon monoxide + blue lips"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: the brainstem, the control center that tells you to breathe.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (18.3 Erythrocytes; 22.5 Transport of Gases), NIH NHLBI (anemia; iron-deficiency anemia), CDC (carbon monoxide poisoning), MedlinePlus (cyanosis; pulse oximetry), Mayo Clinic (iron deficiency anemia).",
+    hashtags="#hemoglobin #redbloodcells #oxygen #anatomy #physiology",
+    shorts=[("Why Is Carbon Monoxide So Dangerous?", "Carbon monoxide grabs hemoglobin about 200 times more tightly than oxygen, so oxygen cannot get on board. You cannot see or smell it. 🩸"),
+            ("What Does the Finger Clip at the Hospital Measure?", "A pulse oximeter shines red light through your fingertip to estimate how much of your hemoglobin is carrying oxygen. Normal is usually about 95% or higher. 🩸")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))

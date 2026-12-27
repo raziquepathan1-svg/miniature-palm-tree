@@ -1,0 +1,78 @@
+[
+ {
+  "id": "hook",
+  "text": "Right now, about twenty-five trillion tiny red discs are racing through your body. Each one is carrying oxygen from your lungs to your toes, and back again, in under a minute. Today we follow that journey. First, the red blood cell and the molecule inside it. Then, how it loads and drops oxygen. Why carbon monoxide is so dangerous. And the warning signs you should never ignore."
+ },
+ {
+  "id": "map",
+  "text": "Here is the route. Blood picks up oxygen in the lungs. The heart pumps it out to every part of the body. There it drops the oxygen, and comes back to the lungs for more. Let's zoom in."
+ },
+ {
+  "id": "cell",
+  "text": "Meet the red blood cell. It is a flat disc, thinner in the middle, like a doughnut without a hole. It has no nucleus. That leaves more room for its cargo, and the thin shape lets oxygen move in and out quickly."
+ },
+ {
+  "id": "marrow",
+  "text": "Red cells are made inside your bones, in the soft red marrow. Your body makes millions of them every second. Each one lives about one hundred and twenty days, then it is recycled."
+ },
+ {
+  "id": "hemoglobin",
+  "text": "Inside each red cell are about two hundred and seventy million molecules of hemoglobin. Each hemoglobin molecule is built from four protein chains, folded together into one ball."
+ },
+ {
+  "id": "heme",
+  "text": "Each chain holds a flat ring called heme. At its center sits one atom of iron. And that iron is where oxygen attaches. Four chains, four irons, so one hemoglobin can carry four oxygen molecules. Iron is also why blood is red. That was the anatomy. Now, the physiology."
+ },
+ {
+  "id": "loading",
+  "text": "In the lungs, oxygen passes from the tiny air sacs into the blood. Hemoglobin grabs it, and the blood turns bright red. Normally, almost every seat gets filled."
+ },
+ {
+  "id": "delivery",
+  "text": "In the tissues, where oxygen is low, hemoglobin lets go. Oxygen moves into the cells, and the blood turns a darker red. It is never blue. Veins only look blue through your skin."
+ },
+ {
+  "id": "bus",
+  "text": "Think of hemoglobin as a little bus with four seats. It fills up in the lungs, drives through the blood, and drops its passengers wherever they are needed."
+ },
+ {
+  "id": "muscle",
+  "text": "And here is the clever part. A busy muscle makes more heat, more acid and more carbon dioxide. Those signals make hemoglobin let go of more oxygen, right where the work is happening."
+ },
+ {
+  "id": "co2",
+  "text": "On the way back, the blood carries carbon dioxide, the waste gas. Most of it travels dissolved in the blood as bicarbonate. Some rides on hemoglobin. In the lungs, it is breathed out."
+ },
+ {
+  "id": "pulseox",
+  "text": "You can see this in a hospital. The clip on your finger is a pulse oximeter. It shines red light through your fingertip. Hemoglobin full of oxygen absorbs light differently, so the clip can estimate how full the seats are. A normal reading is usually around ninety five percent or higher."
+ },
+ {
+  "id": "anemia",
+  "text": "Now, what goes wrong. In anemia, there are too few red cells, or too little hemoglobin. Less oxygen reaches the body, so people feel tired, weak, short of breath, or look pale."
+ },
+ {
+  "id": "iron",
+  "text": "The most common cause worldwide is low iron. Iron rich foods include beans, lentils, spinach, eggs, fish and meat. Never take iron pills without asking a doctor, because too much iron can be harmful."
+ },
+ {
+  "id": "co",
+  "text": "Carbon monoxide is far more dangerous. It sticks to hemoglobin about two hundred times more tightly than oxygen. It takes the seats, and oxygen cannot get on the bus. And the finger clip can be fooled, showing a normal reading."
+ },
+ {
+  "id": "alarm",
+  "text": "You cannot see it or smell it. It comes from heaters, stoves, generators and car engines in closed spaces. Headache, dizziness, weakness and nausea can be the first signs. A carbon monoxide alarm at home can save your life."
+ },
+ {
+  "id": "lips",
+  "text": "When blood is very low on oxygen, the lips and fingertips can turn bluish grey. Doctors call this cyanosis. It is a sign the body is not getting enough oxygen."
+ },
+ {
+  "id": "warning",
+  "text": "Call your doctor if you feel tired and weak for weeks, look unusually pale, or get short of breath with light activity. Get emergency help right away for blue or grey lips or face, severe trouble breathing, chest pain, confusion, or fainting. If you suspect carbon monoxide, get into fresh air first, then call your local emergency number."
+ },
+ {
+  "id": "recap",
+  "text": "Let's recap. A red cell is a flat disc with no nucleus, made in the bone marrow. Hemoglobin has four chains, four irons, and carries four oxygen. It loads in the lungs and unloads where muscles work hardest. Carbon monoxide steals the seats. Next, we find out who tells you to breathe, the control center in your brainstem."
+ }
+]
