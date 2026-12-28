@@ -4067,7 +4067,7 @@
     "date": "2026-12-28T12:37:00",
     "topic": "Food allergies in children: signs, anaphylaxis, early peanut introduction, and what to do",
     "requested_topic": "Food allergies in children: signs, anaphylaxis, early peanut introduction, and what to do",
-    "title": "Food Allergy in Kids: Signs, Anaphylaxis and Early Peanut Facts",
+    "title": "Food Allergy in Kids: Signs and What to Do First",
     "style": "Warning Signs",
     "script_file": "114-food-allergies-kids.yaml",
     "planned_publish_at": "2026-12-30T16:00:00Z",
@@ -4075,6 +4075,47 @@
     "youtube_id": "V7jFT0yvXes",
     "short_youtube_id": "hDFj6KiDLM8",
     "short2_youtube_id": "2qwxy5NOweA",
-    "preview": "previews/V7jFT0yvXes.mp4"
+    "preview": "previews/V7jFT0yvXes.mp4",
+    "pin_question": "Does your child have a food allergy? What helped your family most at school or at home? Share below.",
+    "packages": [
+      {
+        "title": "Food Allergy in Kids: Signs and What to Do First",
+        "thumbnail_text": "HIVES + SWELLING?",
+        "thumbnail_highlight": "HIVES"
+      },
+      {
+        "title": "Food Allergy Symptoms in Kids: When to Call 911",
+        "thumbnail_text": "EPI FIRST",
+        "thumbnail_highlight": "EPI"
+      },
+      {
+        "title": "Peanut Allergy in Babies: Should You Introduce Early?",
+        "thumbnail_text": "START AT 6 MONTHS?",
+        "thumbnail_highlight": "6"
+      },
+      {
+        "title": "Do Kids Outgrow Food Allergies? What to Know",
+        "thumbnail_text": "MILK AND EGG",
+        "thumbnail_highlight": "MILK"
+      },
+      {
+        "title": "Anaphylaxis in Children: Signs and Epinephrine",
+        "thumbnail_text": "CALL 911",
+        "thumbnail_highlight": "911"
+      }
+    ],
+    "chosen": {
+      "title": "Food Allergy in Kids: Signs and What to Do First",
+      "thumbnail_text": "HIVES + SWELLING?",
+      "thumbnail_highlight": "HIVES"
+    },
+    "social_keywords": "food allergy · anaphylaxis · epinephrine · peanut allergy in babies · kids health",
+    "social_hashtags": [
+      "FoodAllergy",
+      "Anaphylaxis",
+      "KidsHealth",
+      "ParentingTips",
+      "HealthEducation"
+    ]
   }
 ]
