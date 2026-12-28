@@ -4062,5 +4062,19 @@
     "short2_youtube_id": "qYr1mvuEXXE",
     "preview": "previews/uKK6IwPR3XI.mp4",
     "publish_at": "2026-12-29T16:00:00Z"
+  },
+  {
+    "date": "2026-12-28T12:37:00",
+    "topic": "Food allergies in children: signs, anaphylaxis, early peanut introduction, and what to do",
+    "requested_topic": "Food allergies in children: signs, anaphylaxis, early peanut introduction, and what to do",
+    "title": "Food Allergy in Kids: Signs, Anaphylaxis and Early Peanut Facts",
+    "style": "Warning Signs",
+    "script_file": "114-food-allergies-kids.yaml",
+    "planned_publish_at": "2026-12-30T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "V7jFT0yvXes",
+    "short_youtube_id": "hDFj6KiDLM8",
+    "short2_youtube_id": "2qwxy5NOweA",
+    "preview": "previews/V7jFT0yvXes.mp4"
   }
 ]
