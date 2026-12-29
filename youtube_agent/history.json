@@ -4132,6 +4132,47 @@
     "short2_youtube_id": "tb05VyAh7kw",
     "replaced_ids": [
       "hpwtHWAaVcA"
+    ],
+    "pin_question": "Has anyone in your family had their appendix out? How did the pain start for them? Share below.",
+    "packages": [
+      {
+        "title": "Appendicitis Signs: Belly Pain That Needs the ER",
+        "thumbnail_text": "LOWER RIGHT?",
+        "thumbnail_highlight": "RIGHT?"
+      },
+      {
+        "title": "Appendicitis Symptoms: Where Does the Pain Start?",
+        "thumbnail_text": "NEAR THE NAVEL",
+        "thumbnail_highlight": "NAVEL"
+      },
+      {
+        "title": "Can Appendicitis Wait a Day? When to Go to the ER",
+        "thumbnail_text": "DO NOT WAIT",
+        "thumbnail_highlight": "WAIT"
+      },
+      {
+        "title": "Appendicitis in Kids: Signs Parents Miss",
+        "thumbnail_text": "CAN'T SAY WHERE",
+        "thumbnail_highlight": "SAY"
+      },
+      {
+        "title": "Burst Appendix: Warning Signs and What Happens",
+        "thumbnail_text": "SUDDEN RELIEF?",
+        "thumbnail_highlight": "RELIEF?"
+      }
+    ],
+    "chosen": {
+      "title": "Appendicitis Signs: Belly Pain That Needs the ER",
+      "thumbnail_text": "LOWER RIGHT?",
+      "thumbnail_highlight": "RIGHT?"
+    },
+    "social_keywords": "appendicitis · lower right belly pain · burst appendix · when to go to the ER · appendicitis in kids",
+    "social_hashtags": [
+      "Appendicitis",
+      "BellyPain",
+      "ERvsWait",
+      "KidsHealth",
+      "HealthEducation"
     ]
   }
 ]
