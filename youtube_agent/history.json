@@ -4070,8 +4070,7 @@
     "title": "Food Allergy in Kids: Signs and What to Do First",
     "style": "Warning Signs",
     "script_file": "114-food-allergies-kids.yaml",
-    "planned_publish_at": "2026-12-30T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "V7jFT0yvXes",
     "short_youtube_id": "hDFj6KiDLM8",
     "short2_youtube_id": "2qwxy5NOweA",
@@ -4116,7 +4115,8 @@
       "KidsHealth",
       "ParentingTips",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-30T16:00:00Z"
   },
   {
     "date": "2026-12-29T11:34:19",
