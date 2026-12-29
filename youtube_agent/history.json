@@ -4117,5 +4117,19 @@
       "ParentingTips",
       "HealthEducation"
     ]
+  },
+  {
+    "date": "2026-12-29T11:34:19",
+    "topic": "Appendicitis warning signs: belly pain that needs the ER",
+    "requested_topic": "Appendicitis warning signs: belly pain that needs the ER",
+    "title": "Appendicitis Signs: Belly Pain That Needs the ER",
+    "style": "Warning Signs",
+    "script_file": "121-appendicitis-warning-signs.yaml",
+    "planned_publish_at": "2026-12-31T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "hpwtHWAaVcA",
+    "short_youtube_id": "vsWuZG9yKcs",
+    "short2_youtube_id": "tb05VyAh7kw",
+    "preview": "previews/hpwtHWAaVcA.mp4"
   }
 ]
