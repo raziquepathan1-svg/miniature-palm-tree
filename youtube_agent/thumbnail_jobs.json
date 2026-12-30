@@ -2318,5 +2318,32 @@
     "vertical": true,
     "variant": 1,
     "scene": true
+  },
+  {
+    "youtube_id": "rJHyxqGMsxc",
+    "text": "LOWER RIGHT?",
+    "highlight": "RIGHT?",
+    "style": "Explainer",
+    "photo_query": "hospital corridor"
+  },
+  {
+    "youtube_id": "vsWuZG9yKcs",
+    "text": "DO NOT WAIT",
+    "highlight": "WAIT",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/ambulance.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "tb05VyAh7kw",
+    "text": "HOURS MATTER",
+    "highlight": "HOURS",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/clock.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
   }
 ]
