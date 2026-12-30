@@ -4187,6 +4187,47 @@
     "youtube_id": "uUjVecW2dTE",
     "short_youtube_id": "s0ZhkuKTJ9o",
     "short2_youtube_id": "s0JdHRUn2Vs",
-    "preview": "previews/uUjVecW2dTE.mp4"
+    "preview": "previews/uUjVecW2dTE.mp4",
+    "pin_question": "Do you get sinus trouble every winter? What helps you feel better? Share below.",
+    "packages": [
+      {
+        "title": "Sinus Infection or a Cold? When Antibiotics Help",
+        "thumbnail_text": "GREEN MUCUS?",
+        "thumbnail_highlight": "GREEN"
+      },
+      {
+        "title": "Do You Need Antibiotics for a Sinus Infection?",
+        "thumbnail_text": "NOT ALWAYS",
+        "thumbnail_highlight": "ALWAYS"
+      },
+      {
+        "title": "Sinus Infection vs Cold: How to Tell the Difference",
+        "thumbnail_text": "10 DAYS RULE",
+        "thumbnail_highlight": "10"
+      },
+      {
+        "title": "Green Mucus: Does It Mean You Need Antibiotics?",
+        "thumbnail_text": "COLOR LIES",
+        "thumbnail_highlight": "LIES"
+      },
+      {
+        "title": "Sinus Infection Home Remedies That Actually Help",
+        "thumbnail_text": "SALINE RINSE",
+        "thumbnail_highlight": "SALINE"
+      }
+    ],
+    "chosen": {
+      "title": "Sinus Infection or a Cold? When Antibiotics Help",
+      "thumbnail_text": "GREEN MUCUS?",
+      "thumbnail_highlight": "GREEN"
+    },
+    "social_keywords": "sinus infection · cold vs sinus infection · antibiotics · green mucus · saline rinse",
+    "social_hashtags": [
+      "SinusInfection",
+      "ColdAndFlu",
+      "Antibiotics",
+      "HealthEducation",
+      "WinterHealth"
+    ]
   }
 ]
