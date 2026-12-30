@@ -56,7 +56,7 @@ Musculoskeletal series (owner, 30 Dec 2026: "Yes good idea" - all 206 bones + jo
  B Joints: 3 cartilage types (hyaline, fibro, elastic) | Joint types (fibrous, cartilaginous, synovial) | Inside a synovial joint
            | 6 synovial joint types + movements | The knee (meniscus, ACL/PCL, kneecap) | Osteoarthritis, rheumatoid arthritis, gout
            | Sprain, dislocation, meniscus/ACL tears + doctor vs ER
- C Muscles after that. Every bone is named with a zoom in its region video (not 206 in one video).
+ Order (owner, 30 Dec: "After bone muscles"): A Bones -> C Muscles -> B Joints + cartilage. Every bone is named with a zoom in its region video (not 206 in one video).
 Cardiovascular series (first):
  Anatomy:    1 Where is the heart? location + outside parts | 2 Inside the heart: 4 chambers + 4 valves | 3 Heart wall + coronary arteries
              4 Blood vessels: arteries, veins, capillaries | 5 Main arteries and veins of the body (aorta and its branches, venae cavae)
