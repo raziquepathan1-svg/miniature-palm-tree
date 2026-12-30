@@ -1,0 +1,78 @@
+[
+ {
+  "id": "hook",
+  "text": "Tonight, you will breathe about seven thousand times, and you will not remember a single one. You are asleep, but something in your brain never stops counting. Today we find out who tells you to breathe. First, the control center at the base of your brain. Then, the sensors that watch your blood. Why you cannot hold your breath forever. And the warning signs you should never ignore."
+ },
+ {
+  "id": "map",
+  "text": "Here is the chain of command. A small part at the base of the brain sends signals down the spinal cord, along the nerves, to the diaphragm and the muscles between the ribs. Let's zoom in."
+ },
+ {
+  "id": "stem",
+  "text": "Meet the brainstem. It connects the brain to the spinal cord. It has three parts. The midbrain on top. The rounded pons in the middle. And the medulla at the bottom, joining the spinal cord."
+ },
+ {
+  "id": "medulla",
+  "text": "The main breathing center sits in the medulla. It has two groups of nerve cells. One group mainly drives breathing in. The other joins in when you need to breathe harder, and helps you breathe out with force."
+ },
+ {
+  "id": "pons",
+  "text": "Just above, in the pons, more nerve cells fine tune the rhythm. They help each breath switch smoothly from in to out, so your breathing stays steady and calm."
+ },
+ {
+  "id": "path",
+  "text": "From the brainstem, the signals travel down the spinal cord. The phrenic nerves carry them to the diaphragm, and other nerves reach the muscles between your ribs. That was the anatomy. Now, the physiology."
+ },
+ {
+  "id": "central",
+  "text": "The brainstem also has its own sensors. Cells on the surface of the medulla sit in the clear fluid around the brain. They react to carbon dioxide and acid, and they are the most powerful driver of your breathing."
+ },
+ {
+  "id": "carotid",
+  "text": "There are more sensors in your neck. Where the carotid artery splits in two, there is a tiny body, smaller than a grain of rice. It is called the carotid body. It mainly watches for low oxygen, and sends alarms up to the brainstem."
+ },
+ {
+  "id": "rhythm",
+  "text": "Now, how it works. The breathing center fires in a steady rhythm, in, out, in, out, about twelve to twenty times a minute for an adult at rest. You never have to think about it."
+ },
+ {
+  "id": "co2",
+  "text": "And here is the surprise. The main thing that makes you breathe is not low oxygen. It is rising carbon dioxide. As it builds up, the blood becomes more acidic, the sensors fire, and the brainstem orders a breath."
+ },
+ {
+  "id": "hold",
+  "text": "That is why you cannot hold your breath forever. Carbon dioxide keeps rising, the urge grows stronger and stronger, and in the end your brainstem takes over and forces a breath. Never practice holding your breath in water. People can black out without warning."
+ },
+ {
+  "id": "exercise",
+  "text": "During exercise, your muscles make more carbon dioxide. The sensors notice, and signals from your moving muscles and joints add to it. The brainstem makes you breathe faster and deeper, often within seconds."
+ },
+ {
+  "id": "voluntary",
+  "text": "You can still take control. When you talk, sing, or take a deep breath on purpose, the thinking part of your brain sends its own signals and overrides the brainstem for a while. But the brainstem always has the final say."
+ },
+ {
+  "id": "apnea",
+  "text": "Now, what goes wrong. In sleep apnea, breathing stops and starts again and again during sleep. Most often the airway is blocked. But in central sleep apnea, the brainstem simply fails to send the signal for a while."
+ },
+ {
+  "id": "opioid",
+  "text": "Some drugs slow the brainstem down. Opioid pain medicines, especially in high doses or mixed with alcohol or sleeping pills, can make breathing dangerously slow and shallow, or stop it. Always use them exactly as prescribed."
+ },
+ {
+  "id": "panic",
+  "text": "The opposite can happen too. During panic or stress, people can breathe too fast. Carbon dioxide drops, and they can feel dizzy, tingly in the fingers, and short of breath, even though their lungs are fine."
+ },
+ {
+  "id": "study",
+  "text": "Doctors can test breathing during sleep with a sleep study. Treatments such as a breathing machine with a mask can keep the airway open and support breathing through the night."
+ },
+ {
+  "id": "warning",
+  "text": "Call your doctor if you snore loudly and feel very sleepy in the day, if someone sees you stop breathing in your sleep, or if you often feel breathless for no reason. Get emergency help right away if someone is very hard to wake, has slow or very shallow breathing, blue or grey lips, or stops breathing. Call your local emergency number."
+ },
+ {
+  "id": "recap",
+  "text": "Let's recap. The brainstem, the medulla and the pons, sets your breathing rhythm. Signals travel down the phrenic nerves to the diaphragm. Sensors in the medulla and the carotid body watch your blood, and rising carbon dioxide is the main trigger. Next, we start a new system, the skeleton, the frame that holds you up."
+ }
+]

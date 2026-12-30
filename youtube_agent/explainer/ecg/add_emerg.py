@@ -341,6 +341,25 @@ CFG = {
     hashtags="#hemoglobin #redbloodcells #oxygen #anatomy #physiology",
     shorts=[("Why Is Carbon Monoxide So Dangerous?", "Carbon monoxide grabs hemoglobin about 200 times more tightly than oxygen, so oxygen cannot get on board. You cannot see or smell it. 🩸"),
             ("What Does the Finger Clip at the Hospital Measure?", "A pulse oximeter shines red light through your fingertip to estimate how much of your hemoglobin is carrying oxygen. Normal is usually about 95% or higher. 🩸")]),
+    "rs13": dict(
+    day=dt.date(2026, 12, 31), intro=0, sting=("hook", 2.0),
+    title="Who Tells You to Breathe When You're Asleep?",
+    key="How the brain controls breathing • Brainstem, medulla and pons explained • Why you can't hold your breath forever, sleep apnea and opioids",
+    about=("Respiratory system, part 13: the brainstem control of breathing, anatomy first, then physiology. Anatomy: the brainstem (midbrain, pons and medulla), "
+           "the breathing centers in the medulla, the pons that fine tunes the rhythm, the signal path down the spinal cord and phrenic nerves to the diaphragm, the "
+           "central chemoreceptors and the carotid body. Physiology: the automatic breathing rhythm, why rising carbon dioxide is the main trigger, why you cannot hold "
+           "your breath forever, breathing during exercise, and voluntary control. Problems: sleep apnea, opioids slowing breathing, hyperventilation, the sleep study, "
+           "and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "Who breathes for you at night"), ("stem", "Anatomy: brainstem, medulla + pons"), ("central", "The sensors: medulla + carotid body"),
+              ("rhythm", "Physiology: rhythm + the CO2 trigger"), ("apnea", "Sleep apnea, opioids + fast breathing"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: a new system, the skeleton, the frame that holds you up.",
+    system="Respiratory system on The Anatomy Unfolded: one part per video, anatomy first, then physiology.",
+    playlist="Respiratory System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (22.3 The Process of Breathing: respiratory rate and depth; 13.2 the brainstem), NIH NHLBI (sleep apnea), CDC (opioid overdose), MedlinePlus (hyperventilation; sleep apnea), Cleveland Clinic (brainstem; carotid body).",
+    hashtags="#brainstem #breathing #respiratorysystem #anatomy #physiology",
+    shorts=[("Why Can't You Hold Your Breath Forever?", "Rising carbon dioxide makes your brainstem's sensors fire harder and harder until it forces a breath. Never hold your breath in water. 🧠"),
+            ("Why Does Your Breathing Speed Up When You Exercise?", "Working muscles make more carbon dioxide. Sensors in your brainstem and neck notice, and the brainstem orders faster, deeper breaths. 🧠")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))
