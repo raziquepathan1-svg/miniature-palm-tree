@@ -116,3 +116,5 @@
 | 2026-12-29 | ZUozXhKfuJo | Why Can Your Shoulder Hurt from Your Diaphragm? | 3VXhVrXsyw4 | Why Does Your Belly Move When You Breathe? |
 | 2026-12-30 | WcEGZtNdluU | Why Is Carbon Monoxide So Dangerous? | gsAB5JC4VuM | How Does Oxygen Get from Your Lungs to Your Toes? |
 | 2026-12-30 | -JsqtytAjtk | What Does the Finger Clip at the Hospital Measure? | gsAB5JC4VuM | How Does Oxygen Get from Your Lungs to Your Toes? |
+| 2026-12-31 | dQzBRc0c8D8 | Why Can't You Hold Your Breath Forever? | LbQalD4CttE | Who Tells You to Breathe When You're Asleep? |
+| 2026-12-31 | dSMoVGASaCA | Why Does Your Breathing Speed Up When You Exercise? | LbQalD4CttE | Who Tells You to Breathe When You're Asleep? |
