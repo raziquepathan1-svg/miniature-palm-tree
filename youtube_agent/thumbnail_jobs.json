@@ -2297,7 +2297,8 @@
     "text": "GREEN MUCUS?",
     "highlight": "GREEN",
     "style": "Explainer",
-    "photo_query": "box of tissues on a table"
+    "photo_query": "box of tissues on a table",
+    "done": true
   },
   {
     "youtube_id": "s0ZhkuKTJ9o",
@@ -2307,7 +2308,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/germ.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "s0JdHRUn2Vs",
@@ -2317,14 +2319,16 @@
     "image": "branding/health-support-studio/thumbs/scenes/pills.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "rJHyxqGMsxc",
     "text": "LOWER RIGHT?",
     "highlight": "RIGHT?",
     "style": "Explainer",
-    "photo_query": "hospital corridor"
+    "photo_query": "hospital corridor",
+    "done": true
   },
   {
     "youtube_id": "vsWuZG9yKcs",
@@ -2334,7 +2338,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/ambulance.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "tb05VyAh7kw",
@@ -2344,6 +2349,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/clock.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
