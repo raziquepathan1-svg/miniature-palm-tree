@@ -2291,5 +2291,32 @@
     "variant": 1,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "uUjVecW2dTE",
+    "text": "GREEN MUCUS?",
+    "highlight": "GREEN",
+    "style": "Explainer",
+    "photo_query": "box of tissues on a table"
+  },
+  {
+    "youtube_id": "s0ZhkuKTJ9o",
+    "text": "IT IS A VIRUS",
+    "highlight": "VIRUS",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/germ.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "s0JdHRUn2Vs",
+    "text": "3 DAYS MAX",
+    "highlight": "3",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/pills.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
   }
 ]
