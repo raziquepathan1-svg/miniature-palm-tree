@@ -50,6 +50,13 @@ Then systems, organ by organ (each organ: location+outside, inside, cells+tissue
 1 Cardiovascular  2 Respiratory  3 Musculoskeletal (skeleton first)  4 Nervous (+ special senses)  5 Digestive  6 Urinary
 7 Endocrine  8 Immune/Lymphatic  9 Integumentary (skin)  10 Reproductive.
 (Owner, 21 Dec 2026: "Move skeleton up after respiratory" - skeleton starts right after Respiratory is finished.)
+Musculoskeletal series (owner, 30 Dec 2026: "Yes good idea" - all 206 bones + joints/cartilage, one video per part):
+ A Bones:  RS14 Tour of all 206 bones by region (counts) + what bones do | Skull, ear bones + hyoid | Spine (26) | Rib cage
+           | Shoulder + arm | Hand + wrist (27) | Hip + leg | Foot + ankle (26) | Bone tissue, growth plates + fracture healing
+ B Joints: 3 cartilage types (hyaline, fibro, elastic) | Joint types (fibrous, cartilaginous, synovial) | Inside a synovial joint
+           | 6 synovial joint types + movements | The knee (meniscus, ACL/PCL, kneecap) | Osteoarthritis, rheumatoid arthritis, gout
+           | Sprain, dislocation, meniscus/ACL tears + doctor vs ER
+ C Muscles after that. Every bone is named with a zoom in its region video (not 206 in one video).
 Cardiovascular series (first):
  Anatomy:    1 Where is the heart? location + outside parts | 2 Inside the heart: 4 chambers + 4 valves | 3 Heart wall + coronary arteries
              4 Blood vessels: arteries, veins, capillaries | 5 Main arteries and veins of the body (aorta and its branches, venae cavae)
