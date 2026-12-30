@@ -4125,8 +4125,7 @@
     "title": "Appendicitis Signs: Belly Pain That Needs the ER",
     "style": "Warning Signs",
     "script_file": "121-appendicitis-warning-signs.yaml",
-    "planned_publish_at": "2026-12-31T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "rJHyxqGMsxc",
     "short_youtube_id": "vsWuZG9yKcs",
     "short2_youtube_id": "tb05VyAh7kw",
@@ -4173,7 +4172,8 @@
       "ERvsWait",
       "KidsHealth",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2026-12-31T16:00:00Z"
   },
   {
     "date": "2026-12-30T11:45:23",
