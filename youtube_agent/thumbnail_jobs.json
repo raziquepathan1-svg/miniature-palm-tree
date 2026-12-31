@@ -2351,5 +2351,32 @@
     "variant": 1,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "RF6dLFYMcGQ",
+    "text": "BLUE LIPS?",
+    "highlight": "BLUE",
+    "style": "Explainer",
+    "photo_query": "asthma inhaler on a wooden table"
+  },
+  {
+    "youtube_id": "47AaB8F_1pE",
+    "text": "WHEN TO CALL",
+    "highlight": "CALL",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/ambulance.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "zZYYT2tvCbg",
+    "text": "SPORTS ARE OK",
+    "highlight": "OK",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/lungs.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
   }
 ]
