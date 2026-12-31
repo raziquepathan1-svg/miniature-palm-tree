@@ -4229,5 +4229,19 @@
       "WinterHealth"
     ],
     "publish_at": "2027-01-01T16:00:00Z"
+  },
+  {
+    "date": "2026-12-31T11:40:01",
+    "topic": "Asthma attack warning signs and what to do",
+    "requested_topic": "Asthma attack warning signs and what to do",
+    "title": "Asthma Attack Warning Signs: When to Call 911",
+    "style": "Warning Signs",
+    "script_file": "030-asthma-attack-signs.yaml",
+    "planned_publish_at": "2027-01-02T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "RF6dLFYMcGQ",
+    "short_youtube_id": "47AaB8F_1pE",
+    "short2_youtube_id": "7IpOhgjho-8",
+    "preview": "previews/RF6dLFYMcGQ.mp4"
   }
 ]
