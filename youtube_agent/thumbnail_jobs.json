@@ -2357,7 +2357,8 @@
     "text": "BLUE LIPS?",
     "highlight": "BLUE",
     "style": "Explainer",
-    "photo_query": "asthma inhaler on a wooden table"
+    "photo_query": "asthma inhaler on a wooden table",
+    "done": true
   },
   {
     "youtube_id": "47AaB8F_1pE",
@@ -2367,7 +2368,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/ambulance.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "zZYYT2tvCbg",
@@ -2377,6 +2379,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/lungs.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
