@@ -174,7 +174,7 @@ plan:
     - layout: "myth_fact"
       heading: "Asthma Means No Exercise"
       points: ["People with asthma should avoid sports", "Most can be very active"]
-      footage_query: "woman jogging park"
+      footage_query: "person walking in park wearing a warm jacket"
       narration: >-
         Myth: people with asthma should avoid exercise. Fact: with good control, most people with asthma can be very active,
         and many top athletes have asthma. Exercise strengthens the heart and lungs. Warm up first, and if your doctor
