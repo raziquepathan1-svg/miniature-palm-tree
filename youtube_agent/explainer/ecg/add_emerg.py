@@ -360,6 +360,25 @@ CFG = {
     hashtags="#brainstem #breathing #respiratorysystem #anatomy #physiology",
     shorts=[("Why Can't You Hold Your Breath Forever?", "Rising carbon dioxide makes your brainstem's sensors fire harder and harder until it forces a breath. Never hold your breath in water. 🧠"),
             ("Why Does Your Breathing Speed Up When You Exercise?", "Working muscles make more carbon dioxide. Sensors in your brainstem and neck notice, and the brainstem orders faster, deeper breaths. 🧠")]),
+"rs14": dict(
+    day=dt.date(2027, 1, 1), intro=0, sting=("hook", 2.0),
+    title="What Is Your Skeleton Actually Doing All Day?",
+    key="The 206 bones of the human body • Skeletal system explained • Why babies have more bones than adults, bone marrow and osteoporosis",
+    about=("Musculoskeletal system, part 1: a tour of the whole skeleton, anatomy first, then physiology. Anatomy: the 206 bones by region (skull 22, ear bones 6, "
+           "hyoid 1, spine 26, ribs and breastbone 25, shoulders and arms 64, hips and legs 62), the axial and appendicular skeleton, the five bone shapes, inside a "
+           "long bone (compact bone, spongy bone, red and yellow marrow, growth plate), the newborn skull and soft spots, and how bones fuse as you grow. Physiology: "
+           "the five jobs of the skeleton (support, protection, movement, making blood, storing calcium) and bone remodeling by osteoclasts and osteoblasts. "
+           "Problems: fractures, osteoporosis, keeping bones strong, and when to call your doctor vs your local emergency number."),
+    chapters=[("hook", "Where did your extra bones go?"), ("map", "Anatomy: all 206 bones by region"), ("shapes", "Bone shapes + inside a long bone"),
+              ("support", "Physiology: the 5 jobs of bone"), ("remodel", "Living bone, fractures + osteoporosis"), ("warning", "When to call a doctor vs emergency")],
+    nxt="Next: the skull, all 22 bones, one by one.",
+    system="Musculoskeletal system on The Anatomy Unfolded: bones first (every region), then muscles, then joints and cartilage.",
+    playlist="Skeletal System",
+    tail="⚠️ Educational content only, not medical advice. If you have symptoms, see your doctor. In an emergency, call 911 or your local emergency number.",
+    sources="Sources: OpenStax Anatomy & Physiology 2e (6.1 functions of the skeletal system; 6.2 bone classification; 6.3 bone structure; 6.4 bone formation and development; 6.5 fractures; 7.1 divisions of the skeletal system), NIH NIAMS (osteoporosis), NIH Office of Dietary Supplements (calcium), MedlinePlus (fontanelles; fractures), Cleveland Clinic (skeletal system).",
+    hashtags="#skeleton #bones #anatomy #physiology #skeletalsystem",
+    shorts=[("Why Do Babies Have More Bones Than Adults?", "A newborn has nearly 300 bone pieces. Many, like the skull plates and the hip bone, fuse as you grow, leaving about 206. 🦴"),
+            ("Is Your Skeleton Really Alive?", "Yes. Osteoclasts clear away old bone, osteoblasts build new bone, and red marrow makes millions of blood cells every second. 🦴")]),
 }
 c = CFG[EID]
 SCR = json.load(open(HERE.parent / EID / "script.json"))

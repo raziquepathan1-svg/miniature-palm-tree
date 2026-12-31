@@ -1,0 +1,18 @@
+[
+ {
+  "id": "case",
+  "text": "Is your skeleton really alive?"
+ },
+ {
+  "id": "answer",
+  "text": "Yes. Your bones are living tissue, full of working cells."
+ },
+ {
+  "id": "why",
+  "text": "Every day, osteoclasts clear away old bone, and osteoblasts fill the gaps with new bone. Inside, red marrow makes millions of blood cells every second."
+ },
+ {
+  "id": "loop",
+  "text": "And that rebuilding slowly renews most of your skeleton. Find out how long it takes in our full video."
+ }
+]
