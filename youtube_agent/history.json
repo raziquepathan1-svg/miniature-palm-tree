@@ -4246,6 +4246,47 @@
     "remade_short_pages": [
       "Asthma Means No Exercise"
     ],
-    "shorts_remade": "2026-12-31T12:04:40Z"
+    "shorts_remade": "2026-12-31T12:04:40Z",
+    "pin_question": "Does anyone in your family have asthma? What helped you spot an attack early? Share below.",
+    "packages": [
+      {
+        "title": "Asthma Attack Warning Signs: When to Call 911",
+        "thumbnail_text": "BLUE LIPS?",
+        "thumbnail_highlight": "BLUE"
+      },
+      {
+        "title": "Asthma Attack Signs in Adults and Children",
+        "thumbnail_text": "CAN'T SPEAK?",
+        "thumbnail_highlight": "SPEAK?"
+      },
+      {
+        "title": "What to Do During an Asthma Attack Step by Step",
+        "thumbnail_text": "SIT UPRIGHT",
+        "thumbnail_highlight": "UPRIGHT"
+      },
+      {
+        "title": "Silent Chest in Asthma: Why It Is Dangerous",
+        "thumbnail_text": "NO WHEEZE?",
+        "thumbnail_highlight": "WHEEZE?"
+      },
+      {
+        "title": "Is Your Rescue Inhaler Not Working? Call 911",
+        "thumbnail_text": "NO RELIEF",
+        "thumbnail_highlight": "RELIEF"
+      }
+    ],
+    "chosen": {
+      "title": "Asthma Attack Warning Signs: When to Call 911",
+      "thumbnail_text": "BLUE LIPS?",
+      "thumbnail_highlight": "BLUE"
+    },
+    "social_keywords": "asthma attack · rescue inhaler · asthma in kids · when to call 911 · asthma action plan",
+    "social_hashtags": [
+      "Asthma",
+      "AsthmaAttack",
+      "Inhaler",
+      "KidsHealth",
+      "HealthEducation"
+    ]
   }
 ]
