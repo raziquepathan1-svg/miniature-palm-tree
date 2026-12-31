@@ -118,3 +118,5 @@
 | 2026-12-30 | -JsqtytAjtk | What Does the Finger Clip at the Hospital Measure? | gsAB5JC4VuM | How Does Oxygen Get from Your Lungs to Your Toes? |
 | 2026-12-31 | dQzBRc0c8D8 | Why Can't You Hold Your Breath Forever? | LbQalD4CttE | Who Tells You to Breathe When You're Asleep? |
 | 2026-12-31 | dSMoVGASaCA | Why Does Your Breathing Speed Up When You Exercise? | LbQalD4CttE | Who Tells You to Breathe When You're Asleep? |
+| 2027-01-01 | TX4smJEbYn8 | Why Do Babies Have More Bones Than Adults? | 9a5CGgQAZGE | What Is Your Skeleton Actually Doing All Day? |
+| 2027-01-01 | GLVTztaQ6ao | Is Your Skeleton Really Alive? | 9a5CGgQAZGE | What Is Your Skeleton Actually Doing All Day? |
