@@ -4237,8 +4237,7 @@
     "title": "Asthma Attack Warning Signs: When to Call 911",
     "style": "Warning Signs",
     "script_file": "030-asthma-attack-signs.yaml",
-    "planned_publish_at": "2027-01-02T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "RF6dLFYMcGQ",
     "short_youtube_id": "47AaB8F_1pE",
     "short2_youtube_id": "zZYYT2tvCbg",
@@ -4287,6 +4286,7 @@
       "Inhaler",
       "KidsHealth",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2027-01-02T16:00:00Z"
   }
 ]
