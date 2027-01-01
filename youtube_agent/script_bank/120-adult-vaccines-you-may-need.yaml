@@ -94,7 +94,7 @@ plan:
     - layout: "myth_fact"
       heading: "The Shot Gives You Flu?"
       points: ["The flu shot can give you the flu", "It cannot, but your arm may be sore"]
-      footage_query: "person holding sore arm"
+      footage_query: "flu vaccine vial on a table"
       narration: >-
         Myth two: the flu shot gives you the flu. Fact: flu shots do not contain a live virus, so they cannot cause the flu.
         Some people feel sore at the spot, tired, or a little achy for a day or two. That is a sign the body is learning to
