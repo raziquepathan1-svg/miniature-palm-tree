@@ -4288,5 +4288,19 @@
       "HealthEducation"
     ],
     "publish_at": "2027-01-02T16:00:00Z"
+  },
+  {
+    "date": "2027-01-01T11:51:13",
+    "topic": "Adult vaccines: which shots grown-ups may need, and when to ask",
+    "requested_topic": "Adult vaccines: which shots grown-ups may need, and when to ask",
+    "title": "Adult Vaccines: Which Shots Do You Still Need?",
+    "style": "Top Questions",
+    "script_file": "120-adult-vaccines-you-may-need.yaml",
+    "planned_publish_at": "2027-01-03T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "ZM6q3whfZoM",
+    "short_youtube_id": "oJUEYTOMdBg",
+    "short2_youtube_id": "rnA63NQfTUM",
+    "preview": "previews/ZM6q3whfZoM.mp4"
   }
 ]
