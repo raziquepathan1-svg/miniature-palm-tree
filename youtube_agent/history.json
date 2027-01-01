@@ -4307,6 +4307,47 @@
     "remade_short_pages": [
       "The Shot Gives You Flu?"
     ],
-    "shorts_remade": "2027-01-01T12:26:44Z"
+    "shorts_remade": "2027-01-01T12:26:44Z",
+    "pin_question": "When was your last tetanus shot? Did you know adults need a booster every 10 years? Share below.",
+    "packages": [
+      {
+        "title": "Adult Vaccines: Which Shots Do You Still Need?",
+        "thumbnail_text": "LAST TETANUS SHOT?",
+        "thumbnail_highlight": "TETANUS"
+      },
+      {
+        "title": "Vaccines for Adults: What to Ask Your Doctor",
+        "thumbnail_text": "NOT JUST KIDS",
+        "thumbnail_highlight": "KIDS"
+      },
+      {
+        "title": "Shingles and Pneumonia Vaccines: Who Needs Them?",
+        "thumbnail_text": "AGE 50 PLUS",
+        "thumbnail_highlight": "50"
+      },
+      {
+        "title": "Can the Flu Shot Give You the Flu? Adult Vaccine Myths",
+        "thumbnail_text": "SORE ARM ONLY",
+        "thumbnail_highlight": "ARM"
+      },
+      {
+        "title": "Adult Vaccine Schedule: A Simple Checklist",
+        "thumbnail_text": "ASK TODAY",
+        "thumbnail_highlight": "TODAY"
+      }
+    ],
+    "chosen": {
+      "title": "Adult Vaccines: Which Shots Do You Still Need?",
+      "thumbnail_text": "LAST TETANUS SHOT?",
+      "thumbnail_highlight": "TETANUS"
+    },
+    "social_keywords": "adult vaccines · tetanus booster · shingles vaccine · flu shot · pneumonia vaccine",
+    "social_hashtags": [
+      "Vaccines",
+      "AdultVaccines",
+      "FluShot",
+      "Shingles",
+      "HealthEducation"
+    ]
   }
 ]
