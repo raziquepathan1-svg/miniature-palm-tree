@@ -2387,7 +2387,8 @@
     "text": "LAST TETANUS SHOT?",
     "highlight": "TETANUS",
     "style": "Explainer",
-    "photo_query": "vaccine vials and syringe on a table"
+    "photo_query": "vaccine vials and syringe on a table",
+    "done": true
   },
   {
     "youtube_id": "oJUEYTOMdBg",
@@ -2397,7 +2398,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/pills.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "pEwYmZ0vDAo",
@@ -2407,6 +2409,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/germ.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
