@@ -2381,5 +2381,32 @@
     "variant": 1,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "C3D-EGyirZw",
+    "text": "LAST TETANUS SHOT?",
+    "highlight": "TETANUS",
+    "style": "Explainer",
+    "photo_query": "vaccine vials and syringe on a table"
+  },
+  {
+    "youtube_id": "oJUEYTOMdBg",
+    "text": "ASK ABOUT THESE",
+    "highlight": "ASK",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/pills.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "pEwYmZ0vDAo",
+    "text": "SORE ARM ONLY",
+    "highlight": "SORE",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/germ.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
   }
 ]
