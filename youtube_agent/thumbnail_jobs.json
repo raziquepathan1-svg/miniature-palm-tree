@@ -2417,7 +2417,8 @@
     "text": "ALONE BACK CRIB",
     "highlight": "ALONE",
     "style": "Explainer",
-    "photo_query": "empty white baby crib in a nursery"
+    "photo_query": "empty white baby crib in a nursery",
+    "done": true
   },
   {
     "youtube_id": "1FL74OMdVCw",
@@ -2427,7 +2428,8 @@
     "image": "branding/health-support-studio/thumbs/scenes/water.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   },
   {
     "youtube_id": "MMHjev1Rb1g",
@@ -2437,6 +2439,7 @@
     "image": "branding/health-support-studio/thumbs/scenes/ambulance.png",
     "vertical": true,
     "variant": 1,
-    "scene": true
+    "scene": true,
+    "done": true
   }
 ]
