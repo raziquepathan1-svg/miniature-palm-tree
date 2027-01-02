@@ -4357,8 +4357,7 @@
     "title": "Safe Baby Sleep: What Every Parent Must Know",
     "style": "Top Questions",
     "script_file": "061-safe-baby-sleep.yaml",
-    "planned_publish_at": "2027-01-04T16:00:00Z",
-    "awaiting_approval": true,
+    "awaiting_approval": false,
     "youtube_id": "RMx27LHBmtg",
     "short_youtube_id": "1FL74OMdVCw",
     "short2_youtube_id": "MMHjev1Rb1g",
@@ -4405,6 +4404,7 @@
       "BabySleep",
       "NewParents",
       "HealthEducation"
-    ]
+    ],
+    "publish_at": "2027-01-04T16:00:00Z"
   }
 ]
