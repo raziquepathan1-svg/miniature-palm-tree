@@ -165,10 +165,10 @@ class _Picture:
         a = np.asarray(src).astype(np.int16)
         ink = a.min(2) < 235
         ys, xs = np.where(ink)
-        src = src.crop((xs.min() - 4, ys.min() - 4, xs.max() + 5, ys.max() + 5))
+        src = src.crop((int(xs.min()) - 4, int(ys.min()) - 4, int(xs.max()) + 5, int(ys.max()) + 5))
         self.scale = it["h"] / src.height
         src = src.resize((max(1, round(src.width * self.scale)), it["h"]), Image.LANCZOS)
-        self.crop_origin = (xs.min() - 4, ys.min() - 4)
+        self.crop_origin = (int(xs.min()) - 4, int(ys.min()) - 4)
         self.x, self.y = int(it["x"] - src.width / 2), int(it["y"])
         a = np.asarray(src).astype(np.int16)
         lum = a.mean(2)
