@@ -4349,5 +4349,19 @@
       "HealthEducation"
     ],
     "publish_at": "2027-01-03T16:00:00Z"
+  },
+  {
+    "date": "2027-01-02T11:59:08",
+    "topic": "Safe sleep for babies: preventing SIDS and suffocation",
+    "requested_topic": "Safe sleep for babies: preventing SIDS and suffocation",
+    "title": "Safe Baby Sleep: What Every Parent Must Know",
+    "style": "Top Questions",
+    "script_file": "061-safe-baby-sleep.yaml",
+    "planned_publish_at": "2027-01-04T16:00:00Z",
+    "awaiting_approval": true,
+    "youtube_id": "Mb1ttvV9wJc",
+    "short_youtube_id": "1FL74OMdVCw",
+    "short2_youtube_id": "MMHjev1Rb1g",
+    "preview": "previews/Mb1ttvV9wJc.mp4"
   }
 ]
