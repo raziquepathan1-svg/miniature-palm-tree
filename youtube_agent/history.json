@@ -4364,6 +4364,47 @@
     "short2_youtube_id": "MMHjev1Rb1g",
     "replaced_ids": [
       "Mb1ttvV9wJc"
+    ],
+    "pin_question": "What is the hardest part of safe sleep for your family? Share below.",
+    "packages": [
+      {
+        "title": "Safe Baby Sleep: What Every Parent Must Know",
+        "thumbnail_text": "ALONE BACK CRIB",
+        "thumbnail_highlight": "ALONE"
+      },
+      {
+        "title": "Safe Sleep for Babies: The ABCs of SIDS Prevention",
+        "thumbnail_text": "NO BUMPERS",
+        "thumbnail_highlight": "BUMPERS"
+      },
+      {
+        "title": "How Should a Baby Sleep? Back, Crib, Nothing Else",
+        "thumbnail_text": "ON THEIR BACK",
+        "thumbnail_highlight": "BACK"
+      },
+      {
+        "title": "Baby Sleeping on Sofa or Chest? Why It Is Dangerous",
+        "thumbnail_text": "NEVER SOFA",
+        "thumbnail_highlight": "SOFA"
+      },
+      {
+        "title": "SIDS Prevention: Safe Sleep Rules for Parents",
+        "thumbnail_text": "BABY MONITORS?",
+        "thumbnail_highlight": "MONITORS?"
+      }
+    ],
+    "chosen": {
+      "title": "Safe Baby Sleep: What Every Parent Must Know",
+      "thumbnail_text": "ALONE BACK CRIB",
+      "thumbnail_highlight": "ALONE"
+    },
+    "social_keywords": "safe baby sleep · SIDS prevention · crib safety · back to sleep · bed sharing",
+    "social_hashtags": [
+      "SafeSleep",
+      "SIDS",
+      "BabySleep",
+      "NewParents",
+      "HealthEducation"
     ]
   }
 ]
