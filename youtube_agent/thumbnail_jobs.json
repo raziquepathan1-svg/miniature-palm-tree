@@ -2411,5 +2411,32 @@
     "variant": 1,
     "scene": true,
     "done": true
+  },
+  {
+    "youtube_id": "RMx27LHBmtg",
+    "text": "ALONE BACK CRIB",
+    "highlight": "ALONE",
+    "style": "Explainer",
+    "photo_query": "empty white baby crib in a nursery"
+  },
+  {
+    "youtube_id": "1FL74OMdVCw",
+    "text": "NOTHING ELSE",
+    "highlight": "NOTHING",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/water.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
+  },
+  {
+    "youtube_id": "MMHjev1Rb1g",
+    "text": "SUFFOCATION RISK",
+    "highlight": "SUFFOCATION",
+    "style": "Explainer",
+    "image": "branding/health-support-studio/thumbs/scenes/ambulance.png",
+    "vertical": true,
+    "variant": 1,
+    "scene": true
   }
 ]
